@@ -8,6 +8,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Dependencies
+
+- **`watchdog` may be 7.x** (`>=4.0,<8.0`, was `<7.0`; Dependabot #371, which left `uv.lock` behind). The watcher tests pass on watchdog 7.1.1. `uv.lock` still resolves 5.0.3. CI uses `astral-sh/setup-uv` v10.4.0 (#372).
+
 ### Documentation
 
 - **Example workflows use the 0.37.0 commit.** The SHA pins in `examples/github-actions/` and `.github/workflows/mcp-audit-example.yml` moved from v0.36.3 to v0.37.0.
