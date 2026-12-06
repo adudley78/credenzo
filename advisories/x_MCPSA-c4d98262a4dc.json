@@ -36,8 +36,8 @@
   ],
   "details": "Server 'filesystem' uses stdio transport and is not in the known-server registry — verify the binary is trusted Evidence: rule:COMM-004; matched: stdio Remediation: Review the rule 'COMM-004' (Unrecognized stdio server binary) and the server configuration for 'filesystem'. Detected by Credenzo rule COMM-004 (rules analyzer, severity LOW).",
   "id": "x_MCPSA-c4d98262a4dc",
-  "modified": "2026-11-29T21:29:37Z",
-  "published": "2026-11-29T21:29:37Z",
+  "modified": "2026-12-06T21:33:10Z",
+  "published": "2026-12-06T21:33:10Z",
   "references": [
     {
       "type": "WEB",

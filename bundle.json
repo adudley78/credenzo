@@ -1,8 +1,8 @@
 {
   "kind": "mcp-audit-data-bundle",
   "schema_version": 1,
-  "created_at": "2026-11-29T21:29:38Z",
-  "feed_index_sha256": "683806799fe9fdb64d199ef6a172ed429aba74c46dc7ac048383293b41729b29",
+  "created_at": "2026-12-06T21:33:11Z",
+  "feed_index_sha256": "801fda80ab9e6565e744a3bc9a59c0ddf540bf65c805fe47b80f417a40f4d59e",
   "files": {
     "data/known-servers.json": {
       "sha256": "41a7f33b5b72fea639ab8201850331ff7d1c869fa2a1f962fdf3756e3a68a657",
@@ -17,8 +17,8 @@
       "bytes": 14903
     },
     "data/exploit-signals.json": {
-      "sha256": "fb8c83ca1d00b46bc4ca6065ca521502058298437e943381e24b779eb5220977",
-      "bytes": 222825
+      "sha256": "221743740c76fa4d76d7ab496e17ec51c34b5a8b0d4dd2a2afd6c24eab959b7b",
+      "bytes": 223572
     }
   }
 }
