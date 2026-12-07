@@ -39,6 +39,10 @@ The package-registry lookups send package names and versions taken from your con
 
 The [Credenzo Team](team.md) GitHub Action is not part of the `credenzo` command. In a private repository of an organization it sends one GET to GitHub (`raw.githubusercontent.com`) for the public licence list. It writes its alert to an issue in your own repository and, when you give a URL, to your webhook. It sends nothing to the Credenzo project and reports no use. See [What leaves the runner](team.md#what-leaves-the-runner).
 
+### Credenzo Team purchases
+
+When you buy Credenzo Team, Stripe collects your card, your email address, your billing address and the GitHub organization names that you type. Stripe keeps them under the [Stripe privacy policy](https://stripe.com/privacy). The project does not see your card number. A scheduled workflow reads the organization names from Stripe and publishes only a SHA-256 digest of each one in the public licence list ([How a subscription is found](team.md#how-a-subscription-is-found)). It never publishes a name, an email address, a Stripe ID or an amount. We use your email address only for this subscription: receipts, a change of price or terms, and answers to your questions. The terms of the service are in [terms.md](terms.md).
+
 ---
 
 ## Opt-in registration (`credenzo register`)

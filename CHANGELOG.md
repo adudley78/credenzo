@@ -14,6 +14,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Documentation
 
+- **Credenzo Team has terms of service and a contact page.** `docs/terms.md` gives the payment, cancellation and refund rules (cancel at any time; a full refund of the first payment within 14 days). `docs/contact.md` says where to ask about billing, security and bugs. `docs/team.md` links to both, and `docs/privacy.md` says what Stripe keeps when you buy.
 - **Example workflows use the 0.37.0 commit.** The SHA pins in `examples/github-actions/` and `.github/workflows/mcp-audit-example.yml` moved from v0.36.3 to v0.37.0.
 
 ## [0.37.0] - 2026-11-27
