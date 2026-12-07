@@ -14,9 +14,14 @@ server answers newline-delimited JSON-RPC on stdin and exposes four tools:
 Rules that keep it safe to give to an agent:
 
 * Every tool is read-only. Nothing is written, installed or started: no
-  ``--connect``, no ``fix``, no ``lock`` write.
-* Nothing goes to the network: ``vet`` and ``check`` are offline by default,
-  and ``lock --verify`` gets ``--offline``.
+  ``--connect``, no ``fix``, no ``lock`` write, and ``check --read-only``
+  keeps the drift records (rug-pull, instruction-file, guardrail) as they are.
+* Nothing goes to the network: ``vet`` is offline by default, ``check
+  --read-only`` sends no registration ping, and ``lock --verify`` gets
+  ``--offline``.
+* The child never imports code from the directory it runs in: ``-P`` and
+  ``PYTHONSAFEPATH=1`` keep the working directory (a repository that the
+  model named) off ``sys.path``, so a planted ``typer.py`` does not run.
 * Tool arguments come from a model that may have read hostile text, so each
   one is checked before it reaches a command line: package names must look
   like npm or PyPI names, paths must exist, and no argument can start with
@@ -27,6 +32,7 @@ Rules that keep it safe to give to an agent:
 
 from __future__ import annotations
 
+import io
 import json
 import os
 import re
@@ -36,16 +42,21 @@ from pathlib import Path
 from typing import Any
 
 SERVER_NAME = "credenzo"
-DEFAULT_PROTOCOL = "2025-06-18"
+# Protocol revisions this server answers with. The server uses only
+# initialize, ping, tools/list and tools/call, which do not differ between
+# them. A request for another revision gets the newest one here.
+SUPPORTED_PROTOCOLS = ("2024-11-05", "2025-03-26", "2025-06-18", "2025-11-25")
+LATEST_PROTOCOL = SUPPORTED_PROTOCOLS[-1]
 TIMEOUT_SECONDS = 180
 MAX_TEXT = 60_000
 MAX_FINDINGS = 40
 
-# npm: optional @scope/, then a name; an optional @version or range.
-# PyPI: a name, an optional ==/>=/~= version. Both refuse a leading "-".
+# npm: optional @scope/, then a name; PyPI: a name. An optional exact
+# version, ``@1.2.3`` or ``==1.2.3`` (``vet`` reads no range). A leading "-"
+# can never match.
 _PACKAGE = re.compile(
     r"^(?:@[A-Za-z0-9][\w.\-]*/)?[A-Za-z0-9][\w.\-]*"
-    r"(?:(?:@|==|>=|<=|~=)[\w.\-^~<>=*+]+)?$"
+    r"(?:(?:@|==)[A-Za-z0-9][\w.\-+]*)?$"
 )
 
 _SEVERITY_ORDER = {"CRITICAL": 0, "HIGH": 1, "MEDIUM": 2, "LOW": 3, "INFO": 4}
@@ -158,6 +169,10 @@ class ToolInputError(ValueError):
     """An argument that the tool refuses before it runs anything."""
 
 
+class UnknownToolError(LookupError):
+    """A ``tools/call`` for a tool this server does not have."""
+
+
 def _version() -> str:
     try:
         from importlib.metadata import version
@@ -171,17 +186,20 @@ def _run_cli(args: list[str], cwd: str | None = None) -> subprocess.CompletedPro
     """Run ``credenzo <args>`` in a child process of this same interpreter."""
     env = dict(os.environ)
     env["CREDENZO_NO_STAR_PROMPT"] = "1"
+    env["PYTHONSAFEPATH"] = "1"
     env["NO_COLOR"] = "1"
     env.setdefault("COLUMNS", "200")
     if getattr(sys, "frozen", False):
         command = [sys.executable, *args]
     else:
-        command = [sys.executable, "-m", "mcp_audit.cli", *args]
+        command = [sys.executable, "-P", "-m", "mcp_audit.cli", *args]
     return subprocess.run(  # noqa: S603  # nosec B603 — list form, shell=False
         command,
         stdin=subprocess.DEVNULL,
         capture_output=True,
         text=True,
+        encoding="utf-8",
+        errors="replace",
         timeout=TIMEOUT_SECONDS,
         cwd=cwd,
         env=env,
@@ -276,7 +294,7 @@ def summarize_check(result: dict[str, Any]) -> dict[str, Any]:
 
 
 def _check(arguments: dict[str, Any]) -> Any:
-    args = ["check", "--json"]
+    args = ["check", "--json", "--read-only"]
     if arguments.get("config_path") is not None:
         args += ["--path", _existing_path(arguments["config_path"], kind="config_path")]
     return summarize_check(_json_from(_run_cli(args)))
@@ -321,7 +339,7 @@ def call_tool(name: str, arguments: dict[str, Any] | None) -> dict[str, Any]:
     """Run one tool and return an MCP ``tools/call`` result."""
     handler = _HANDLERS.get(name)
     if handler is None:
-        raise KeyError(name)
+        raise UnknownToolError(name)
     try:
         return _text_result(handler(arguments or {}))
     except ToolInputError as exc:
@@ -330,8 +348,10 @@ def call_tool(name: str, arguments: dict[str, Any] | None) -> dict[str, Any]:
         return _text_result(
             f"{name} did not finish in {TIMEOUT_SECONDS} s", is_error=True
         )
-    except (RuntimeError, OSError) as exc:
-        return _text_result(f"{name} failed: {exc}", is_error=True)
+    except Exception as exc:  # noqa: BLE001 - one bad call must not end the server.
+        return _text_result(
+            f"{name} failed: {type(exc).__name__}: {exc}", is_error=True
+        )
 
 
 def _error(msg_id: Any, code: int, message: str) -> dict[str, Any]:
@@ -353,7 +373,9 @@ def handle(msg: Any) -> dict[str, Any] | None:
             "jsonrpc": "2.0",
             "id": msg_id,
             "result": {
-                "protocolVersion": requested or DEFAULT_PROTOCOL,
+                "protocolVersion": (
+                    requested if requested in SUPPORTED_PROTOCOLS else LATEST_PROTOCOL
+                ),
                 "capabilities": {"tools": {"listChanged": False}},
                 "serverInfo": {
                     "name": SERVER_NAME,
@@ -380,7 +402,7 @@ def handle(msg: Any) -> dict[str, Any] | None:
             return _error(msg_id, -32602, "arguments must be an object")
         try:
             result = call_tool(str(params.get("name")), arguments)
-        except KeyError:
+        except UnknownToolError:
             return _error(msg_id, -32602, f"unknown tool: {params.get('name')}")
         return {"jsonrpc": "2.0", "id": msg_id, "result": result}
     return _error(msg_id, -32601, f"method not found: {method}")
@@ -409,7 +431,8 @@ def main(argv: list[str] | None = None) -> int:
     if argv:
         sys.stderr.write(f"credenzo mcp takes no arguments (got {argv[0]!r})\n")
         return 2
-    for line in sys.stdin:
+    stdin = io.TextIOWrapper(sys.stdin.buffer, encoding="utf-8", errors="replace")
+    for line in stdin:
         if not line.strip():
             continue
         try:
@@ -417,7 +440,11 @@ def main(argv: list[str] | None = None) -> int:
         except json.JSONDecodeError:
             reply: dict[str, Any] | None = _error(None, -32700, "parse error")
         else:
-            reply = handle(msg)
+            try:
+                reply = handle(msg)
+            except Exception as exc:  # noqa: BLE001 - answer, do not die.
+                msg_id = msg.get("id") if isinstance(msg, dict) else None
+                reply = _error(msg_id, -32603, f"internal error: {type(exc).__name__}")
         if reply is not None:
             sys.stdout.write(json.dumps(reply) + "\n")
             sys.stdout.flush()

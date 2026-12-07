@@ -57,8 +57,9 @@ Ask your agent:
 
 ## Safety rules
 
-- **Offline.** `vet` and `check` read Credenzo's bundled data and your config files. `lock --verify` gets `--offline`. No tool passes `--connect`, `--online`, `--check-vulns` or another network flag.
-- **Read-only.** No tool runs `fix`, `lock` (write), `lock --accept`, `wrap` or `register`.
+- **Offline.** `vet` and `check` read Credenzo's bundled data and your config files. `check` runs with `--read-only`, so it sends no registration ping. `lock --verify` gets `--offline`. No tool passes `--connect`, `--online`, `--check-vulns` or another network flag.
+- **Read-only.** No tool runs `fix`, `lock` (write), `lock --accept`, `wrap` or `register`. `check --read-only` does not update the drift records (rug-pull, instruction-file and guardrail drift) that a plain `check` updates, so an agent cannot use up a drift alert by calling the tool twice. A test runs every tool twice and checks that nothing is written.
+- **No code from the project runs.** Each command runs with Python's `-P` and `PYTHONSAFEPATH=1`, so a `.py` file in the directory under check is never imported. A test plants one and checks that it does not run.
 - **Arguments are checked first.** The arguments come from a model that may have read hostile text. A package name must look like an npm or PyPI name; a path must exist; no argument can start with `-`. A refused argument returns an error result, and no command runs.
 - **One child process for each call.** A crash or a time-out (180 s) is an error result. The server continues.
 - **No telemetry.** The server sends nothing anywhere. See [telemetry.md](telemetry.md).
@@ -67,4 +68,6 @@ Ask your agent:
 
 - `vet_mcp_server` gives a verdict from Credenzo's bundled data. A package that is not in the data gets `listed: false`, which is not a verdict that the package is safe. See [vet.md](vet.md).
 - `check_mcp_setup` reads configs. It does not start servers, so it does not see the tool text that a server sends at run time. For that, run `credenzo scan --connect` yourself.
+- `check_mcp_setup` does not report drift (RUGPULL-*, INSTR-*, GUARD-*), because those checks update a record. Run `credenzo check` in a terminal for them.
+- `vet_mcp_server` takes an exact version (`pkg@1.2.3`, `pkg==1.2.3`) or none. It refuses a range (`>=1.0`), because `vet` reads no range.
 - The server is a gate for your agent's choice, not an enforcement point. To refuse an unapproved server at launch, use [`credenzo run`](run.md). To refuse a call to an unapproved tool in Claude Code, use [`credenzo guard`](guard.md).

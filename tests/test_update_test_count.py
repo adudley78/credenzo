@@ -274,6 +274,7 @@ _ACTION_PIN_DOCS = _mod._ACTION_REF_DOCS
 _VERSION_INPUT_DOCS = _mod._VERSION_INPUT_DOCS
 _PIP_PIN_DOCS = _mod._PIP_PIN_DOCS
 _UVX_PIN_FILES = _mod._UVX_PIN_FILES
+_JSON_VERSION_FILES = _mod._JSON_VERSION_FILES
 
 # What each pin pattern must match, counted independently of the pattern:
 # every occurrence of the thing being pinned. A reshaped example (an extra
@@ -288,6 +289,7 @@ _PIN_ANCHORS = {
     _mod._VERSION_INPUT_PATTERN: r"(?m)^[ \t]+version:\s*['\"]?v\d",
     _mod._PIP_PIN_PATTERN: r"credenzo==",
     _mod._UVX_PIN_PATTERN: r"(?<![\w/.-])credenzo(?:@|==)\d",
+    _mod._JSON_VERSION_PATTERN: r'"version":\s*"',
 }
 
 
@@ -345,6 +347,7 @@ def test_pin_rows_cover_exactly_the_pinned_files() -> None:
         _mod._VERSION_INPUT_PATTERN: set(_VERSION_INPUT_DOCS),
         _mod._PIP_PIN_PATTERN: set(_PIP_PIN_DOCS),
         _mod._UVX_PIN_PATTERN: set(_UVX_PIN_FILES),
+        _mod._JSON_VERSION_PATTERN: set(_JSON_VERSION_FILES),
     }
 
 
@@ -354,6 +357,7 @@ _PATTERN_NAMES = {
     _mod._VERSION_INPUT_PATTERN: "version-input",
     _mod._PIP_PIN_PATTERN: "pip-pin",
     _mod._UVX_PIN_PATTERN: "uvx-pin",
+    _mod._JSON_VERSION_PATTERN: "json-version",
 }
 
 

@@ -129,6 +129,14 @@ _UVX_PIN_FILES = (
     "plugins/credenzo/skills/credenzo/SKILL.md",
 )
 
+# ``"version": "X.Y.Z"`` in the MCP Registry listing (top level and the
+# package) and in the Claude Code plugin manifest.
+_JSON_VERSION_PATTERN = r'("version":[ \t]*")\d+\.\d+\.\d+(")'
+_JSON_VERSION_FILES = (
+    "server.json",
+    "plugins/credenzo/.claude-plugin/plugin.json",
+)
+
 _SUBSTITUTIONS: list[tuple[str, str, str]] = [
     # --- test count ---
     ("CLAUDE.md", r"\b\d{3,6} tests passing\b", "{count} tests passing"),
@@ -243,6 +251,11 @@ _SUBSTITUTIONS: list[tuple[str, str, str]] = [
     *((rel, _PIP_PIN_PATTERN, "\\g<1>{release_version}") for rel in _PIP_PIN_DOCS),
     # --- release pin — ``uvx credenzo@X.Y.Z`` (MCP server and plugin).
     *((rel, _UVX_PIN_PATTERN, "\\g<1>{release_version}") for rel in _UVX_PIN_FILES),
+    # --- release pin — ``"version"`` in server.json and plugin.json.
+    *(
+        (rel, _JSON_VERSION_PATTERN, "\\g<1>{release_version}\\g<2>")
+        for rel in _JSON_VERSION_FILES
+    ),
 ]
 
 

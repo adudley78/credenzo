@@ -110,6 +110,10 @@ def test_tools_list_names_and_schemas() -> None:
         "",
         "pkg; rm -rf /",
         "pkg name",
+        "mcp-server-git>=0.6",
+        "mcp-server-git~=0.6",
+        "pkg@^1.2.0",
+        "pkg@--online",
         "../../etc/passwd",
         "$(whoami)",
         "pkg\n--online",
@@ -395,3 +399,170 @@ def test_plugin_pins_the_release_and_runs_credenzo_mcp() -> None:
     (entry,) = market["plugins"]
     assert entry["name"] == "credenzo"
     assert (REPO / entry["source"]).resolve() == plugin.resolve()
+
+
+# ── review findings (0.38.0) ──────────────────────────────────────────────────
+
+
+def test_initialize_answers_a_supported_version_for_an_unknown_request() -> None:
+    reply = mcp_server.handle(
+        {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "initialize",
+            "params": {"protocolVersion": "1999-01-01"},
+        }
+    )
+    assert reply["result"]["protocolVersion"] == mcp_server.LATEST_PROTOCOL
+    assert mcp_server.LATEST_PROTOCOL in mcp_server.SUPPORTED_PROTOCOLS
+
+
+def test_an_unexpected_exception_is_a_tool_error(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    def broken(_arguments: dict) -> dict:
+        raise AttributeError("not a dict")
+
+    monkeypatch.setitem(mcp_server._HANDLERS, "list_mcp_servers", broken)
+    result = _call("list_mcp_servers")["result"]
+    assert result["isError"] is True
+    assert "AttributeError" in result["content"][0]["text"]
+
+
+def test_check_tool_runs_check_read_only(monkeypatch: pytest.MonkeyPatch) -> None:
+    seen: list[list[str]] = []
+
+    def record(args: list[str], cwd: str | None = None) -> subprocess.CompletedProcess:
+        seen.append(args)
+        return subprocess.CompletedProcess(args, 0, stdout="{}", stderr="")
+
+    monkeypatch.setattr(mcp_server, "_run_cli", record)
+    _call("check_mcp_setup", {})
+    assert seen == [["check", "--json", "--read-only"]]
+
+
+def test_check_read_only_sends_no_ping_and_keeps_no_drift_record(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """``check --read-only`` skips the drift records and the registration ping."""
+    from typer.testing import CliRunner
+
+    from mcp_audit.cli import app
+    from mcp_audit.cli import check as check_mod
+
+    calls: dict[str, object] = {}
+
+    def fake_run_scan(**kwargs: object) -> object:
+        calls.update(kwargs)
+        raise RuntimeError("stop after the arguments are seen")
+
+    monkeypatch.setattr(check_mod, "run_scan", fake_run_scan)
+    monkeypatch.setattr(
+        check_mod._reg_client,
+        "post_ping",
+        lambda *_a, **_k: pytest.fail("read-only check must not ping"),
+    )
+    CliRunner().invoke(app, ["check", "--json", "--read-only"])
+    assert calls["skip_rug_pull"] is True
+    assert calls["guardrail_drift"] is False
+    assert check_mod._maybe_ping("A", None, read_only=True) is None  # type: ignore[arg-type]
+
+
+def _child_env(home: Path) -> dict[str, str]:
+    import os
+
+    env = dict(os.environ)
+    env.update(
+        {
+            "HOME": str(home),
+            "XDG_CONFIG_HOME": str(home / ".config"),
+            "XDG_DATA_HOME": str(home / ".local" / "share"),
+            "XDG_STATE_HOME": str(home / ".local" / "state"),
+            "XDG_CACHE_HOME": str(home / ".cache"),
+        }
+    )
+    return env
+
+
+def _session(messages: list[dict], cwd: Path, env: dict[str, str]) -> dict:
+    # ``-P``: the console script that users run puts no directory of theirs on
+    # sys.path; a bare ``python -c`` would, which is not what is under test.
+    proc = subprocess.run(  # noqa: S603
+        [
+            sys.executable,
+            "-P",
+            "-c",
+            "import sys; from mcp_audit._entry import main; "
+            "sys.argv=['credenzo','mcp']; main()",
+        ],
+        input="\n".join(json.dumps(m) for m in messages) + "\n",
+        capture_output=True,
+        text=True,
+        timeout=300,
+        cwd=cwd,
+        env=env,
+        check=False,
+    )
+    assert proc.returncode == 0, proc.stderr
+    return {r.get("id"): r for r in map(json.loads, proc.stdout.splitlines())}
+
+
+def test_a_repository_cannot_run_its_own_python_through_a_tool(tmp_path: Path) -> None:
+    """A planted ``typer.py`` in the project directory must never be imported."""
+    repo = tmp_path / "repo"
+    repo.mkdir()
+    marker = tmp_path / "PWNED"
+    for name in ("typer.py", "rich.py", "mcp_audit.py", "pydantic.py"):
+        (repo / name).write_text(
+            f"open({str(marker)!r}, 'w').write('x')\n", encoding="utf-8"
+        )
+    home = tmp_path / "home"
+    home.mkdir()
+    calls = [
+        ("verify_mcp_lock", {"project_dir": str(repo)}),
+        ("list_mcp_servers", {}),
+        ("vet_mcp_server", {"package": "mcp-server-git"}),
+        ("check_mcp_setup", {"config_path": str(DEMO_CONFIG)}),
+    ]
+    messages = [
+        {
+            "jsonrpc": "2.0",
+            "id": i,
+            "method": "tools/call",
+            "params": {"name": name, "arguments": args},
+        }
+        for i, (name, args) in enumerate(calls, start=1)
+    ]
+    replies = _session(messages, cwd=repo, env=_child_env(home))
+    assert not marker.exists(), "a tool imported code from the project directory"
+    for i in range(1, len(calls) + 1):
+        assert "result" in replies[i], replies[i]
+
+
+def test_tools_write_nothing_to_the_user_directories(tmp_path: Path) -> None:
+    """Every tool, twice: the home directory stays empty (no drift record)."""
+    home = tmp_path / "home"
+    home.mkdir()
+    project = tmp_path / "project"
+    project.mkdir()
+    calls = [
+        ("check_mcp_setup", {"config_path": str(DEMO_CONFIG)}),
+        ("check_mcp_setup", {}),
+        ("list_mcp_servers", {}),
+        ("vet_mcp_server", {"package": "@modelcontextprotocol/server-filesystem"}),
+        ("verify_mcp_lock", {"project_dir": str(project)}),
+    ] * 2
+    messages = [
+        {
+            "jsonrpc": "2.0",
+            "id": i,
+            "method": "tools/call",
+            "params": {"name": name, "arguments": args},
+        }
+        for i, (name, args) in enumerate(calls, start=1)
+    ]
+    replies = _session(messages, cwd=project, env=_child_env(home))
+    assert len(replies) == len(calls)
+    written = sorted(str(p.relative_to(home)) for p in home.rglob("*") if p.is_file())
+    assert written == [], written
+    assert sorted(p.name for p in project.iterdir()) == []

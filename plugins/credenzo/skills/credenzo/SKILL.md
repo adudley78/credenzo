@@ -15,9 +15,11 @@ This plugin starts the `credenzo` MCP server (`uvx credenzo==0.38.0 mcp`). Its t
 2. Call `vet_mcp_server` with that package name. Add the version if the user gave one.
 3. Tell the user the result before you change any config:
    - A `malicious` record: stop. Do not add the server. Name the record ID and its link.
+   - `typosquat_of` is set: stop. The name is close to the name of a known server. Name the real server and ask the user which one they meant.
+   - `other_ecosystem_malicious` has a record: say that a package with the same name is known malware in the other registry (npm or PyPI), and check that the user named the right registry.
    - Known CVEs: give the fixed version, and pin the server to it or a later version.
-   - Not in the registry (`listed: false`): say that Credenzo has no record of this package. That is not proof that it is safe. Ask the user to confirm the source.
-   - Capabilities: say what the server can do (file read, file write, network, shell).
+   - Not in the registry (`registry.listed: false`): say that Credenzo has no record of this package. That is not proof that it is safe. Ask the user to confirm the source.
+   - `capabilities`: say what the server can do (file read, file write, network, shell). An empty list for a package that is not listed means "not known", not "no capabilities".
 4. When you add the server, pin the exact version (`npx -y pkg@1.2.3`, `uvx pkg==1.2.3`), not the newest release.
 
 ## To review the servers already configured
