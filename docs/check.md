@@ -17,6 +17,7 @@ credenzo check --path config.json # Scan a specific config file
 credenzo check --verbose          # Full scan output (equivalent to credenzo scan)
 credenzo check --json             # Output full ScanResult JSON
 credenzo check --no-lock          # Skip automatic mcp-lock.json verification
+credenzo check --read-only        # Write nothing, send nothing (no drift records, no ping)
 ```
 
 ---
@@ -84,6 +85,7 @@ Credenzo — Security Check
 | `--path /nonexistent` | Prints "File not found" and exits 2 (to stderr with `--json`) |
 | `mcp-lock.json` present (default) | Auto-verifies the nearest ancestor lock; adds a `Lock:` line and folds any `LOCK-*` findings into the grade |
 | `--no-lock` | Skips lock verification entirely; no `Lock:` line, no `LOCK-*` findings |
+| `--read-only` | Writes nothing (except a `--report` file you ask for) and sends nothing: no rug-pull, instruction-file or guardrail drift record is read or updated (so no RUGPULL-*, INSTR-* or GUARD-* findings), and no registration ping. `credenzo mcp` uses it |
 | No `mcp-lock.json` anywhere | No change in output or behaviour — the feature is fully additive |
 
 ---

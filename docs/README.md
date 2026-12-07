@@ -25,6 +25,7 @@ Every file in this folder is listed once. `tests/test_docs_index.py` fails when 
 | [team.md](team.md) | Credenzo Team: drift alerts from the lock in GitHub Actions (the one paid part) |
 | [run.md](run.md) | `run`, `wrap`, `unwrap`: the launch gate |
 | [guard.md](guard.md) | `guard`: a Claude Code hook that denies a call to a tool the lock does not approve |
+| [mcp-server.md](mcp-server.md) | `mcp`: Credenzo as an MCP server, so an agent can vet a server before it adds one |
 | [reach.md](reach.md) · [secret-reach.md](secret-reach.md) | `reach`: what the agents on this machine can touch; REACH-001..003 |
 | [diff.md](diff.md) | `diff`: MCP-aware diff for pull requests |
 | [killchain.md](killchain.md) | `killchain`: the changes that cut the most attack paths |

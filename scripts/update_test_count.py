@@ -115,6 +115,27 @@ _VERSION_INPUT_DOCS = (
     "docs/docs-usage.md",
 )
 _PIP_PIN_DOCS = ("docs/enterprise-deployment.md",)
+# ``uvx credenzo@X.Y.Z mcp`` and the same pin as a JSON argument
+# (``"credenzo@X.Y.Z"`` or ``"credenzo==X.Y.Z"``) in the MCP server and plugin
+# examples. The look-behind keeps ``adudley78/credenzo@vX.Y.Z`` (an action ref)
+# out.
+_UVX_PIN_PATTERN = r"((?<![\w/.-])credenzo(?:@|==))\d+\.\d+\.\d+(?![\w.])"
+_UVX_PIN_FILES = (
+    "README.md",
+    "docs/mcp-server.md",
+    "packaging/credenzo/README.md",
+    "plugins/credenzo/.mcp.json",
+    "plugins/credenzo/README.md",
+    "plugins/credenzo/skills/credenzo/SKILL.md",
+)
+
+# ``"version": "X.Y.Z"`` in the MCP Registry listing (top level and the
+# package) and in the Claude Code plugin manifest.
+_JSON_VERSION_PATTERN = r'("version":[ \t]*")\d+\.\d+\.\d+(")'
+_JSON_VERSION_FILES = (
+    "server.json",
+    "plugins/credenzo/.claude-plugin/plugin.json",
+)
 
 _SUBSTITUTIONS: list[tuple[str, str, str]] = [
     # --- test count ---
@@ -228,6 +249,13 @@ _SUBSTITUTIONS: list[tuple[str, str, str]] = [
     ),
     # --- release pin — ``pip install credenzo==X.Y.Z`` examples.
     *((rel, _PIP_PIN_PATTERN, "\\g<1>{release_version}") for rel in _PIP_PIN_DOCS),
+    # --- release pin — ``uvx credenzo@X.Y.Z`` (MCP server and plugin).
+    *((rel, _UVX_PIN_PATTERN, "\\g<1>{release_version}") for rel in _UVX_PIN_FILES),
+    # --- release pin — ``"version"`` in server.json and plugin.json.
+    *(
+        (rel, _JSON_VERSION_PATTERN, "\\g<1>{release_version}\\g<2>")
+        for rel in _JSON_VERSION_FILES
+    ),
 ]
 
 

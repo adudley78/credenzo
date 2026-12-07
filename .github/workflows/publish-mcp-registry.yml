@@ -1,0 +1,93 @@
+name: Publish Credenzo to the MCP Registry
+
+# Lists `credenzo mcp` in the official MCP Registry as
+# io.github.adudley78/credenzo (server.json at the repository root).
+#
+# Order after each release: release.yml puts mcp-audit-scanner on PyPI,
+# publish-credenzo-name.yml puts `credenzo` on PyPI, then this workflow runs
+# (by itself when that one succeeds, or by hand). The registry checks that the
+# PyPI README of `credenzo` holds `mcp-name: io.github.adudley78/credenzo`
+# (packaging/credenzo/README.md) and that the version exists on PyPI.
+#
+# GitHub OIDC is the login: no token is stored. mcp-publisher is pinned and its
+# Sigstore bundle is verified before it runs, as the registry's own guide says.
+# Nothing from a pull request runs here.
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Publish the credenzo name to PyPI"]
+    types: [completed]
+    branches: [main]
+
+permissions: {}
+
+concurrency: publish-mcp-registry
+
+jobs:
+  publish:
+    name: Publish server.json
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' ||
+       github.event.workflow_run.conclusion == 'success')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      MCP_PUBLISHER_VERSION: v1.8.1
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check that server.json matches this release
+        run: |
+          set -euo pipefail
+          version="$(python3 -c 'import tomllib;print(tomllib.load(open("pyproject.toml","rb"))["project"]["version"])')"
+          python3 - "$version" <<'PY'
+          import json, sys
+          version = sys.argv[1]
+          server = json.load(open("server.json"))
+          assert server["version"] == version, (server["version"], version)
+          assert server["packages"][0]["version"] == version
+          readme = open("packaging/credenzo/README.md").read()
+          assert f"mcp-name: {server['name']}" in readme
+          print("server.json", server["name"], version)
+          PY
+
+      - name: Wait for credenzo on PyPI
+        run: |
+          set -euo pipefail
+          version="$(python3 -c 'import json;print(json.load(open("server.json"))["version"])')"
+          for attempt in 1 2 3 4 5 6 7 8 9 10; do
+            if curl --fail --silent --show-error --output /dev/null "https://pypi.org/pypi/credenzo/${version}/json"; then
+              echo "credenzo ${version} is on PyPI"; exit 0
+            fi
+            echo "credenzo ${version} not on PyPI yet (attempt ${attempt})"; sleep 30
+          done
+          echo "::error::credenzo ${version} is not on PyPI. Run publish-credenzo-name.yml first."; exit 1
+
+      - name: Install cosign
+        uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+
+      - name: Download and verify mcp-publisher
+        run: |
+          set -euo pipefail
+          archive="mcp-publisher_linux_amd64.tar.gz"
+          base_url="https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}"
+          curl --fail --location --silent --show-error --output "$archive" "$base_url/$archive"
+          curl --fail --location --silent --show-error --output "$archive.sigstore.json" "$base_url/$archive.sigstore.json"
+          cosign verify-blob \
+            --bundle "$archive.sigstore.json" \
+            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/${MCP_PUBLISHER_VERSION}" \
+            --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
+            "$archive"
+          tar xzf "$archive" mcp-publisher
+          rm -f "$archive" "$archive.sigstore.json"
+
+      - name: Log in with GitHub OIDC
+        run: ./mcp-publisher login github-oidc
+
+      - name: Publish
+        run: ./mcp-publisher publish

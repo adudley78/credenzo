@@ -2383,6 +2383,25 @@ changed, `env` kept); launching the entry prints `7`; `lock --verify` exits 0 (t
 
 ---
 
+## Section 73 — mcp (Credenzo as an MCP server)
+
+```bash
+credenzo mcp --help
+printf '%s\n' \
+  '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18"}}' \
+  '{"jsonrpc":"2.0","id":2,"method":"tools/list"}' \
+  '{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"vet_mcp_server","arguments":{"package":"@modelcontextprotocol/server-filesystem"}}}' \
+  '{"jsonrpc":"2.0","id":4,"method":"tools/call","params":{"name":"vet_mcp_server","arguments":{"package":"--online"}}}' \
+  | credenzo mcp
+```
+
+**Expected:** `--help` prints the usage and the `claude mcp add` line. Then four JSON lines and nothing else on stdout. (1) `serverInfo.name` is `credenzo`; (2) four tools, each
+with `readOnlyHint: true`; (3) a text result that holds the `vet` JSON with `CVE-2025-53109`; (4) `"isError": true`
+and `Invalid argument: package must be an npm or PyPI package name`. In Claude Code, `claude mcp add credenzo --
+credenzo mcp` then "vet @modelcontextprotocol/server-filesystem with credenzo" calls `vet_mcp_server`.
+
+---
+
 ## Teardown
 
 ```bash

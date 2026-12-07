@@ -30,6 +30,7 @@ src/mcp_audit/
 │   ├── wrap.py          # wrap / unwrap: rewrite local servers in JSON client configs to launch through `credenzo run` (EPIC-0009 Story 1.2); dry run + gate prediction by default, --apply via fixer.write_config_change
 │   ├── run.py           # `run` as listed in --help; the console script dispatches it to runtime/ before this app loads
 │   ├── guard.py         # `guard` as listed in --help; the console script dispatches it to runtime/guard.py before this app loads (STORY-0176)
+│   ├── mcp.py           # `mcp` as listed in --help; the console script dispatches it to mcp_server.py before this app loads
 │   ├── diff.py          # diff command: MCP-aware diff for PR review / CI gates
 │   ├── baseline.py      # baseline sub-app: save / list / compare / delete / export
 │   ├── registry.py      # update-registry, verify
@@ -68,6 +69,7 @@ src/mcp_audit/
 ├── _network.py        # NetworkPolicy + require_offline_compatible() — centralised --offline mutual-exclusion enforcement for network-touching flags
 ├── _entry.py          # Console-script entry: dispatches `run` to runtime/ before the Typer app (and the scanner) is imported (EPIC-0009)
 ├── _star.py          # The one-time star note (stderr) after the first `scan`/`check` in a terminal; never in CI, a pipe, after --help or exit 2, or for run/guard; marker `<user-config-dir>/mcp-audit/star-asked` (0o600, O_EXCL so it shows once); `CREDENZO_NO_STAR_PROMPT`; no network (tests/test_star.py pins that); called by `_entry.main` after the Typer app exits
+├── mcp_server.py    # `credenzo mcp` (docs/mcp-server.md): stdlib stdio MCP server, dispatched by _entry.py like `run`; four read-only offline tools (vet_mcp_server, check_mcp_setup, list_mcp_servers, verify_mcp_lock), each runs the CLI in a child process with the star note off; arguments checked before any command line (package-name regex, existing paths, no leading '-'); check output shortened by summarize_check(); server.json + .github/workflows/publish-mcp-registry.yml list it in the MCP Registry; tests/test_mcp_server.py
 ├── _jcs.py            # RFC 8785 canonical JSON (moved from advisory/canonical.py, which re-exports it) so the `run` launch path can digest tools without the advisory package
 ├── runtime/           # `credenzo run` (EPIC-0009, docs/run.md), stdlib-only on the launch path (tests/test_runtime_entry.py, test_runtime_gate.py pin the imports)
 │   ├── cli.py         # argparse for run: --config/--server/--lock/--mode; gate → relay; exit 78 when enforce refuses

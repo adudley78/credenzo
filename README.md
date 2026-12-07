@@ -22,6 +22,25 @@ pip install credenzo
 
 Then run `credenzo check` for a one-page verdict on this machine. If Credenzo is useful to you, [star the repository](https://github.com/adudley78/credenzo/stargazers): a star is how other teams find it.
 
+## Ask Credenzo from your agent
+
+`credenzo mcp` is an MCP server. Your agent can vet an MCP server before it adds one, and check the servers you already have. Every tool is offline and read-only.
+
+```bash
+claude mcp add credenzo -- uvx credenzo@0.38.0 mcp
+```
+
+Or install the Claude Code plugin, which adds the server, a skill that vets each new server, and `/credenzo:vet` and `/credenzo:check`:
+
+```text
+/plugin marketplace add adudley78/credenzo
+/plugin install credenzo@credenzo
+```
+
+Then ask: "Before you add `@modelcontextprotocol/server-filesystem`, vet it with Credenzo." Tools, other clients and safety rules: [docs/mcp-server.md](docs/mcp-server.md).
+
+<!-- mcp-name: io.github.adudley78/credenzo -->
+
 ## Lock the MCP servers you approved
 
 ```bash
@@ -339,7 +358,7 @@ then post the diff as a PR comment via `github-script`:
 - uses: actions/checkout@v4
   with: { fetch-depth: 0 }
 
-- uses: adudley78/credenzo/setup-action@v0.37.0
+- uses: adudley78/credenzo/setup-action@v0.38.0
 
 - run: git checkout ${{ github.event.pull_request.base.sha }}
         && credenzo scan --format json -o base.json || true
@@ -507,7 +526,7 @@ Rug-pull state is stored per-config-set at `<user-config-dir>/mcp-audit/state/st
 
 All detection patterns are original implementations based on published security research — no code was copied from existing scanners. Sources include Invariant Labs' tool poisoning disclosure, CrowdStrike's MCP exfiltration research, CyberArk's agent attack demonstrations, the OWASP Agentic Top 10, and MITRE ATLAS agent-specific techniques. Supply chain patterns follow npm package naming conventions; credential patterns follow the publicly documented key formats from AWS, GitHub, OpenAI, Anthropic, Stripe, and others.
 
-11,330 tests validate detection accuracy and guard against regressions.
+11,390 tests validate detection accuracy and guard against regressions.
 
 See [PROVENANCE.md](PROVENANCE.md) for the full list of research sources, framework mappings, and contribution guidelines for new detection rules.
 
@@ -530,6 +549,7 @@ Every command is available to every user — no tier, no license required.
 | `credenzo diff <base> <head>` | `--format terminal\|json\|pr-comment`, `--severity-threshold`, `--output-file` | MCP-aware diff of two configuration states (directories, scan JSON files or git refs) for PR review and CI gates |
 | `credenzo lock` | `--verify`, `--resolve`, `--accept`, `--include-user`, `--connect`, `--save-tool-text`, `--if-present`, `--allow-unverified`, `--offline`, `--output`, `--format` | Write or verify a committable `mcp-lock.json` of approved MCP servers (and, with `--connect`, their tool definitions) for code review and CI drift detection |
 | `credenzo guard` | `--mode enforce\|monitor`, `--strict`, `--lock`, `--allow-server`, `--allow-source`, `--print-hook` | Claude Code `PreToolUse` hook: deny a call to an MCP tool or server that `mcp-lock.json` does not approve. Reads the hook event on stdin; never approves a call ([docs/guard.md](docs/guard.md)) |
+| `credenzo mcp` | — | Run Credenzo as a stdio MCP server: offline, read-only tools that vet a server before your agent adds it, check this machine's MCP setup and verify a project's lock ([docs/mcp-server.md](docs/mcp-server.md)) |
 | `credenzo verify` | `<package\|config-path>` | Verify server hashes: pass a package name (`@scope/pkg`), a config file path, or `--all` |
 | `credenzo version` | — | Print version string |
 | `credenzo update-registry` | — | Fetch the latest known-server registry from upstream |
@@ -636,9 +656,9 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Run mcp-audit
-        uses: adudley78/credenzo@v0.37.0
+        uses: adudley78/credenzo@v0.38.0
         with:
-          version: v0.37.0
+          version: v0.38.0
           severity-threshold: high
           upload-sarif: 'true'
 ```
@@ -700,7 +720,7 @@ Add this to your `.pre-commit-config.yaml` (`rev` is the current release; `pre-c
 ```yaml
 repos:
   - repo: https://github.com/adudley78/credenzo
-    rev: v0.37.0
+    rev: v0.38.0
     hooks:
       - id: mcp-audit
 ```
@@ -740,7 +760,7 @@ git clone https://github.com/adudley78/credenzo.git
 cd mcp-audit
 uv sync --all-extras
 
-uv run pytest                        # Run all 11,330 tests
+uv run pytest                        # Run all 11,390 tests
 uv run ruff check src/ tests/        # Lint
 uv run bandit -r src/                # Security audit of the scanner itself
 ```
