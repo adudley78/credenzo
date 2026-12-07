@@ -108,6 +108,7 @@ src/mcp_audit/
 │   ├── wrap.py                    # wrap / unwrap: launch local servers through `credenzo run`
 │   ├── run.py                     # `run` in --help; `_entry.py` dispatches it to runtime/
 │   ├── guard.py                   # `guard` in --help; `_entry.py` dispatches it to runtime/guard.py
+│   ├── mcp.py                     # `mcp` in --help; `_entry.py` dispatches it to mcp_server.py
 │   ├── diff.py                    # diff: MCP-aware diff for PR review and CI gates
 │   ├── baseline.py                # baseline: save / list / compare / delete / export
 │   ├── registry.py                # update-registry, verify
@@ -143,7 +144,8 @@ src/mcp_audit/
 ├── mcp_client.py                  # Live MCP connection for --connect
 ├── _paths.py                      # Find bundled data in source, wheel and frozen builds
 ├── _network.py                    # --offline mutual exclusion for network flags
-├── _entry.py                      # Console script; dispatches `run` and `guard` before Typer loads
+├── _entry.py                      # Console script; dispatches `run`, `guard` and `mcp` before Typer loads
+├── mcp_server.py                  # `credenzo mcp`: stdlib stdio MCP server, read-only offline tools (docs/mcp-server.md)
 ├── _brand.py                      # Repo/site URLs and the Markdown footer for shared reports
 ├── _star.py                       # One-time star note after the first terminal `scan`/`check`; no network
 ├── _jcs.py                        # RFC 8785 canonical JSON, stdlib only (used by `run`)
@@ -637,8 +639,8 @@ What each feature does is in `README.md`, `docs/README.md` (the index of every d
 Counts that `scripts/update_test_count.py` keeps in sync:
 
 - 8 analyzers: poisoning, credentials, transport, supply chain, rug-pull, toxic flow, config hygiene, auth
-- 11330 tests passing; `ruff check src/ tests/` clean (zero errors); `ruff format src/ tests/` clean (zero files requiring reformatting) — verify with `uv run pytest --collect-only -q` before each release
-- 35 top-level CLI commands: affected, vet, reach, check, fix, run, guard, wrap, unwrap, scan, discover, pin, diff, lock, dashboard, watch, version, update-registry, merge, verify, sast, sbom, push-nucleus, shadow, killchain, snapshot, register, advise, baseline (5 sub-commands: save, list, compare, delete, export), rule (3 sub-commands: validate, test, list), policy (3 sub-commands: validate, init, check), extensions (2 sub-commands: discover, scan), agent-files (2 sub-commands: discover, scan), plugins (2 sub-commands: discover, scan), feed (1 sub-command: verify) — verify with `credenzo --help` before each release
+- 11373 tests passing; `ruff check src/ tests/` clean (zero errors); `ruff format src/ tests/` clean (zero files requiring reformatting) — verify with `uv run pytest --collect-only -q` before each release
+- 36 top-level CLI commands: affected, vet, reach, check, fix, run, guard, mcp, wrap, unwrap, scan, discover, pin, diff, lock, dashboard, watch, version, update-registry, merge, verify, sast, sbom, push-nucleus, shadow, killchain, snapshot, register, advise, baseline (5 sub-commands: save, list, compare, delete, export), rule (3 sub-commands: validate, test, list), policy (3 sub-commands: validate, init, check), extensions (2 sub-commands: discover, scan), agent-files (2 sub-commands: discover, scan), plugins (2 sub-commands: discover, scan), feed (1 sub-command: verify) — verify with `credenzo --help` before each release
 - 56-entry curated dataset of legitimate MCP servers (`registry/known-servers.json`, `docs/registry.md`)
 - 42 community rules ship bundled; the breakdown is under "Data files at project root" above
 - Demo: 75 findings on a first scan of `demo/configs/` (67 once rug-pull state exists; 76 and 68 up to 0.33.0, before STORY-0171 moved the bare "do not mention" out of POISON-012; POISON-070 still reports that text). Recount before each release: `credenzo scan --path demo/configs/ --format json`. `tests/test_demo_scan_golden.py` pins the first-scan findings without CFHYG-001/002 (67) in `tests/golden/demo_scan_findings.json`

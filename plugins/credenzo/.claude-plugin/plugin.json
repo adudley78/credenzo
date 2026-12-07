@@ -1,0 +1,14 @@
+{
+  "name": "credenzo",
+  "displayName": "Credenzo",
+  "version": "0.38.0",
+  "description": "Vet an MCP server before Claude adds it, and check the MCP servers you already run. Offline, read-only.",
+  "author": {
+    "name": "Adam Dudley",
+    "url": "https://github.com/adudley78"
+  },
+  "homepage": "https://credenzo.io",
+  "repository": "https://github.com/adudley78/credenzo",
+  "license": "Apache-2.0",
+  "keywords": ["security", "mcp", "supply-chain", "mcp-servers", "vetting"]
+}

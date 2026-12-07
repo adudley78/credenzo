@@ -8,6 +8,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.38.0] - 2026-12-07
+
+**Upgrade note.** New command `credenzo mcp` and a Claude Code plugin. No existing command, output format or the lock file format changes.
+
+### Added
+
+- **`credenzo mcp`: Credenzo as an MCP server.** An agent can now ask Credenzo before it adds an MCP server. `claude mcp add credenzo -- uvx credenzo@0.38.0 mcp` adds it to Claude Code. Four tools: `vet_mcp_server` (the offline `vet` verdict: registry status, known CVEs, known malicious-package records, capabilities), `check_mcp_setup` (grade and findings for this machine's MCP configs, or one file), `list_mcp_servers` and `verify_mcp_lock` (`lock --verify --offline`). Every tool is offline and read-only: nothing is installed, started or written, and no network flag is passed. Arguments are checked before any command runs (a package must look like an npm or PyPI name, a path must exist, nothing can start with `-`). The server uses the standard library only, so it needs no extra. `server.json` and `.github/workflows/publish-mcp-registry.yml` list it in the official MCP Registry as `io.github.adudley78/credenzo` after each release. See `docs/mcp-server.md`.
+- **A Claude Code plugin and marketplace in this repository.** `/plugin marketplace add adudley78/credenzo` then `/plugin install credenzo@credenzo`. The plugin starts `uvx credenzo==0.38.0 mcp` (pinned), adds a `credenzo` skill that tells Claude to vet a server before it adds one, to stop on a known malicious package and to pin the version it installs, and adds `/credenzo:vet` and `/credenzo:check`. `plugins/credenzo/README.md` says what the plugin runs, reads, sends (nothing) and writes (nothing). `scripts/update_test_count.py` keeps the pinned version in the plugin and the docs equal to the release.
+
 ### Dependencies
 
 - **`watchdog` may be 7.x** (`>=4.0,<8.0`, was `<7.0`; Dependabot #371, which left `uv.lock` behind). The watcher tests pass on watchdog 7.1.1. `uv.lock` still resolves 5.0.3. CI uses `astral-sh/setup-uv` v10.4.0 (#372).

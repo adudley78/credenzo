@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "credenzo": {
+      "command": "uvx",
+      "args": ["credenzo==0.38.0", "mcp"]
+    }
+  }
+}
