@@ -441,31 +441,57 @@ def test_check_tool_runs_check_read_only(monkeypatch: pytest.MonkeyPatch) -> Non
     assert seen == [["check", "--json", "--read-only"]]
 
 
+def _scan_result(found: bool) -> object:
+    from mcp_audit.models import ScanResult, ScanScore
+
+    result = ScanResult()
+    result.clients_scanned = 1 if found else 0
+    result.servers_found = 1 if found else 0
+    if found:
+        result.score = ScanScore(
+            numeric=100, grade="A", positive_signals=[], deductions=[]
+        )
+    return result
+
+
+@pytest.mark.parametrize(
+    "output", [["--json"], [], ["--verbose"]], ids=["json", "verdict", "verbose"]
+)
+@pytest.mark.parametrize("read_only", [True, False], ids=["read-only", "plain"])
 def test_check_read_only_sends_no_ping_and_keeps_no_drift_record(
-    monkeypatch: pytest.MonkeyPatch,
+    monkeypatch: pytest.MonkeyPatch, output: list[str], read_only: bool
 ) -> None:
-    """``check --read-only`` skips the drift records and the registration ping."""
+    """Each output path of ``check`` pings a registered user unless --read-only."""
     from typer.testing import CliRunner
 
     from mcp_audit.cli import app
     from mcp_audit.cli import check as check_mod
 
     calls: dict[str, object] = {}
+    pings: list[object] = []
 
     def fake_run_scan(**kwargs: object) -> object:
         calls.update(kwargs)
-        raise RuntimeError("stop after the arguments are seen")
+        return _scan_result(found=True)
 
     monkeypatch.setattr(check_mod, "run_scan", fake_run_scan)
+    monkeypatch.setattr(check_mod._reg_manager, "load_registration", lambda: object())
+    monkeypatch.setattr(check_mod, "print_check_results", lambda *_a, **_k: None)
+    monkeypatch.setattr(check_mod, "print_results", lambda *_a, **_k: None)
     monkeypatch.setattr(
-        check_mod._reg_client,
-        "post_ping",
-        lambda *_a, **_k: pytest.fail("read-only check must not ping"),
+        check_mod._reg_client, "post_ping", lambda *a, **_k: pings.append(a) or True
     )
-    CliRunner().invoke(app, ["check", "--json", "--read-only"])
-    assert calls["skip_rug_pull"] is True
-    assert calls["guardrail_drift"] is False
-    assert check_mod._maybe_ping("A", None, read_only=True) is None  # type: ignore[arg-type]
+    args = ["check", "--no-lock", *output] + (["--read-only"] if read_only else [])
+    result = CliRunner().invoke(app, args)
+    assert result.exception is None or isinstance(result.exception, SystemExit), (
+        result.output
+    )
+    assert calls["skip_rug_pull"] is read_only
+    assert calls["guardrail_drift"] is (not read_only)
+    if read_only:
+        assert pings == [], "read-only check must not ping"
+    else:
+        assert len(pings) == 1, "control: a plain check pings a registered user"
 
 
 def _child_env(home: Path) -> dict[str, str]:

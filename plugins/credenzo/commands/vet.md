@@ -8,7 +8,7 @@ Call the `vet_mcp_server` tool of the `credenzo` MCP server with `package` set t
 Then report, in this order:
 
 1. Known malicious-package records (`malicious`, and `other_ecosystem_malicious` for the same name in the other registry). If there is one in `malicious`, say clearly: do not install this package.
-2. A typosquat (`typosquat_of`): name the real server it imitates, and say do not install this package.
+2. A typosquat (`typosquat_of`): stop. Name the real server whose name it is close to, and ask the user which one they meant.
 3. Known CVEs and the fixed version.
 4. Registry status and maintainer. If the package is not listed, say that Credenzo has no record of it, which is not proof that it is safe.
 5. The capabilities the server gets (file read, file write, network, shell). For a package that is not listed, an empty list means "not known".
