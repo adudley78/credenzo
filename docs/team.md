@@ -38,6 +38,11 @@ hours. You get no licence key and you add no secret for the licence.
 To move a subscription to a different organization, cancel it and subscribe
 again.
 
+You can cancel at any time. The alerts continue until the end of the month
+that you paid for. If you ask within 14 days of your first payment, you get
+all of it back. The full rules are in the [terms of service](terms.md). To ask
+a question, see [contact.md](contact.md).
+
 ## Set it up
 
 1. Write the lock and commit it ([lock.md](lock.md)):
