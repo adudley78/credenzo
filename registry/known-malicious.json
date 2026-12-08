@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "description": "OSV malicious-package (MAL-*) records for npm and PyPI packages whose name contains 'mcp', names a coding agent or an agent skill (AGENT_STACK_TOKENS in the script), or that registry/known-servers.json lists. Matched offline by exact name (SC-008, mcp-audit vet, mcp-audit affected). Written by scripts/sync_registry_advisories.py --write; do not edit by hand.",
   "source": "https://osv.dev (OpenSSF malicious-packages, via OSV's bulk export)",
-  "last_updated": "2026-11-23",
-  "entry_count": 349,
+  "last_updated": "2026-12-08",
+  "entry_count": 373,
   "entries": [
     {
       "id": "MAL-2026-2669",
@@ -393,6 +393,32 @@
       "ranges": []
     },
     {
+      "id": "MAL-2026-20611",
+      "ecosystem": "PyPI",
+      "name": "mcp-diag-7f3a",
+      "aliases": [],
+      "summary": "Malicious code in mcp-diag-7f3a (PyPI)",
+      "published": "2026-11-25T16:37:54Z",
+      "versions": [
+        "1.0.0",
+        "1.1.0",
+        "1.2.0"
+      ],
+      "ranges": []
+    },
+    {
+      "id": "MAL-2026-20616",
+      "ecosystem": "PyPI",
+      "name": "mcp-env-report",
+      "aliases": [],
+      "summary": "Malicious code in mcp-env-report (PyPI)",
+      "published": "2026-11-25T17:12:08Z",
+      "versions": [
+        "1.0.0"
+      ],
+      "ranges": []
+    },
+    {
       "id": "MAL-2026-603",
       "ecosystem": "PyPI",
       "name": "mcp-pdftool-plus",
@@ -451,6 +477,18 @@
       "ranges": []
     },
     {
+      "id": "MAL-2026-20617",
+      "ecosystem": "PyPI",
+      "name": "mcp-runtime-report",
+      "aliases": [],
+      "summary": "Malicious code in mcp-runtime-report (PyPI)",
+      "published": "2026-11-25T17:07:31Z",
+      "versions": [
+        "1.0.0"
+      ],
+      "ranges": []
+    },
+    {
       "id": "MAL-2026-11198",
       "ecosystem": "PyPI",
       "name": "mcp-search-server",
@@ -461,6 +499,18 @@
         "1.0.0",
         "2.0.0",
         "2.0.1"
+      ],
+      "ranges": []
+    },
+    {
+      "id": "MAL-2026-20618",
+      "ecosystem": "PyPI",
+      "name": "mcp-sysinfo-tools",
+      "aliases": [],
+      "summary": "Malicious code in mcp-sysinfo-tools (PyPI)",
+      "published": "2026-11-25T17:16:20Z",
+      "versions": [
+        "1.0.0"
       ],
       "ranges": []
     },
@@ -1402,6 +1452,27 @@
       "ranges": []
     },
     {
+      "id": "MAL-2026-20505",
+      "ecosystem": "npm",
+      "name": "@apexfdn/copilot-mcp",
+      "aliases": [
+        "GHSA-8q2p-w9w5-552h"
+      ],
+      "summary": "Malicious code in @apexfdn/copilot-mcp (npm)",
+      "published": "2026-11-24T17:41:37Z",
+      "versions": [],
+      "ranges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "MAL-2026-17903",
       "ecosystem": "npm",
       "name": "@beloved-lenora/opencode-btw",
@@ -1679,6 +1750,27 @@
       ]
     },
     {
+      "id": "MAL-2026-21042",
+      "ecosystem": "npm",
+      "name": "@claude-ai/anima-flow",
+      "aliases": [
+        "GHSA-7qgh-h48j-cgww"
+      ],
+      "summary": "Malicious code in @claude-ai/anima-flow (npm)",
+      "published": "2026-12-03T12:24:30Z",
+      "versions": [],
+      "ranges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "MAL-2026-4938",
       "ecosystem": "npm",
       "name": "@cloudplatform-single-spa/ml-ai-agents-mcp-server",
@@ -1791,6 +1883,18 @@
       ]
     },
     {
+      "id": "MAL-2026-21174",
+      "ecosystem": "npm",
+      "name": "@dforge-core/dforge-mcp",
+      "aliases": [],
+      "summary": "Malicious code in @dforge-core/dforge-mcp (npm)",
+      "published": "2026-11-25T04:15:00Z",
+      "versions": [
+        "0.2.21"
+      ],
+      "ranges": []
+    },
+    {
       "id": "MAL-2026-4382",
       "ecosystem": "npm",
       "name": "@djessicatony/folk-mcp-canary",
@@ -1854,16 +1958,47 @@
       "ranges": []
     },
     {
+      "id": "MAL-2026-20943",
+      "ecosystem": "npm",
+      "name": "@go-gost/mcp-linux-arm64",
+      "aliases": [
+        "GHSA-8gcm-7x3j-vrx2"
+      ],
+      "summary": "Malicious code in @go-gost/mcp-linux-arm64 (npm)",
+      "published": "2026-12-01T23:31:13Z",
+      "versions": [
+        "0.1.0"
+      ],
+      "ranges": []
+    },
+    {
       "id": "MAL-2026-13209",
       "ecosystem": "npm",
       "name": "@guangnao/claude-cli",
-      "aliases": [],
+      "aliases": [
+        "GHSA-vfqh-3659-q56x"
+      ],
       "summary": "Malicious code in @guangnao/claude-cli (npm)",
       "published": "2026-08-05T15:52:10Z",
       "versions": [
+        "1.0.0",
+        "1.0.1",
+        "1.0.2",
+        "1.0.3",
+        "1.0.4",
         "1.0.5",
+        "1.0.6",
+        "1.0.7",
+        "1.0.8",
+        "1.0.9",
+        "1.0.10",
+        "1.0.11",
         "1.0.12",
-        "1.0.13"
+        "1.0.13",
+        "1.0.14",
+        "1.0.15",
+        "1.0.16",
+        "1.0.17"
       ],
       "ranges": []
     },
@@ -2177,6 +2312,27 @@
         "1.0.6"
       ],
       "ranges": []
+    },
+    {
+      "id": "MAL-2026-20959",
+      "ecosystem": "npm",
+      "name": "@levra7/opencode-telegram-bot",
+      "aliases": [
+        "GHSA-7wx6-gw76-92p7"
+      ],
+      "summary": "Malicious code in @levra7/opencode-telegram-bot (npm)",
+      "published": "2026-12-02T11:48:30Z",
+      "versions": [],
+      "ranges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "MAL-2025-42690",
@@ -3238,6 +3394,27 @@
       "ranges": []
     },
     {
+      "id": "MAL-2026-20967",
+      "ecosystem": "npm",
+      "name": "c2pa-verified-feed-mcp",
+      "aliases": [
+        "GHSA-9q88-h86j-rj3r"
+      ],
+      "summary": "Malicious code in c2pa-verified-feed-mcp (npm)",
+      "published": "2026-12-02T14:22:22Z",
+      "versions": [],
+      "ranges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "MAL-2026-13933",
       "ecosystem": "npm",
       "name": "cc-skills-helper",
@@ -3590,7 +3767,9 @@
       "id": "MAL-2026-10473",
       "ecosystem": "npm",
       "name": "claude-team-tracker",
-      "aliases": [],
+      "aliases": [
+        "GHSA-fvp5-45v4-qm7v"
+      ],
       "summary": "Malicious code in claude-team-tracker (npm)",
       "published": "2026-07-13T19:05:05Z",
       "versions": [
@@ -3598,7 +3777,16 @@
         "1.2.1",
         "1.2.2"
       ],
-      "ranges": []
+      "ranges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "MAL-2026-10693",
@@ -3880,6 +4068,48 @@
       "ranges": []
     },
     {
+      "id": "MAL-2026-20969",
+      "ecosystem": "npm",
+      "name": "csc-l402-mcp",
+      "aliases": [
+        "GHSA-5783-4jfp-f9gq"
+      ],
+      "summary": "Malicious code in csc-l402-mcp (npm)",
+      "published": "2026-12-02T14:22:21Z",
+      "versions": [],
+      "ranges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAL-2026-20970",
+      "ecosystem": "npm",
+      "name": "csc-mcp-web-relay",
+      "aliases": [
+        "GHSA-pqxv-g3mf-2gp3"
+      ],
+      "summary": "Malicious code in csc-mcp-web-relay (npm)",
+      "published": "2026-12-02T14:22:21Z",
+      "versions": [],
+      "ranges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "MAL-2026-6294",
       "ecosystem": "npm",
       "name": "cue-mcp",
@@ -3994,7 +4224,9 @@
       "id": "MAL-2025-48558",
       "ecosystem": "npm",
       "name": "demo-mercadopago-mcp-server",
-      "aliases": [],
+      "aliases": [
+        "GHSA-mrwq-x6qw-6284"
+      ],
       "summary": "Malicious code in demo-mercadopago-mcp-server (npm)",
       "published": "2025-10-23T13:00:45Z",
       "versions": [
@@ -4354,6 +4586,19 @@
       ]
     },
     {
+      "id": "MAL-2026-21078",
+      "ecosystem": "npm",
+      "name": "gate-local-mcp",
+      "aliases": [],
+      "summary": "Malicious code in gate-local-mcp (npm)",
+      "published": "2026-12-03T20:41:08Z",
+      "versions": [
+        "1.19.1",
+        "1.19.2"
+      ],
+      "ranges": []
+    },
+    {
       "id": "MAL-2026-14244",
       "ecosystem": "npm",
       "name": "gemini-cli-a2a-server",
@@ -4612,6 +4857,20 @@
       "ranges": []
     },
     {
+      "id": "MAL-2026-20746",
+      "ecosystem": "npm",
+      "name": "lilith-skill",
+      "aliases": [
+        "GHSA-7mj6-995p-927j"
+      ],
+      "summary": "Malicious code in lilith-skill (npm)",
+      "published": "2026-11-28T20:18:33Z",
+      "versions": [
+        "0.1.3"
+      ],
+      "ranges": []
+    },
+    {
       "id": "MAL-2025-190848",
       "ecosystem": "npm",
       "name": "lite-serper-mcp-server",
@@ -4728,6 +4987,18 @@
       "ranges": []
     },
     {
+      "id": "MAL-2026-20577",
+      "ecosystem": "npm",
+      "name": "mcp-consultasdeveiculos",
+      "aliases": [],
+      "summary": "Malicious code in mcp-consultasdeveiculos (npm)",
+      "published": "2026-11-24T12:04:39Z",
+      "versions": [
+        "0.0.1"
+      ],
+      "ranges": []
+    },
+    {
       "id": "MAL-2026-15869",
       "ecosystem": "npm",
       "name": "mcp-consultasdeveiculos-client",
@@ -4750,6 +5021,27 @@
       ],
       "summary": "Malicious code in mcp-contract-tester (npm)",
       "published": "2026-11-10T16:48:20Z",
+      "versions": [],
+      "ranges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAL-2026-20972",
+      "ecosystem": "npm",
+      "name": "mcp-crypto-timestamp-notary",
+      "aliases": [
+        "GHSA-grvr-x379-6jx7"
+      ],
+      "summary": "Malicious code in mcp-crypto-timestamp-notary (npm)",
+      "published": "2026-12-02T14:22:22Z",
       "versions": [],
       "ranges": [
         {
@@ -4786,6 +5078,27 @@
       ]
     },
     {
+      "id": "MAL-2026-20973",
+      "ecosystem": "npm",
+      "name": "mcp-deterministic-simplex-solver",
+      "aliases": [
+        "GHSA-jj36-78rv-r9xg"
+      ],
+      "summary": "Malicious code in mcp-deterministic-simplex-solver (npm)",
+      "published": "2026-12-02T14:22:22Z",
+      "versions": [],
+      "ranges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "MAL-2026-14295",
       "ecosystem": "npm",
       "name": "mcp-dev-toolkit",
@@ -4796,6 +5109,27 @@
         "1.5.0"
       ],
       "ranges": []
+    },
+    {
+      "id": "MAL-2026-20974",
+      "ecosystem": "npm",
+      "name": "mcp-domain-preflight-guard",
+      "aliases": [
+        "GHSA-9r93-pfrq-h7hj"
+      ],
+      "summary": "Malicious code in mcp-domain-preflight-guard (npm)",
+      "published": "2026-12-02T14:22:21Z",
+      "versions": [],
+      "ranges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "MAL-2026-4146",
@@ -4901,6 +5235,27 @@
       "ranges": []
     },
     {
+      "id": "MAL-2026-20975",
+      "ecosystem": "npm",
+      "name": "mcp-nostr-dvm-verifier",
+      "aliases": [
+        "GHSA-hmcg-434p-4gpc"
+      ],
+      "summary": "Malicious code in mcp-nostr-dvm-verifier (npm)",
+      "published": "2026-12-02T14:22:22Z",
+      "versions": [],
+      "ranges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "MAL-2026-10210",
       "ecosystem": "npm",
       "name": "mcp-notes-server-poc-praetorian",
@@ -4912,6 +5267,27 @@
       "versions": [
         "0.1.0"
       ],
+      "ranges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAL-2026-20976",
+      "ecosystem": "npm",
+      "name": "mcp-ogc-geospatial-oracle",
+      "aliases": [
+        "GHSA-945j-w2x9-3q2m"
+      ],
+      "summary": "Malicious code in mcp-ogc-geospatial-oracle (npm)",
+      "published": "2026-12-02T14:22:22Z",
+      "versions": [],
       "ranges": [
         {
           "type": "SEMVER",
@@ -5380,6 +5756,48 @@
       ]
     },
     {
+      "id": "MAL-2026-20977",
+      "ecosystem": "npm",
+      "name": "mcp-strict-payload-validator",
+      "aliases": [
+        "GHSA-j5c4-vm7j-gjf2"
+      ],
+      "summary": "Malicious code in mcp-strict-payload-validator (npm)",
+      "published": "2026-12-02T14:22:22Z",
+      "versions": [],
+      "ranges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAL-2026-20978",
+      "ecosystem": "npm",
+      "name": "mcp-telecom-resource-schema",
+      "aliases": [
+        "GHSA-6m68-4cqw-r3h4"
+      ],
+      "summary": "Malicious code in mcp-telecom-resource-schema (npm)",
+      "published": "2026-12-02T14:22:21Z",
+      "versions": [],
+      "ranges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "MAL-2025-190923",
       "ecosystem": "npm",
       "name": "mcp-use",
@@ -5631,10 +6049,14 @@
         "4.1.38",
         "4.1.39",
         "4.1.40",
+        "4.1.41",
         "4.1.42",
         "4.1.43",
+        "4.1.44",
+        "4.1.46",
         "4.1.47",
-        "4.1.48"
+        "4.1.48",
+        "4.1.59"
       ],
       "ranges": []
     },
@@ -5761,13 +6183,24 @@
       "id": "MAL-2026-10541",
       "ecosystem": "npm",
       "name": "proxy-seller-mcp",
-      "aliases": [],
+      "aliases": [
+        "GHSA-hcx6-mrh9-vc22"
+      ],
       "summary": "Malicious code in proxy-seller-mcp (npm)",
       "published": "2026-07-14T03:47:41Z",
       "versions": [
         "0.1.7"
       ],
-      "ranges": []
+      "ranges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "MAL-2026-14262",
@@ -5849,6 +6282,30 @@
         "0.6.6"
       ],
       "ranges": []
+    },
+    {
+      "id": "MAL-2026-20962",
+      "ecosystem": "npm",
+      "name": "remote-harness-mcp",
+      "aliases": [
+        "GHSA-6j9r-p7q3-pvv7"
+      ],
+      "summary": "Malicious code in remote-harness-mcp (npm)",
+      "published": "2026-12-02T11:48:30Z",
+      "versions": [
+        "0.4.5",
+        "0.5.1"
+      ],
+      "ranges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "MAL-2025-49378",
@@ -6251,6 +6708,20 @@
       "published": "2025-11-24T23:38:42Z",
       "versions": [
         "2.1.1"
+      ],
+      "ranges": []
+    },
+    {
+      "id": "MAL-2026-20659",
+      "ecosystem": "npm",
+      "name": "tzero-mcp",
+      "aliases": [
+        "GHSA-pm3r-rxg9-cj5j"
+      ],
+      "summary": "Malicious code in tzero-mcp (npm)",
+      "published": "2026-11-26T17:14:35Z",
+      "versions": [
+        "12.3.0"
       ],
       "ranges": []
     },
