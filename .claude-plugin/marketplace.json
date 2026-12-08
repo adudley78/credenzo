@@ -1,0 +1,17 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "credenzo",
+  "description": "Credenzo: the taste test for agent tools. Vet MCP servers before your agent uses them.",
+  "owner": {
+    "name": "Adam Dudley",
+    "url": "https://github.com/adudley78"
+  },
+  "plugins": [
+    {
+      "name": "credenzo",
+      "source": "./plugins/credenzo",
+      "category": "security",
+      "tags": ["security", "mcp", "supply-chain"]
+    }
+  ]
+}

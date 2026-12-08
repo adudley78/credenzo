@@ -73,8 +73,8 @@ a question, see [contact.md](contact.md).
        runs-on: ubuntu-latest
        steps:
          - uses: actions/checkout@v4
-         - uses: adudley78/credenzo/setup-action@v0.37.0
-         - uses: adudley78/credenzo/team@v0.37.0
+         - uses: adudley78/credenzo/setup-action@v0.38.0
+         - uses: adudley78/credenzo/team@v0.38.0
            with:
              alert-webhook: ${{ secrets.MCP_ALERT_WEBHOOK }}
    ```
@@ -116,7 +116,7 @@ the lock.
         with:
           python-version: "3.12"
       - run: pip install 'credenzo[mcp]'
-      - uses: adudley78/credenzo/team@v0.37.0
+      - uses: adudley78/credenzo/team@v0.38.0
         with:
           connect: "true"
         env:

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.adudley78/credenzo",
+  "title": "Credenzo",
+  "description": "Vet an MCP server before your agent installs it. Offline, read-only checks.",
+  "version": "0.38.0",
+  "websiteUrl": "https://credenzo.io",
+  "repository": {
+    "url": "https://github.com/adudley78/credenzo",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "credenzo",
+      "version": "0.38.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}

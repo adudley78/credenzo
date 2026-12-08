@@ -153,6 +153,15 @@ def check(
             "server, if one exists."
         ),
     ),
+    read_only: bool = typer.Option(  # noqa: B008
+        False,
+        "--read-only",
+        help=(
+            "Write nothing and send nothing: skip the drift records (rug-pull, "
+            "instruction-file and guardrail drift, which a check updates) and "
+            "the registration ping. `credenzo mcp` uses it."
+        ),
+    ),
 ) -> None:
     """One-command security verdict: grade, top findings, and fix hints.
 
@@ -200,8 +209,8 @@ def check(
     try:
         result = run_scan(
             extra_paths=extra_paths,
-            skip_rug_pull=False,
-            guardrail_drift=True,
+            skip_rug_pull=read_only,
+            guardrail_drift=not read_only,
         )
     except Exception as exc:  # noqa: BLE001
         con.print(f"[red]Scan error:[/red] {exc}")
@@ -246,26 +255,26 @@ def check(
             )
             raise typer.Exit(2)
         _write_pdf_report(result, output_file, org, con)
-        _maybe_ping(grade, con)
+        _maybe_ping(grade, con, read_only=read_only)
         raise typer.Exit(_exit_code(result))
 
     # ── JSON output ───────────────────────────────────────────────────────────
     if json_flag:
         _write_json(result)
         # stdout is the JSON document; a ping-failure line must not follow it.
-        _maybe_ping(grade, con)
+        _maybe_ping(grade, con, read_only=read_only)
         raise typer.Exit(_exit_code(result))
 
     # ── Verbose output ────────────────────────────────────────────────────────
     if verbose:
         print_results(result, console=console)
-        _maybe_ping(grade, console)
+        _maybe_ping(grade, console, read_only=read_only)
         raise typer.Exit(_exit_code(result))
 
     # ── One-page verdict ──────────────────────────────────────────────────────
     reg_config = _reg_manager.load_registration()
     print_check_results(result, console=console, registration=reg_config)
-    _maybe_ping(grade, console)
+    _maybe_ping(grade, console, read_only=read_only)
 
     # ── Optional post-scan registration prompt ────────────────────────────────
     if register_flag and reg_config is None:
@@ -285,8 +294,13 @@ def _write_json(result: ScanResult) -> None:
     sys.stdout.write("\n")
 
 
-def _maybe_ping(grade: str, console: Console) -> None:
-    """Fire an anonymous ping if the user is registered; log dim warning on failure."""
+def _maybe_ping(grade: str, console: Console, *, read_only: bool = False) -> None:
+    """Fire an anonymous ping if the user is registered; log dim warning on failure.
+
+    ``read_only`` (``check --read-only``) sends nothing.
+    """
+    if read_only:
+        return
     config = _reg_manager.load_registration()
     if config is None:
         return
