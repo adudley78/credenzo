@@ -7,10 +7,24 @@ name: Test setup-mcp-audit action
 #   test-latest  — installs the latest release; validates `mcp-audit version`
 #   test-pinned  — installs a specific tag; validates `mcp-audit version`
 
+# It runs when the setup action or this file changes, once a day (a release
+# can break the download without a change here), and by hand. Not on every
+# push: each run takes two macOS runners, and on 2026-12-07 and 2026-12-08
+# macOS jobs of CI waited for a runner until their time limit and were
+# cancelled, which made `main` red. None of these jobs is a required check.
 on:
   push:
     branches: [main]
+    paths:
+      - 'setup-action/**'
+      - '.github/workflows/test-setup-action.yml'
   pull_request:
+    paths:
+      - 'setup-action/**'
+      - '.github/workflows/test-setup-action.yml'
+  schedule:
+    - cron: '17 7 * * *'
+  workflow_dispatch:
 
 # Least privilege by default (2026-11 hardening): jobs that need more
 # declare it themselves.
