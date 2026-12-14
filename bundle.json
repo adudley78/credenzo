@@ -1,24 +1,24 @@
 {
   "kind": "mcp-audit-data-bundle",
   "schema_version": 1,
-  "created_at": "2026-12-06T21:33:11Z",
-  "feed_index_sha256": "801fda80ab9e6565e744a3bc9a59c0ddf540bf65c805fe47b80f417a40f4d59e",
+  "created_at": "2026-12-14T04:41:18Z",
+  "feed_index_sha256": "9e779006688c2e0b5586deace7a6b35d6f8302546e1d0f0d6a462135bdaa9e5e",
   "files": {
     "data/known-servers.json": {
       "sha256": "41a7f33b5b72fea639ab8201850331ff7d1c869fa2a1f962fdf3756e3a68a657",
       "bytes": 85972
     },
     "data/known-malicious.json": {
-      "sha256": "89f29eb58b697f694fa09434968de60c65cbb4e525a1c6baf9bd17e681892b53",
-      "bytes": 148256
+      "sha256": "fc238348ddc2731085d721365850b9e13fcf3ccec2b1a350a2e3425cf95454c1",
+      "bytes": 158757
     },
     "data/research-records.json": {
       "sha256": "b1afbefbd652348e02c9e12376d1caa04359be04155f0b7091cec64758613be8",
       "bytes": 14903
     },
     "data/exploit-signals.json": {
-      "sha256": "221743740c76fa4d76d7ab496e17ec51c34b5a8b0d4dd2a2afd6c24eab959b7b",
-      "bytes": 223572
+      "sha256": "b29a96ac9a15ce3f0af1fea219e1733e5d1e75b3fc9838f2563ed1fe812fc22d",
+      "bytes": 224925
     }
   }
 }
