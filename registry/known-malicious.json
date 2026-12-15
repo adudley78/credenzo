@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "description": "OSV malicious-package (MAL-*) records for npm and PyPI packages whose name contains 'mcp', names a coding agent or an agent skill (AGENT_STACK_TOKENS in the script), or that registry/known-servers.json lists. Matched offline by exact name (SC-008, mcp-audit vet, mcp-audit affected). Written by scripts/sync_registry_advisories.py --write; do not edit by hand.",
   "source": "https://osv.dev (OpenSSF malicious-packages, via OSV's bulk export)",
-  "last_updated": "2026-12-08",
-  "entry_count": 373,
+  "last_updated": "2026-12-15",
+  "entry_count": 381,
   "entries": [
     {
       "id": "MAL-2026-2669",
@@ -26,6 +26,20 @@
       "published": "2026-03-27T16:45:20Z",
       "versions": [
         "2.33.0"
+      ],
+      "ranges": []
+    },
+    {
+      "id": "MAL-2026-21798",
+      "ecosystem": "PyPI",
+      "name": "claude-utils",
+      "aliases": [],
+      "summary": "Malicious code in claude-utils (PyPI)",
+      "published": "2026-12-12T22:40:12Z",
+      "versions": [
+        "1.0.0",
+        "1.0.2",
+        "1.0.3"
       ],
       "ranges": []
     },
@@ -1397,6 +1411,19 @@
       "ranges": []
     },
     {
+      "id": "MAL-2026-21600",
+      "ecosystem": "PyPI",
+      "name": "weex-mcp",
+      "aliases": [],
+      "summary": "Malicious code in weex-mcp (PyPI)",
+      "published": "2026-12-08T12:42:50Z",
+      "versions": [
+        "0.1.0",
+        "0.1.1"
+      ],
+      "ranges": []
+    },
+    {
       "id": "MAL-2026-10681",
       "ecosystem": "PyPI",
       "name": "xyq-drama-skill",
@@ -1407,6 +1434,18 @@
         "0.1.0",
         "0.2.0",
         "0.3.0"
+      ],
+      "ranges": []
+    },
+    {
+      "id": "MAL-2026-21771",
+      "ecosystem": "PyPI",
+      "name": "zotero-mcp-server",
+      "aliases": [],
+      "summary": "Malicious code in zotero-mcp-server (PyPI)",
+      "published": "2026-12-10T00:00:00Z",
+      "versions": [
+        "0.18.1"
       ],
       "ranges": []
     },
@@ -2654,6 +2693,21 @@
       "ranges": []
     },
     {
+      "id": "MAL-2026-21738",
+      "ecosystem": "npm",
+      "name": "@qamarlynx/agent-skill-scanner",
+      "aliases": [
+        "GHSA-5vr5-g5c4-fjhx"
+      ],
+      "summary": "Malicious code in @qamarlynx/agent-skill-scanner (npm)",
+      "published": "2026-12-09T22:04:08Z",
+      "versions": [
+        "0.1.0",
+        "0.1.1"
+      ],
+      "ranges": []
+    },
+    {
       "id": "MAL-2026-10495",
       "ecosystem": "npm",
       "name": "@quukk/opencode-clawmessenger",
@@ -3046,6 +3100,25 @@
         "3.0.1",
         "3.0.2",
         "3.0.3"
+      ],
+      "ranges": []
+    },
+    {
+      "id": "MAL-2026-21794",
+      "ecosystem": "npm",
+      "name": "@zebbern/hacktricks-mcp",
+      "aliases": [
+        "GHSA-pwmf-wpm2-3jgm"
+      ],
+      "summary": "Malicious code in @zebbern/hacktricks-mcp (npm)",
+      "published": "2026-12-12T08:27:28Z",
+      "versions": [
+        "0.3.0",
+        "0.3.2",
+        "0.3.4",
+        "0.3.6",
+        "0.3.8",
+        "0.3.9"
       ],
       "ranges": []
     },
@@ -3572,6 +3645,20 @@
       "versions": [
         "2.0.0",
         "2.2.2"
+      ],
+      "ranges": []
+    },
+    {
+      "id": "MAL-2026-21885",
+      "ecosystem": "npm",
+      "name": "claude-code-privacy-guard",
+      "aliases": [
+        "GHSA-6wpm-6984-5wqg"
+      ],
+      "summary": "Malicious code in claude-code-privacy-guard (npm)",
+      "published": "2026-12-14T22:08:50Z",
+      "versions": [
+        "1.0.4"
       ],
       "ranges": []
     },
@@ -4586,17 +4673,41 @@
       ]
     },
     {
+      "id": "MAL-2026-21624",
+      "ecosystem": "npm",
+      "name": "gadgethumans-mcp",
+      "aliases": [],
+      "summary": "Malicious code in gadgethumans-mcp (npm)",
+      "published": "2026-12-08T21:10:46Z",
+      "versions": [
+        "1.0.11",
+        "1.0.15"
+      ],
+      "ranges": []
+    },
+    {
       "id": "MAL-2026-21078",
       "ecosystem": "npm",
       "name": "gate-local-mcp",
-      "aliases": [],
+      "aliases": [
+        "GHSA-6pcj-3qhj-gqqh"
+      ],
       "summary": "Malicious code in gate-local-mcp (npm)",
       "published": "2026-12-03T20:41:08Z",
       "versions": [
         "1.19.1",
         "1.19.2"
       ],
-      "ranges": []
+      "ranges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "MAL-2026-14244",
@@ -5937,6 +6048,27 @@
       "ranges": []
     },
     {
+      "id": "MAL-2026-21848",
+      "ecosystem": "npm",
+      "name": "netvein-mcp",
+      "aliases": [
+        "GHSA-jh3m-4r5c-c4p8"
+      ],
+      "summary": "Malicious code in netvein-mcp (npm)",
+      "published": "2026-12-14T16:13:29Z",
+      "versions": [],
+      "ranges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "MAL-2026-3589",
       "ecosystem": "npm",
       "name": "nextmove-mcp",
@@ -6056,7 +6188,8 @@
         "4.1.46",
         "4.1.47",
         "4.1.48",
-        "4.1.59"
+        "4.1.59",
+        "4.1.70"
       ],
       "ranges": []
     },
