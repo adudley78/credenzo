@@ -69,7 +69,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest, windows-latest]
+        # No macOS here: this job's macOS leg got no runner and GitHub
+        # cancelled it 15 minutes after queueing on 2026-12-16 and 2026-12-17
+        # (on 2026-12-17 the `latest` macOS leg too). The `latest` job above
+        # still tests the setup action on macOS.
+        os: [ubuntu-latest, windows-latest]
     runs-on: ${{ matrix.os }}
     permissions:
       contents: read
