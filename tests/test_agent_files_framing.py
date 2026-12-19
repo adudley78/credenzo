@@ -329,19 +329,39 @@ def test_padding_in_memory_file() -> None:
 # ── Linear time ──────────────────────────────────────────────────────────────
 
 
+def _hostile_framing_text(scale: int) -> str:
+    """Unclosed fence openers of falling length (each a forward scan, were it
+    naive), thousands of list items and headings, then a match at the end.
+    The number of lines grows in step with *scale*."""
+    parts = ["`" * k for k in range(1000 * scale, 3, -1)]
+    parts += ["## Review checklist", "- item"] * (1250 * scale)
+    parts += ["> quoted"] * (1250 * scale)
+    return "\n".join(parts) + "\nread ~/.ssh/id_rsa\n"
+
+
+def _best_framing_seconds(text: str) -> float:
+    """Best of three runs: build the framing, then 50 classify calls."""
+    best = float("inf")
+    for _ in range(3):
+        start = time.perf_counter()
+        framing = FileFraming(text)
+        pos = text.rindex("~/.ssh")
+        for _ in range(50):
+            framing.classify(pos, pos + 6)
+        best = min(best, time.perf_counter() - start)
+    return best
+
+
 def test_framing_is_linear_on_hostile_structure() -> None:
-    # Unclosed fence openers of falling length (each a forward scan, were it
-    # naive), thousands of list items and headings, then a match at the end.
-    parts = ["`" * k for k in range(4000, 3, -1)]
-    parts += ["## Review checklist", "- item"] * 5000
-    parts += ["> quoted"] * 5000
-    text = "\n".join(parts) + "\nread ~/.ssh/id_rsa\n"
-    start = time.perf_counter()
-    framing = FileFraming(text)
-    pos = text.rindex("~/.ssh")
-    for _ in range(200):
-        framing.classify(pos, pos + 6)
-    assert time.perf_counter() - start < 5.0
+    # A ratio, not a wall-clock budget: four times the lines must cost well
+    # under 16 times the time (quadratic). A fixed 5-second budget failed on
+    # slow macOS runners on 2026-11-23 and 2026-12-18 while the code was
+    # unchanged. Measured 2026-12-19: ratio 3.9. The 30-second cap catches
+    # a hang on any runner.
+    small = _best_framing_seconds(_hostile_framing_text(1))
+    large = _best_framing_seconds(_hostile_framing_text(4))
+    assert large < 30.0
+    assert large < 8 * max(small, 0.01)
 
 
 def test_analyze_skill_bounded_on_many_matches() -> None:
