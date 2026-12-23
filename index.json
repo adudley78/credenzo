@@ -1,9 +1,6 @@
 {
   "offer": {
-    "checkout_url": "https://buy.stripe.com/4gM4gzdLIgRN9p3ePudwc08",
-    "live": true,
-    "price_usd_per_month": 99,
-    "seats": 10
+    "live": false
   },
   "owners": [
     "04042f8d536ed11bd9e5cd531925fca7393d3bb6b073005665d61214743e3288",
