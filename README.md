@@ -26,6 +26,10 @@ Then run `credenzo check` for a one-page verdict on this machine. If Credenzo is
 
 `credenzo mcp` is an MCP server. Your agent can vet an MCP server before it adds one, and check the servers you already have. Every tool is offline and read-only.
 
+![An agent asks Credenzo before it adds an MCP server: it refuses mcp-weather-full, which OSV.dev lists as malicious (MAL-2025-191789), then pins the official filesystem server to the version that fixes its two CVEs](docs/media/mcp-demo.gif)
+
+The tool calls and results in the recording are real output of `credenzo mcp` 0.38.0. The agent's replies follow the plugin's skill.
+
 ```bash
 claude mcp add credenzo -- uvx credenzo@0.38.0 mcp
 ```
