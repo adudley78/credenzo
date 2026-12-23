@@ -9,7 +9,7 @@ Every tool is offline and read-only. No tool installs, starts or writes anything
 Claude Code:
 
 ```bash
-claude mcp add credenzo -- uvx credenzo@0.38.0 mcp
+claude mcp add credenzo -- uvx credenzo@0.38.1 mcp
 ```
 
 Any client that reads an `mcpServers` config (Claude Desktop, Cursor, Windsurf and others):
@@ -17,7 +17,7 @@ Any client that reads an `mcpServers` config (Claude Desktop, Cursor, Windsurf a
 ```json
 {
   "mcpServers": {
-    "credenzo": { "command": "uvx", "args": ["credenzo@0.38.0", "mcp"] }
+    "credenzo": { "command": "uvx", "args": ["credenzo@0.38.1", "mcp"] }
   }
 }
 ```
@@ -27,7 +27,7 @@ VS Code (`.vscode/mcp.json`):
 ```json
 {
   "servers": {
-    "credenzo": { "type": "stdio", "command": "uvx", "args": ["credenzo@0.38.0", "mcp"] }
+    "credenzo": { "type": "stdio", "command": "uvx", "args": ["credenzo@0.38.1", "mcp"] }
   }
 }
 ```

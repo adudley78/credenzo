@@ -27,7 +27,7 @@ Then run `credenzo check` for a one-page verdict on this machine. If Credenzo is
 `credenzo mcp` is an MCP server. Your agent can vet an MCP server before it adds one, and check the servers you already have. Every tool is offline and read-only.
 
 ```bash
-claude mcp add credenzo -- uvx credenzo@0.38.0 mcp
+claude mcp add credenzo -- uvx credenzo@0.38.1 mcp
 ```
 
 Or install the Claude Code plugin, which adds the server, a skill that vets each new server, and `/credenzo:vet` and `/credenzo:check`:
@@ -358,7 +358,7 @@ then post the diff as a PR comment via `github-script`:
 - uses: actions/checkout@v4
   with: { fetch-depth: 0 }
 
-- uses: adudley78/credenzo/setup-action@v0.38.0
+- uses: adudley78/credenzo/setup-action@v0.38.1
 
 - run: git checkout ${{ github.event.pull_request.base.sha }}
         && credenzo scan --format json -o base.json || true
@@ -656,9 +656,9 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Run mcp-audit
-        uses: adudley78/credenzo@v0.38.0
+        uses: adudley78/credenzo@v0.38.1
         with:
-          version: v0.38.0
+          version: v0.38.1
           severity-threshold: high
           upload-sarif: 'true'
 ```
@@ -720,7 +720,7 @@ Add this to your `.pre-commit-config.yaml` (`rev` is the current release; `pre-c
 ```yaml
 repos:
   - repo: https://github.com/adudley78/credenzo
-    rev: v0.38.0
+    rev: v0.38.1
     hooks:
       - id: mcp-audit
 ```
