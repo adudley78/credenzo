@@ -22,8 +22,8 @@ Every file in this folder is listed once. `tests/test_docs_index.py` fails when 
 | [vet.md](vet.md) · [badge.md](badge.md) | `vet`: pre-install verdict, and the README badge |
 | [fix.md](fix.md) | `fix`: safe remediations |
 | [lock.md](lock.md) · [lock-format.md](lock-format.md) | `lock`: the committable record of approved servers, and what will not change in the file |
-| [team.md](team.md) | Credenzo Team: drift alerts from the lock in GitHub Actions (the one paid part) |
-| [terms.md](terms.md) · [contact.md](contact.md) | Credenzo Team: terms of service, with the cancellation and refund rules; how to contact the project |
+| [team.md](team.md) | Drift alerts from the lock in GitHub Actions |
+| [contact.md](contact.md) | How to contact the project |
 | [run.md](run.md) | `run`, `wrap`, `unwrap`: the launch gate |
 | [guard.md](guard.md) | `guard`: a Claude Code hook that denies a call to a tool the lock does not approve |
 | [mcp-server.md](mcp-server.md) | `mcp`: Credenzo as an MCP server, so an agent can vet a server before it adds one |

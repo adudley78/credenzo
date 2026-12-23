@@ -77,7 +77,7 @@ Lock: 2 servers verified; not verified: trees (see docs/lock.md)
 
 The lock format is stable from 0.35.0: a lock that verifies today verifies with every later
 release — see [docs/lock-format.md](docs/lock-format.md). To get an alert when a server or a tool
-changes without review, see [Credenzo Team](docs/team.md).
+changes without review, see [drift alerts](docs/team.md).
 
 ![Terminal recording: credenzo lock, a drift edit, a failed --verify, then --accept and a passing --verify](docs/media/lock-demo.gif)
 
@@ -526,7 +526,7 @@ Rug-pull state is stored per-config-set at `<user-config-dir>/mcp-audit/state/st
 
 All detection patterns are original implementations based on published security research — no code was copied from existing scanners. Sources include Invariant Labs' tool poisoning disclosure, CrowdStrike's MCP exfiltration research, CyberArk's agent attack demonstrations, the OWASP Agentic Top 10, and MITRE ATLAS agent-specific techniques. Supply chain patterns follow npm package naming conventions; credential patterns follow the publicly documented key formats from AWS, GitHub, OpenAI, Anthropic, Stripe, and others.
 
-11,390 tests validate detection accuracy and guard against regressions.
+11,280 tests validate detection accuracy and guard against regressions.
 
 See [PROVENANCE.md](PROVENANCE.md) for the full list of research sources, framework mappings, and contribution guidelines for new detection rules.
 
@@ -760,7 +760,7 @@ git clone https://github.com/adudley78/credenzo.git
 cd mcp-audit
 uv sync --all-extras
 
-uv run pytest                        # Run all 11,390 tests
+uv run pytest                        # Run all 11,280 tests
 uv run ruff check src/ tests/        # Lint
 uv run bandit -r src/                # Security audit of the scanner itself
 ```
@@ -807,11 +807,6 @@ Sponsorship funds ongoing MCP attack-pattern research, false-positive tuning,
 new detection rules, and timely releases. Every dollar goes to development
 time. Every `credenzo` command is Apache 2.0 and free for every user, with no
 gated feature.
-
-A team can also fund the work with [Credenzo Team](docs/team.md): a GitHub
-Action that sends an alert when an MCP server or a tool changes without
-review. It is free for personal accounts and public repositories, and $99 a
-month for the private repositories of an organization.
 
 Not in a position to sponsor? You can help just as much by:
 

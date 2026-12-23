@@ -1,4 +1,4 @@
-# Credenzo Team — verify mcp-lock.json and get an alert when it drifts.
+# Drift alerts — verify mcp-lock.json and get an alert when it drifts.
 #
 # On a pull request the step fails on drift and sends no alert: the failed
 # check is in front of the author. On a push to main and on the daily run,
@@ -6,9 +6,7 @@
 # webhook. The same drift is reported once; the issue closes when the check
 # passes again.
 #
-# Free for personal accounts and public repositories. The private
-# repositories of an organization need a subscription for the alerts; the
-# check runs either way. See docs/team.md.
+# See docs/team.md.
 #
 # First: `credenzo lock`, then commit mcp-lock.json.
 

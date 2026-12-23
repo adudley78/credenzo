@@ -37,7 +37,7 @@ jobs:
           fail-on-findings: 'false'
           upload-sarif: 'false'
 
-  # The Credenzo Team action (team/, docs/team.md) on a real runner: a clean
+  # The drift alert action (team/, docs/team.md) on a real runner: a clean
   # lock, then a server that nobody locked. `alert-issue: false` and the
   # pull_request event both keep it from writing an issue here.
   test-team-action:
@@ -59,7 +59,7 @@ jobs:
           printf '%s' '{"mcpServers":{"files":{"command":"npx","args":["-y","@modelcontextprotocol/server-filesystem@1.0.0"]}}}' > .mcp.json
           credenzo lock . --offline
 
-      - name: Team action on a clean lock
+      - name: Drift alert action on a clean lock
         id: clean
         uses: ./team
         with:
@@ -71,7 +71,7 @@ jobs:
           cd "$RUNNER_TEMP/app"
           printf '%s' '{"mcpServers":{"files":{"command":"npx","args":["-y","@modelcontextprotocol/server-filesystem@1.0.0"]},"new":{"command":"node","args":["x.js"]}}}' > .mcp.json
 
-      - name: Team action on drift
+      - name: Drift alert action on drift
         id: drift
         uses: ./team
         with:
@@ -83,12 +83,7 @@ jobs:
         env:
           CLEAN: ${{ steps.clean.outputs.drift }}
           DRIFT: ${{ steps.drift.outputs.drift }}
-          PLAN: ${{ steps.drift.outputs.plan }}
         run: |
-          echo "clean drift=$CLEAN, drift drift=$DRIFT, plan=$PLAN"
+          echo "clean drift=$CLEAN, drift drift=$DRIFT"
           test "$CLEAN" = "false"
           test "$DRIFT" = "true"
-          case "$PLAN" in
-            personal|public) ;;
-            *) echo "::error::This repository is public and personal; plan was '$PLAN'."; exit 1 ;;
-          esac
