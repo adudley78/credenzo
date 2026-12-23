@@ -7,7 +7,7 @@ description: Vet an MCP server with Credenzo before you add, install or try it, 
 
 An MCP server is software from another person. It gets your agent's trust: it can read files, call the network and put text in front of the model. Credenzo checks a server before that trust is given.
 
-This plugin starts the `credenzo` MCP server (`uvx credenzo==0.38.0 mcp`). Its tools are offline and read-only.
+This plugin starts the `credenzo` MCP server (`uvx credenzo==0.38.1 mcp`). Its tools are offline and read-only.
 
 ## Before you add an MCP server
 

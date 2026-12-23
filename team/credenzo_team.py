@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Credenzo Team: verify ``mcp-lock.json`` in CI and send drift alerts.
+"""Credenzo drift alerts: verify ``mcp-lock.json`` in CI and send drift alerts.
 
-This file is the whole Team action. It uses the Python standard library only
+This file is the whole action. It uses the Python standard library only
 and runs the ``credenzo`` command that is on PATH. It adds nothing to the
 check itself: ``credenzo lock --verify`` decides, and its exit code is the
 exit code of this step.
 
-What Team adds is the alert. When the check fails in a run on the default
+What the action adds is the alert. When the check fails in a run on the default
 branch (a push, a schedule or a manual run), the action
 
 - opens one GitHub issue (and updates or closes it on later runs), and
@@ -15,22 +15,10 @@ branch (a push, a schedule or a manual run), the action
 A problem with an alert (the network, the issue API, the webhook) never
 changes the exit code of the step.
 
-Who gets alerts
----------------
-- A repository of a personal account: always.
-- A public repository: always.
-- A private repository of an organization: when the organization has a Team
-  subscription. Without one the check runs the same and no alert is sent.
-
-Subscriptions are read from a public list on the ``team-licenses`` branch.
-The list holds SHA-256 digests of owner names, not the names. While the list
-is not published, or says that subscriptions are not open, every repository
-gets alerts (preview).
-
 What leaves the runner
 ----------------------
-One GET of the public list. Alerts go to the repository's own issues and to
-the webhook that the workflow gives. An alert holds finding IDs, severities,
+Alerts go to the repository's own issues and to the webhook that the
+workflow gives. An alert holds finding IDs, severities,
 server names, tool names and the link to the run. It holds no evidence text,
 no path and no config content. Nothing is sent to the Credenzo project.
 """
@@ -52,18 +40,13 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
-INDEX_URL = (
-    "https://raw.githubusercontent.com/adudley78/credenzo/team-licenses/index.json"
-)
-INFO_URL = "https://github.com/adudley78/credenzo/blob/main/docs/team.md"
 REPO_URL = "https://github.com/adudley78/credenzo"
 #: Last line of every alert and step summary: who sent it and where it lives.
-SIGNATURE = f"Sent by Credenzo Team: {REPO_URL}"
-DIGEST_PREFIX = "credenzo-team:"
+SIGNATURE = f"Sent by Credenzo: {REPO_URL}"
 ISSUE_MARKER = "<!-- credenzo-team-drift"
 ISSUE_LABEL = "credenzo-lock-drift"
 ISSUE_TITLE = "MCP lock drift"
-MAX_INDEX_BYTES = 1024 * 1024
+MAX_ANSWER_BYTES = 1024 * 1024
 MAX_ROWS = 50
 HTTP_TIMEOUT_SECONDS = 15
 #: The longest time that `credenzo lock --verify` gets. With `connect` it
@@ -121,14 +104,9 @@ def _fetch(request: urllib.request.Request) -> tuple[int, bytes]:
     try:
         # The scheme is checked above and redirects are refused.
         with _OPENER.open(request, timeout=HTTP_TIMEOUT_SECONDS) as response:
-            return response.status, response.read(MAX_INDEX_BYTES + 1)
+            return response.status, response.read(MAX_ANSWER_BYTES + 1)
     except urllib.error.HTTPError as exc:
         return exc.code, b""
-
-
-def owner_digest(owner: str) -> str:
-    """Return the digest under which *owner* is listed in the licence list."""
-    return hashlib.sha256((DIGEST_PREFIX + owner.strip().lower()).encode()).hexdigest()
 
 
 def clean_name(value: object) -> str:
@@ -300,90 +278,6 @@ def message(
         SIGNATURE,
     ]
     return "\n".join(lines)
-
-
-# --- who gets alerts -------------------------------------------------------
-
-
-@dataclass(frozen=True)
-class Offer:
-    """What the published licence list says about the paid offer."""
-
-    live: bool = False
-    checkout_url: str = ""
-    owners: frozenset[str] = frozenset()
-
-
-def read_offer(fetch: Fetch = _fetch, url: str = INDEX_URL) -> Offer | None:
-    """Return the published offer, or ``None`` when it cannot be read."""
-    try:
-        status, body = fetch(urllib.request.Request(url))  # noqa: S310
-        if status != 200 or len(body) > MAX_INDEX_BYTES:
-            return None
-        data = json.loads(body.decode("utf-8"))
-    except Exception:  # noqa: BLE001 - a list that cannot be read is "unchecked"
-        return None
-    if not isinstance(data, dict) or data.get("schema_version") != 1:
-        return None
-    owners = data.get("owners")
-    offer = data.get("offer") if isinstance(data.get("offer"), dict) else {}
-    checkout = offer.get("checkout_url")
-    return Offer(
-        live=offer.get("live") is True,
-        checkout_url=checkout
-        if isinstance(checkout, str) and checkout.startswith("https://")
-        else "",
-        owners=frozenset(o for o in owners if isinstance(o, str))
-        if isinstance(owners, list)
-        else frozenset(),
-    )
-
-
-@dataclass(frozen=True)
-class Entitlement:
-    """Whether this repository gets alerts, and why."""
-
-    alerts: bool
-    kind: str
-    note: str = ""
-
-
-def decide(
-    owner: str,
-    owner_type: str | None,
-    private: bool | None,
-    offer_reader: Callable[[], Offer | None],
-) -> Entitlement:
-    """Return who this repository is to Credenzo Team.
-
-    The licence list is read only for a repository that is not known to be
-    personal or public.
-    """
-    if owner_type == "User":
-        return Entitlement(True, "personal")
-    if private is False:
-        return Entitlement(True, "public")
-    offer = offer_reader()
-    if offer is None:
-        return Entitlement(
-            True, "unchecked", "The licence list could not be read. Alerts stay on."
-        )
-    if not offer.live:
-        return Entitlement(
-            True,
-            "preview",
-            "Credenzo Team subscriptions are not open yet. Alerts are on.",
-        )
-    if owner_digest(owner) in offer.owners:
-        return Entitlement(True, "licensed")
-    where = offer.checkout_url or INFO_URL
-    return Entitlement(
-        False,
-        "unlicensed",
-        "Drift alerts for private repositories of an organization are part of"
-        " Credenzo Team ($99 a month for up to 10 seats). This run checked the"
-        f" lock and sent no alert. Subscribe: {where}",
-    )
 
 
 # --- GitHub ----------------------------------------------------------------
@@ -611,13 +505,13 @@ def run_verify(
         )
     except subprocess.TimeoutExpired:
         print(
-            "::error title=Credenzo Team::`credenzo lock --verify` did not end"
+            "::error title=Credenzo::`credenzo lock --verify` did not end"
             f" in {VERIFY_TIMEOUT_SECONDS} seconds."
         )
         return 2, None
     except OSError as exc:
         print(
-            "::error title=Credenzo Team::The `credenzo` command could not be"
+            "::error title=Credenzo::The `credenzo` command could not be"
             f" started ({type(exc).__name__})."
         )
         return 2, None
@@ -653,7 +547,7 @@ def main(env: dict[str, str] | None = None, fetch: Fetch = _fetch) -> int:
     command = shutil.which(env.get("INPUT_COMMAND") or "credenzo")
     if command is None:
         print(
-            "::error title=Credenzo Team::The `credenzo` command is not on PATH."
+            "::error title=Credenzo::The `credenzo` command is not on PATH."
             " Add the `adudley78/credenzo/setup-action` step before this one."
         )
         return 2
@@ -662,7 +556,7 @@ def main(env: dict[str, str] | None = None, fetch: Fetch = _fetch) -> int:
     expand_env = connect and _truthy(env.get("INPUT_EXPAND_ENV", "true"))
     if expand_env and not supports_expand_env(command):
         print(
-            "::warning title=Credenzo Team::This `credenzo` did not show"
+            "::warning title=Credenzo::This `credenzo` did not show"
             " `--expand-env` in `lock --help` (the flag came in 0.37.0). The"
             " check runs without it: a server that takes a key from ${VAR} in"
             " its config does not start and is reported as not verified."
@@ -677,12 +571,12 @@ def main(env: dict[str, str] | None = None, fetch: Fetch = _fetch) -> int:
         expand_env,
     )
     for line in not_set_of(payload):
-        print(f"::warning title=Credenzo Team::{line}")
+        print(f"::warning title=Credenzo::{line}")
     try:
         _alerts(env, fetch, exit_code, payload)
     except Exception as exc:  # noqa: BLE001 - an alert never changes the result
         print(
-            "::warning title=Credenzo Team::The alert step stopped"
+            "::warning title=Credenzo::The alert step stopped"
             f" ({type(exc).__name__}). The result of the lock check is unchanged."
         )
     if exit_code == 1 and not _truthy(env.get("INPUT_FAIL_ON_DRIFT", "true")):
@@ -726,20 +620,19 @@ def _alerts(
             env.get("GITHUB_STEP_SUMMARY"), f"### Credenzo lock check\n\n{summary}\n"
         )
     except OSError:
-        print("::warning title=Credenzo Team::The step summary could not be written.")
+        print("::warning title=Credenzo::The step summary could not be written.")
     if drift:
         # The same text in the run log: a person who opens a failed step reads
         # the log first. Each line starts with a word or "- ", never "::".
         print(text)
 
-    state = {"plan": "unchecked", "alert": "failed"}
+    state = {"alert": "failed"}
     try:
         _send_alerts(env, fetch, state, rows, unverified, exit_code, text, scope)
     finally:
         _append(
             env.get("GITHUB_OUTPUT"),
-            f"drift={'true' if drift else 'false'}\n"
-            f"plan={state['plan']}\nalert={state['alert']}\n",
+            f"drift={'true' if drift else 'false'}\nalert={state['alert']}\n",
         )
 
 
@@ -753,7 +646,7 @@ def _send_alerts(
     text: str,
     scope: Scope,
 ) -> None:
-    """Decide who this repository is and send the alerts. Fill *state*."""
+    """Send the alerts of this run. Fill *state*."""
     drift = exit_code != 0
     repository = env.get("GITHUB_REPOSITORY", "")
     token = env.get("INPUT_GITHUB_TOKEN", "")
@@ -762,23 +655,9 @@ def _send_alerts(
     event = _event(env.get("GITHUB_EVENT_PATH"))
     repo = event.get("repository")
     repo = repo if isinstance(repo, dict) else {}
-    if (
-        not isinstance(repo.get("owner"), dict)
-        or not isinstance(repo.get("private"), bool)
-        or not isinstance(repo.get("default_branch"), str)
-    ) and token:
+    if not isinstance(repo.get("default_branch"), str) and token:
         repo = {**github.repository(), **repo}
-    owner = repo.get("owner") if isinstance(repo.get("owner"), dict) else {}
-    private = repo.get("private") if isinstance(repo.get("private"), bool) else None
     default_branch = repo.get("default_branch")
-
-    entitlement = decide(
-        env.get("GITHUB_REPOSITORY_OWNER") or repository.split("/")[0],
-        owner.get("type"),
-        private,
-        lambda: read_offer(fetch, env.get("CREDENZO_TEAM_INDEX_URL") or INDEX_URL),
-    )
-    state["plan"] = entitlement.kind
 
     alerted = "off"
     if env.get("GITHUB_EVENT_NAME", "") not in ALERT_EVENTS:
@@ -791,9 +670,6 @@ def _send_alerts(
         # A check on another branch is in front of the person who pushed it,
         # and it must not close the issue of the default branch.
         alerted = "not on this branch"
-    elif not entitlement.alerts:
-        if drift and entitlement.note:
-            print(f"::notice title=Credenzo Team::{entitlement.note}")
     else:
         mark = fingerprint(rows, exit_code, unverified)
         changed = drift
@@ -802,7 +678,7 @@ def _send_alerts(
             changed = alerted in ("opened", "updated", "failed")
             if alerted == "failed":
                 print(
-                    "::warning title=Credenzo Team::The drift issue could not be"
+                    "::warning title=Credenzo::The drift issue could not be"
                     " read or written. Give the job `issues: write`."
                 )
         state["alert"] = alerted
@@ -811,7 +687,7 @@ def _send_alerts(
             sent = webhook.startswith("https://") and send_webhook(webhook, text, fetch)
             if not sent:
                 print(
-                    "::warning title=Credenzo Team::The alert webhook did not"
+                    "::warning title=Credenzo::The alert webhook did not"
                     " accept the message."
                 )
             alerted = f"{alerted}, webhook {'sent' if sent else 'failed'}"

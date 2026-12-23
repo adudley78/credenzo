@@ -1,4 +1,4 @@
-name: 'Credenzo Team'
+name: 'Credenzo drift alerts'
 description: 'Verify mcp-lock.json and send a drift alert (a GitHub issue, and a webhook message) when an MCP server or one of its tools changed without review.'
 author: 'Adam Dudley'
 
@@ -9,7 +9,7 @@ branding:
 # Put `credenzo` on PATH first (the `adudley78/credenzo/setup-action` step, or
 # `pip install 'credenzo[mcp]'` when `connect` is true). This action runs
 # `credenzo lock --verify`; the result of that command is the result of the
-# step. Who gets alerts, and what leaves the runner: docs/team.md.
+# step. When an alert is sent, and what leaves the runner: docs/team.md.
 
 inputs:
   path:
@@ -65,9 +65,6 @@ outputs:
   drift:
     description: '"true" when the lock check did not pass.'
     value: ${{ steps.team.outputs.drift }}
-  plan:
-    description: 'Why alerts are on or off: personal, public, licensed, preview, unchecked or unlicensed.'
-    value: ${{ steps.team.outputs.plan }}
   alert:
     description: 'What the action did about alerts in this run.'
     value: ${{ steps.team.outputs.alert }}
@@ -91,7 +88,7 @@ runs:
       run: |
         PYTHON=$(command -v python3 || command -v python || true)
         if [ -z "$PYTHON" ]; then
-          echo "::error title=Credenzo Team::Python 3 is not on this runner."
+          echo "::error title=Credenzo::Python 3 is not on this runner."
           exit 2
         fi
         "$PYTHON" -I "$TEAM_SCRIPT"

@@ -95,7 +95,7 @@ pip install credenzo
 Pin to a specific version in production:
 
 ```bash
-pip install credenzo==0.38.0
+pip install credenzo==0.38.1
 ```
 
 ### Option C — Source install

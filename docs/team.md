@@ -1,47 +1,11 @@
-# Credenzo Team
+# Drift alerts in GitHub Actions
 
-Credenzo Team is a GitHub Action that tells your team when an MCP server, or
-one of its tools, changed without review. It runs `credenzo lock --verify`
-and, when the check fails, it opens an issue and sends a message to a webhook.
+This GitHub Action (`adudley78/credenzo/team`) tells your team when an MCP
+server, or one of its tools, changed without review. It runs
+`credenzo lock --verify` and, when the check fails, it opens an issue and
+sends a message to a webhook.
 
-Every `credenzo` command is free under Apache 2.0, and that does not change.
-Credenzo Team is the one paid part of the project. You pay for the alerts in
-the private repositories of an organization.
-
-## Price
-
-| Repository | Alerts |
-|---|---|
-| Any repository of a personal account | Free |
-| A public repository | Free |
-| A private repository of an organization | $99 a month for up to 10 seats |
-
-A seat is a developer who commits to the repositories, or a CI system that
-runs the action. The action does not count seats.
-
-With no subscription, the action still runs the check in a private repository
-of an organization, and the step still fails on drift. It sends no alert. It
-prints one notice in a run where it held an alert back.
-
-## Subscribe
-
-<!-- team-checkout:start -->
-**[Subscribe to Credenzo Team](https://buy.stripe.com/4gM4gzdLIgRN9p3ePudwc08)**: $99 a month for up to 10 seats.
-
-[Change the card, get an invoice or cancel](https://billing.stripe.com/p/login/fZueVdbDA595eJnbDidwc00).
-<!-- team-checkout:end -->
-
-At checkout, type the name of your GitHub organization (the `acme` in
-`github.com/acme`). You can give up to three names. Alerts start within 12
-hours. You get no licence key and you add no secret for the licence.
-
-To move a subscription to a different organization, cancel it and subscribe
-again.
-
-You can cancel at any time. The alerts continue until the end of the month
-that you paid for. If you ask within 14 days of your first payment, you get
-all of it back. The full rules are in the [terms of service](terms.md). To ask
-a question, see [contact.md](contact.md).
+The action is free for every repository, public or private, under Apache 2.0.
 
 ## Set it up
 
@@ -73,8 +37,8 @@ a question, see [contact.md](contact.md).
        runs-on: ubuntu-latest
        steps:
          - uses: actions/checkout@v4
-         - uses: adudley78/credenzo/setup-action@v0.38.0
-         - uses: adudley78/credenzo/team@v0.38.0
+         - uses: adudley78/credenzo/setup-action@v0.38.1
+         - uses: adudley78/credenzo/team@v0.38.1
            with:
              alert-webhook: ${{ secrets.MCP_ALERT_WEBHOOK }}
    ```
@@ -116,7 +80,7 @@ the lock.
         with:
           python-version: "3.12"
       - run: pip install 'credenzo[mcp]'
-      - uses: adudley78/credenzo/team@v0.38.0
+      - uses: adudley78/credenzo/team@v0.38.1
         with:
           connect: "true"
         env:
@@ -161,7 +125,6 @@ treat `pull_request` like `pull_request_target`.
 | Output | Meaning |
 |---|---|
 | `drift` | `true` when the check did not pass |
-| `plan` | `personal`, `public`, `licensed`, `preview`, `unchecked` or `unlicensed` |
 | `alert` | What the action did about alerts in this run: `opened`, `updated`, `same`, `closed`, `none`, `failed`, `off`, `not on this event` or `not on this branch`, and the result of the webhook |
 
 ## What an alert holds
@@ -196,50 +159,14 @@ or a mention into your issue.
 
 ## What leaves the runner
 
-- One GET of the public licence list on the `team-licenses` branch of this
-  repository. It is not sent for a personal account or a public repository.
 - The issue, in your own repository.
 - The webhook message, to the URL that you give.
 
 Nothing is sent to the Credenzo project. The action does not report use.
 
-## How a subscription is found
-
-A workflow in this repository reads the subscriptions from Stripe and
-publishes the licence list. It is scheduled twice an hour, but GitHub does not
-start each scheduled run: on 2026-11-20 and 2026-11-21 the gap between two
-runs was up to 8 hours. So a new subscription can take up to 12 hours to reach
-the list
-([`team-licenses.yml`](../.github/workflows/team-licenses.yml),
-[`scripts/team_licenses.py`](../scripts/team_licenses.py)). The action
-computes the SHA-256 of `credenzo-team:` plus your owner name in lower case,
-and looks for it in the list.
-
-Know these three facts about the list:
-
-- It holds digests, not names. Someone who guesses your organization name
-  can compute its digest and see that it is in the list.
-- It always holds a multiple of 64 entries. The others are fillers, so the
-  length of the list does not show the number of subscribers. The fillers do
-  not change. Someone who keeps the copies of the list over time can see
-  when an entry is new, and can count the new entries.
-- It holds no email address, no Stripe ID and no amount.
-
-When the list cannot be read (GitHub is down, the runner has no network), the
-action sends alerts as usual. A network fault never stops an alert. A fault
-in an alert (the list, the issue, the webhook) never changes the result of
-the step: the result is the exit code of `credenzo lock --verify`.
-
-A subscription whose payment failed keeps its alerts while Stripe tries the
-card again.
-
 ## Limits
 
-- GitHub Actions only. GitHub Enterprise Server is not tested: the runner
-  must reach `raw.githubusercontent.com`.
-- The licence check is in open code, under the same Apache 2.0 licence as the
-  rest. It is a payment, not a lock: the subscription funds the work.
-- The action does not count seats.
+- GitHub Actions only. GitHub Enterprise Server is not tested.
 - An issue is found again by a marker in its body. If you edit the marker
   out, the next run opens a second issue.
 - The issue belongs to a check: the name of the workflow, the job, `path`,
@@ -271,35 +198,3 @@ card again.
   fails with exit code 2.
 - The action follows no redirect.
 - The webhook body is `{"text": "..."}` and nothing else.
-
-## Opening subscriptions
-
-For the maintainer. Do these once.
-
-1. In Stripe, make a product "Credenzo Team" with a price of $99 a month,
-   and a payment link for it. On the payment link add one custom text field
-   with the key `githubowner` and the label "GitHub organization name". Turn
-   on the customer portal.
-2. In Stripe, make a restricted key that can read Checkout Sessions and
-   Subscriptions and nothing else.
-3. In this repository, make the environment `team-licenses`, restricted to
-   `main`, with two secrets: `STRIPE_API_KEY` (the restricted key) and
-   `TEAM_INDEX_SALT` (32 random characters or more; never change it).
-4. Record the link and commit the two files that the command changes:
-
-   ```bash
-   python3 scripts/team_go_live.py \
-       --checkout-url https://buy.stripe.com/... \
-       --payment-link-id plink_... \
-       --portal-url https://billing.stripe.com/p/login/...
-   ```
-
-5. Merge that commit to `main` and run the "Team licence list" workflow
-   once. From then on the schedule runs by itself: it reads `live_since` in
-   `team/offer.json`. (Until 2026-11-23 a repository variable,
-   `TEAM_LICENSES_LIVE`, opened the schedule. It is not read any more.)
-   To close the offer later, set `live_since` back to `null`, merge, and run
-   the workflow once by hand: that run publishes `live: false`.
-
-The 90 days of the experiment start on the date that step 4 records.
-`scripts/paid_path_report.py` prints the weekly numbers and the decision.

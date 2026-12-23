@@ -3,7 +3,7 @@
   "name": "io.github.adudley78/credenzo",
   "title": "Credenzo",
   "description": "Vet an MCP server before your agent installs it. Offline, read-only checks.",
-  "version": "0.38.0",
+  "version": "0.38.1",
   "websiteUrl": "https://credenzo.io",
   "repository": {
     "url": "https://github.com/adudley78/credenzo",
@@ -13,7 +13,7 @@
     {
       "registryType": "pypi",
       "identifier": "credenzo",
-      "version": "0.38.0",
+      "version": "0.38.1",
       "runtimeHint": "uvx",
       "transport": {
         "type": "stdio"

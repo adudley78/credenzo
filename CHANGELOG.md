@@ -8,9 +8,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
-### Documentation
+## [0.38.1] - 2026-12-23
 
-- **Credenzo Team has terms of service and a contact page.** `docs/terms.md` gives the payment, cancellation and refund rules (cancel at any time; a full refund of the first payment within 14 days). `docs/contact.md` says where to ask about billing, security and bugs. `docs/team.md` links to both, and `docs/privacy.md` says what Stripe keeps when you buy.
+**Upgrade note.** No command, check, output format or lock file format changes. Credenzo has no paid part any more, and its drift alert action is free for every repository.
+
+### Changed
+
+- **Drift alerts are free for every repository.** The `adudley78/credenzo/team` action sends its alerts in the private repositories of an organization too, with no subscription. Credenzo has no paid part. The path of the action is unchanged, so a workflow that uses it needs no edit. An older pinned version also sends its alerts now.
+
+### Removed
+
+- **The `Credenzo Team` subscription.** The price, the checkout link, the licence list job, `team/offer.json` and `docs/terms.md` are gone. The action reads no licence list.
+- **The `plan` output of the action.** It said why alerts were on or off. A workflow that reads `steps.<id>.outputs.plan` gets an empty string.
 
 ## [0.38.0] - 2026-12-07
 

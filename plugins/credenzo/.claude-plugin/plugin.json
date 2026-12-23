@@ -1,7 +1,7 @@
 {
   "name": "credenzo",
   "displayName": "Credenzo",
-  "version": "0.38.0",
+  "version": "0.38.1",
   "description": "Vet an MCP server before Claude adds it, and check the MCP servers you already run. Offline, read-only.",
   "author": {
     "name": "Adam Dudley",

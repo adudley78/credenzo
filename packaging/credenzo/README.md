@@ -12,7 +12,7 @@ This package installs the same version of [`mcp-audit-scanner`](https://pypi.org
 Ask Credenzo from your agent: `credenzo mcp` is an MCP server with offline, read-only tools that vet an MCP server before your agent adds it.
 
 ```bash
-claude mcp add credenzo -- uvx credenzo@0.38.0 mcp
+claude mcp add credenzo -- uvx credenzo@0.38.1 mcp
 ```
 
 Site: https://credenzo.io
