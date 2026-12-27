@@ -35,9 +35,9 @@
           ]
         }
       ],
-      "canonical_sha256": "87f566af4cf3858edf8bdb519681dc906508f3b6136f51fd77385f101c3549e0",
+      "canonical_sha256": "81632d72c6ab6a3f13248dd71f3b9d0f80a551c7bb36926ddaed695767a86585",
       "id": "x_MCPSA-20ce54c348dd",
-      "modified": "2026-12-20T17:59:45Z",
+      "modified": "2026-12-27T18:38:21Z",
       "owasp_mcp": [
         "MCP04"
       ],
@@ -88,9 +88,9 @@
           ]
         }
       ],
-      "canonical_sha256": "fe1d202b8cb653b95a66d5938bdefdf17fe3d5d2b9af7163177e1f99b5b77a4c",
+      "canonical_sha256": "31b956c24de723dec2a52a54204a99ceb5d0eb788a824aeea25522b3c10ad122",
       "id": "x_MCPSA-2eafe2970798",
-      "modified": "2026-12-20T17:59:45Z",
+      "modified": "2026-12-27T18:38:21Z",
       "owasp_mcp": [
         "MCP01"
       ],
@@ -141,9 +141,9 @@
           ]
         }
       ],
-      "canonical_sha256": "1116dbdc684a00f465374b8820408cd1c618b649b3db9cb5f793122c6d687ca1",
+      "canonical_sha256": "ad22fbc0cb9d9f211e5d6b3f59889cdcef292043a099ab094a365a1d2b5af58b",
       "id": "x_MCPSA-2fa2713d0891",
-      "modified": "2026-12-20T17:59:45Z",
+      "modified": "2026-12-27T18:38:21Z",
       "owasp_mcp": [
         "MCP01"
       ],
@@ -191,9 +191,9 @@
           ]
         }
       ],
-      "canonical_sha256": "24ffa6a0db0d9e216bb14993b55c9e081f83b8e269f8edd2fb095eb1469ab5aa",
+      "canonical_sha256": "c6cb25fbc4a708619caf24d5071629b46973a39bb858eda11db929d944d90ba7",
       "id": "x_MCPSA-38aec9703e90",
-      "modified": "2026-12-20T17:59:45Z",
+      "modified": "2026-12-27T18:38:21Z",
       "owasp_mcp": [
         "MCP05"
       ],
@@ -244,9 +244,9 @@
           ]
         }
       ],
-      "canonical_sha256": "9d991e5fe9ed7d9639b7df726a577c0cbe70004e66f7d1cf1df179da9b89e2c1",
+      "canonical_sha256": "e1ff6a916b83baffd81059179cfc30bcda4690fb315f658bc99dce9b41c73d59",
       "id": "x_MCPSA-3be0fde225cc",
-      "modified": "2026-12-20T17:59:45Z",
+      "modified": "2026-12-27T18:38:21Z",
       "owasp_mcp": [
         "MCP04"
       ],
@@ -297,9 +297,9 @@
           ]
         }
       ],
-      "canonical_sha256": "280c0869d84b616cb363670fbda16a9e28c938991f2fb12d6f9d206c9908d8e7",
+      "canonical_sha256": "5fa37305943f71a2f140e9322d7847f7b14d296eb5b5101ae05f17297ea01065",
       "id": "x_MCPSA-4deda91e4e28",
-      "modified": "2026-12-20T17:59:45Z",
+      "modified": "2026-12-27T18:38:21Z",
       "owasp_mcp": [
         "MCP04"
       ],
@@ -347,9 +347,9 @@
           ]
         }
       ],
-      "canonical_sha256": "62e5444b633eb2f545cbac5e44f9beea5b3e0c05ba340dd05a73738eac79781e",
+      "canonical_sha256": "08ace696fc9e9874e701eadbace70faec25429b2632e335f81b9d4c7ceca1be7",
       "id": "x_MCPSA-591f00712156",
-      "modified": "2026-12-20T17:59:45Z",
+      "modified": "2026-12-27T18:38:21Z",
       "owasp_mcp": [
         "MCP06"
       ],
@@ -400,9 +400,9 @@
           ]
         }
       ],
-      "canonical_sha256": "929b6708af2abb8765ed197421ebb2c5abf2fcdc13f8e733c522e21a0ea07e07",
+      "canonical_sha256": "d64d31325ec0ead1ec47ef02f0413e1a966002a9553be841d5ed1c89b741095f",
       "id": "x_MCPSA-6ddcf6699796",
-      "modified": "2026-12-20T17:59:45Z",
+      "modified": "2026-12-27T18:38:21Z",
       "owasp_mcp": [
         "MCP01"
       ],
@@ -451,9 +451,9 @@
           ]
         }
       ],
-      "canonical_sha256": "3bb8c1afb5159bbefa630b9b2dd48dfaf0288f9662acc08b623b3641192db192",
+      "canonical_sha256": "df36bf71a65f5e9b709ce6fc09c2bc475243c9f5c943cbc177fd26f5715b458b",
       "id": "x_MCPSA-6e008dc0208b",
-      "modified": "2026-12-20T17:59:45Z",
+      "modified": "2026-12-27T18:38:21Z",
       "owasp_mcp": [
         "MCP04",
         "MCP05"
@@ -503,9 +503,9 @@
           ]
         }
       ],
-      "canonical_sha256": "652104a45ec2f4020b2fafad8a9bd94fa24071adc2fb6f0b80c0bc374248de1f",
+      "canonical_sha256": "b44b1bd37eb13215ac1dbf9fed57b306eb6f216de6e0177d0aebeed1c5e8f633",
       "id": "x_MCPSA-82e9ae96b49c",
-      "modified": "2026-12-20T17:59:45Z",
+      "modified": "2026-12-27T18:38:21Z",
       "owasp_mcp": [
         "MCP05",
         "MCP09"
@@ -557,9 +557,9 @@
           ]
         }
       ],
-      "canonical_sha256": "e24268fd22cdfe5d06276a5b8adaf918753098262e151d36083fd17c79125c61",
+      "canonical_sha256": "dc631b31a0726d98ed8181c40968e3b1e4312b3c1dfed0c7cfd732f6e6788b09",
       "id": "x_MCPSA-8502a2645df4",
-      "modified": "2026-12-20T17:59:45Z",
+      "modified": "2026-12-27T18:38:21Z",
       "owasp_mcp": [
         "MCP01"
       ],
@@ -608,9 +608,9 @@
           ]
         }
       ],
-      "canonical_sha256": "940fcb5fb053452532ba61a545ab55f0693e8e4a8f9311eb995b72fa48ec32b5",
+      "canonical_sha256": "b50a31348dfe48c334c687d072fb70efbe4b57477b81aa71071330d1299f8554",
       "id": "x_MCPSA-866c7040087d",
-      "modified": "2026-12-20T17:59:45Z",
+      "modified": "2026-12-27T18:38:21Z",
       "owasp_mcp": [
         "MCP04",
         "MCP05"
@@ -659,9 +659,9 @@
           ]
         }
       ],
-      "canonical_sha256": "ccc269cc420a94c45061367474e96bfee8be994bcb2ee65ac4928b9f3aee7281",
+      "canonical_sha256": "9ce1b264e4ff4bad6dde1d8a2dfa8105e8b241af96758d11b03218155ea36475",
       "id": "x_MCPSA-8b9f60e8b8f0",
-      "modified": "2026-12-20T17:59:45Z",
+      "modified": "2026-12-27T18:38:21Z",
       "owasp_mcp": [
         "MCP02"
       ],
@@ -710,9 +710,9 @@
           ]
         }
       ],
-      "canonical_sha256": "2f37359618256351cc81f6313f6897cec9da117640bca99cfb02ee85e7907559",
+      "canonical_sha256": "265c58cd19ca972dd91252f3d7c01369f026174bb4624856d7491254a29203fe",
       "id": "x_MCPSA-8de3fc9126e5",
-      "modified": "2026-12-20T17:59:45Z",
+      "modified": "2026-12-27T18:38:21Z",
       "owasp_mcp": [
         "MCP05",
         "MCP09"
@@ -761,9 +761,9 @@
           ]
         }
       ],
-      "canonical_sha256": "c3fbd0e4407543647d3fe0ae254aefc8a8d2b9eaf39a79840e38a516880bc912",
+      "canonical_sha256": "64cf66d8fa048322d735d397aa8eeb4c38544821f60376d0431c19afbbc3438e",
       "id": "x_MCPSA-8e7a2699ca2f",
-      "modified": "2026-12-20T17:59:45Z",
+      "modified": "2026-12-27T18:38:21Z",
       "owasp_mcp": [
         "MCP05"
       ],
@@ -811,9 +811,9 @@
           ]
         }
       ],
-      "canonical_sha256": "5e6009144098e267d63716dd065d183b6f5ffe7ae17dc158fef6b412fc67305a",
+      "canonical_sha256": "c6e1eb4e8b15e8fbd5af55bccf21d4fcd927a10546d61947fc83d356bff5795d",
       "id": "x_MCPSA-bc1986c4d7bb",
-      "modified": "2026-12-20T17:59:45Z",
+      "modified": "2026-12-27T18:38:21Z",
       "owasp_mcp": [
         "MCP05"
       ],
@@ -862,9 +862,9 @@
           ]
         }
       ],
-      "canonical_sha256": "d5a92f5c54c0d5ccab82bc45a5253915788eb1b29e1898a81395fe763dbee735",
+      "canonical_sha256": "2768c1009d05742e4153dc79ddf5557f7160edea909129e73eaf9e1f55768297",
       "id": "x_MCPSA-c4d98262a4dc",
-      "modified": "2026-12-20T17:59:45Z",
+      "modified": "2026-12-27T18:38:21Z",
       "owasp_mcp": [
         "MCP05",
         "MCP09"
@@ -916,9 +916,9 @@
           ]
         }
       ],
-      "canonical_sha256": "41dc450188741890aed1427a8c688936644503428d49685cb5586a8c3eb1919a",
+      "canonical_sha256": "367480eb988d5fd172fdfe409edf2090c0a8c8eac62e06494dc0850038634350",
       "id": "x_MCPSA-ca5a39c71bf3",
-      "modified": "2026-12-20T17:59:45Z",
+      "modified": "2026-12-27T18:38:21Z",
       "owasp_mcp": [
         "MCP01"
       ],
@@ -966,9 +966,9 @@
           ]
         }
       ],
-      "canonical_sha256": "66f9690aa6cd8e11085973fcc54ecb3246ad609563d8e0bbc975c6b5fbfe4900",
+      "canonical_sha256": "6707ed9ca42b09b3e4f2de726cd80df9836fe82a8b31ab725a7e640cd951d2fa",
       "id": "x_MCPSA-d04e8112d65c",
-      "modified": "2026-12-20T17:59:45Z",
+      "modified": "2026-12-27T18:38:21Z",
       "owasp_mcp": [
         "MCP06"
       ],
@@ -1019,9 +1019,9 @@
           ]
         }
       ],
-      "canonical_sha256": "c7fd83bfbaa18f607ab7a1fb08230012250fe6e3cf863b5264099bde22737c45",
+      "canonical_sha256": "555330039e1ba65bdca8219dae3f487b36b72e7d43f9dce9c64fc1f532da2af9",
       "id": "x_MCPSA-d7cf72bbe399",
-      "modified": "2026-12-20T17:59:45Z",
+      "modified": "2026-12-27T18:38:21Z",
       "owasp_mcp": [
         "MCP04"
       ],
@@ -1072,9 +1072,9 @@
           ]
         }
       ],
-      "canonical_sha256": "c384855bb946acab6267fe6562f40bcefa019d022ffc34d9dc0fb80a3d4ae61b",
+      "canonical_sha256": "b04dcd73ae5523b2735dc110d572d5aa5bc26435b6be607198a806762041bb39",
       "id": "x_MCPSA-fdf85e30ecea",
-      "modified": "2026-12-20T17:59:45Z",
+      "modified": "2026-12-27T18:38:21Z",
       "owasp_mcp": [
         "MCP04"
       ],
@@ -1122,9 +1122,9 @@
           ]
         }
       ],
-      "canonical_sha256": "6e75661cd22f1d2fb78bd845fcd1b91f7bdd03f7b1307c58f4cb112bf7313a63",
+      "canonical_sha256": "9dcaaaee5fcd677c99dd038e4b9b110f59d922879c218183b0aa8f63c73db2e5",
       "id": "x_MCPSA-ffd17914efb0",
-      "modified": "2026-12-20T17:59:45Z",
+      "modified": "2026-12-27T18:38:21Z",
       "owasp_mcp": [
         "MCP02"
       ],
@@ -1139,16 +1139,16 @@
     }
   ],
   "count": 22,
-  "expires": "2027-01-03T17:59:45Z",
+  "expires": "2027-01-10T18:38:21Z",
   "feed_version": "1.1",
-  "generator": "mcp-audit/0.38.0",
-  "published_at": "2026-12-20T17:59:45Z",
+  "generator": "mcp-audit/0.38.1",
+  "published_at": "2026-12-27T18:38:21Z",
   "signing": {
     "backend": "minisign",
     "identity": null,
     "mode": "key",
     "oidc_issuer": null
   },
-  "snapshot_version": 20,
-  "updated": "2026-12-20T17:59:45Z"
+  "snapshot_version": 21,
+  "updated": "2026-12-27T18:38:21Z"
 }
