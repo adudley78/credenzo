@@ -1,27 +1,27 @@
 {
  "schema_version": 1,
- "label": "2026-12-21",
- "generated_at": "2026-12-21T19:23:47Z",
- "tool": "mcp-audit 0.38.0",
+ "label": "2026-12-28",
+ "generated_at": "2026-12-28T20:23:27Z",
+ "tool": "mcp-audit 0.38.1",
  "runner_python": "3.12.16",
  "pairs": 347,
  "connected": 171,
  "failure_classes": [
   [
    "Enumeration failed",
-   156
-  ],
-  [
-   "install failed",
-   7
+   158
   ],
   [
    "no unambiguous entry point",
    6
   ],
   [
+   "install failed",
+   6
+  ],
+  [
    "connected, no tools",
-   4
+   3
   ],
   [
    "Connection timed out after 60s",
@@ -41,7 +41,7 @@
   {
    "type": "npm",
    "package": "@agimon-ai/po-logsink",
-   "version": "0.0.1-alpha.261",
+   "version": "0.0.1-alpha.310",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: help [command]        display help for command)",
    "tool_count": 0,
@@ -167,7 +167,7 @@
   {
    "type": "npm",
    "package": "@alisaitteke/photoshop-mcp",
-   "version": "1.7.38",
+   "version": "1.7.39",
    "connected": true,
    "error": null,
    "tool_count": 128,
@@ -816,7 +816,7 @@
   {
    "type": "npm",
    "package": "@apify/actors-mcp-server",
-   "version": "0.25.1",
+   "version": "0.25.3",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: APIFY_TOKEN is required but not set in the environment variables or in ~/.apify/auth.json)",
    "tool_count": 0,
@@ -825,7 +825,7 @@
   {
    "type": "npm",
    "package": "@atlassian-dc-mcp/jira",
-   "version": "0.47.0",
+   "version": "0.49.0",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: Node.js v24.24.0)",
    "tool_count": 0,
@@ -834,9 +834,9 @@
   {
    "type": "npm",
    "package": "@auth0/auth0-mcp-server",
-   "version": "0.1.0-beta.19",
+   "version": "0.1.0-beta.20",
    "connected": false,
-   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: Node.js v24.24.0)",
+   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: For more information, visit: https://github.com/auth0/auth0-mcp-server)",
    "tool_count": 0,
    "digests": {}
   },
@@ -1358,7 +1358,7 @@
   {
    "type": "npm",
    "package": "@brightdata/mcp",
-   "version": "5.2.0",
+   "version": "5.3.0",
    "connected": false,
    "error": "no unambiguous entry point",
    "tool_count": 0,
@@ -1376,7 +1376,7 @@
   {
    "type": "npm",
    "package": "@browserstack/mcp-server",
-   "version": "2.11.0",
+   "version": "2.12.0",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5))",
    "tool_count": 0,
@@ -1385,7 +1385,7 @@
   {
    "type": "npm",
    "package": "@bytebase/dbhub",
-   "version": "2.4.0",
+   "version": "2.9.0",
    "connected": true,
    "error": null,
    "tool_count": 2,
@@ -1395,15 +1395,15 @@
      "definition": "sha256:3d2d8aa9f0bbc69f993af0113d99e76c5b13a77adbeffbb3cf152c7477c1def5"
     },
     "search_objects": {
-     "contract": "sha256:4fc48afb9bf554850cb60f8848e76a0b7e20ee663b4dbad7c84046e2c5074995",
-     "definition": "sha256:457147f2b6b8edcebc35c3ff3643c78c0b4fbd6e20e8578895369c0ef9819b1c"
+     "contract": "sha256:82d57e1a877168fcbfc35dcde6a3c182b2a5a053bd639c49754b92180c4266e8",
+     "definition": "sha256:d108809dd15002cdd54bbc521cbafaa93712a7e895143be9c2af69a54af442dd"
     }
    }
   },
   {
    "type": "npm",
    "package": "@cachly-dev/mcp-server",
-   "version": "0.14.70",
+   "version": "0.14.86",
    "connected": true,
    "error": null,
    "tool_count": 28,
@@ -1449,12 +1449,12 @@
      "definition": "sha256:ed3bebefd4ef4de5b11972ceddda7a3aa3885da742b0f609e0933ab47f3f37e9"
     },
     "smart_recall": {
-     "contract": "sha256:02cc24f1720e1f7703b4935d71d63287411a6a664f28cf26565b6a52e30ecc1c",
-     "definition": "sha256:eb847297dc3021bc9755cccf21939477351819db8737a2522bbf6934479d5c3d"
+     "contract": "sha256:42add8e0cecd1559596dcc19c1e7986420ed1589ba5d2992b8c2ed7e3409c0ed",
+     "definition": "sha256:96e6f621bc67d09a5097880615aa73f8b1ff2833dd44954ed63ecd758775830a"
     },
     "session_start": {
-     "contract": "sha256:a8292666387c39c9127e333838c6fc859db7e11f7c069578f4434d3c0ad2c692",
-     "definition": "sha256:7a992fa847cda342b4434f82285eec1e2679842e04b03a7d44424acfeda82162"
+     "contract": "sha256:a0771bcada262265e4897a8a2d8c5c5ca294150940323d4ff7541183d00ff70c",
+     "definition": "sha256:f25cbb746979019eac6c06c33eb46c104e0dfb21f2f3f10616689da7659eb164"
     },
     "session_end": {
      "contract": "sha256:31158ddce9ecdbe3014cbe818948aae2d30a1916884e897292a604f2b28da55e",
@@ -1465,8 +1465,8 @@
      "definition": "sha256:492b3bc7bdbe75d5540a0fdd8f4c2ecafe8278c87c6aba34f3037fbd53ea7aea"
     },
     "agent_inbox": {
-     "contract": "sha256:e755e100d94d21d14faefaf70cd6f19e14770587fe5d2abef38dd246bd498111",
-     "definition": "sha256:85d1fb63d02e4771284a032d5b900502235698e4c9b38d7ae27c38d827539021"
+     "contract": "sha256:63c48fcc76cd44297c9c13bba437ddf9cfd99e5041905c4c949a91b546fe74d3",
+     "definition": "sha256:4fdbfd1cb4b68065db674e00e25dfdf320b4e9df028bf9b5b2f9ac969d12180f"
     },
     "team_learn": {
      "contract": "sha256:e9d80ec4e07b0146a7d951c158f38538f7abf52eb2b1ae0f02adde00599ea06b",
@@ -1547,7 +1547,7 @@
   {
    "type": "npm",
    "package": "@cargo-ai/cli",
-   "version": "1.0.168",
+   "version": "1.0.169",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: Run \"cargo-ai <command> <subcommand> --help\" for details on a subcommand.)",
    "tool_count": 0,
@@ -1556,7 +1556,7 @@
   {
    "type": "npm",
    "package": "@chrischall/flightaware-mcp",
-   "version": "1.5.0",
+   "version": "1.5.1",
    "connected": true,
    "error": null,
    "tool_count": 34,
@@ -1711,10 +1711,10 @@
   {
    "type": "npm",
    "package": "@cloudbase/cloudbase-mcp",
-   "version": "2.39.2",
+   "version": "2.40.0",
    "connected": true,
    "error": null,
-   "tool_count": 40,
+   "tool_count": 41,
    "digests": {
     "auth": {
      "contract": "sha256:23ecb4de2c8d1272c6882e44a814d6ee3aca845f86b1caebddb2623ca32e68e1",
@@ -1786,8 +1786,8 @@
      ]
     },
     "manageFunctions": {
-     "contract": "sha256:29db038995165c074d70a804b18a5ff9c50280d4265765b8e947d7b65651e6c1",
-     "definition": "sha256:64e54a2f9bcedfb42181907fbcdd2ef707c965e3e07199f6db0699a66a9f178a"
+     "contract": "sha256:6f0910864a6c11268fdb99b0173e97d3bd99356b20325a286988b5de6ef63e81",
+     "definition": "sha256:049c7eabd2e8a02e0a951834ed612401e48951ac2ffb02a0c95ebf1efa361d63"
     },
     "queryHosting": {
      "contract": "sha256:f557abe10b00b6ea511908b3776c0d4efce24e74e61982e69cd5307eb145f0a2",
@@ -1842,12 +1842,16 @@
      "definition": "sha256:593a4909fd36465afbd6cd3ba9ad226fa89bc85897a5d4b2c8fbc580b69cbb59"
     },
     "queryAppAuth": {
-     "contract": "sha256:ea061ad301d05b5198d5e456d87a7dc8a736e8faf218e535fd70daaf8f9f22d4",
-     "definition": "sha256:de70b8ad18500aeb1e3aebd6ea9cd3a658ce97ba1efe10b7a6e6bdca0a99173e"
+     "contract": "sha256:42eda8542af54f2c0f683286f8a56180ded4c569b11ace84a1f4d78d8be3eb52",
+     "definition": "sha256:8f097977578f6f57bd90f961b6307feecd63be19277cb9d22483fede5a53ce09"
     },
     "manageAppAuth": {
-     "contract": "sha256:f653dd18e6d6d50acc55a96999bd38a0416cb13b46e3bcf2cddb0ae5200b4ab8",
-     "definition": "sha256:dcfafd7a9e1e15505849a4b4f6d554f02822fdf12b77f066b0f68fc23068c600"
+     "contract": "sha256:f52d84d645627322ab9515a63d56697081e2e8fa348e377d39bec60f2b129d55",
+     "definition": "sha256:0233b0b1e6f98de6e2527fa2d91727bb6d288d65b92778ce2f6d69d2dcb842ee"
+    },
+    "manageAuthUsers": {
+     "contract": "sha256:ea8f0425a2efc5655da86f19c54bec44daf65b8a83a14f02935112d7b0c6378f",
+     "definition": "sha256:1c28175dc5d05db59c7348a82666567f5c1f938f96fc177c44149c37c162483b"
     },
     "queryApps": {
      "contract": "sha256:cf6a8c6a77ac708e825e8b4cc2716ecbac9868e48cd008d7695df7bb145acb5d",
@@ -2029,16 +2033,16 @@
   {
    "type": "npm",
    "package": "@currents/mcp",
-   "version": "2.8.0",
+   "version": "2.10.0",
    "connected": false,
-   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: [19:17:52.347] ERROR (3570): CURRENTS_API_KEY is not set. Add your Currents API key to the environment (for example: export CURRENTS_API_KEY=<your-key>).)",
+   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: [20:14:20.480] ERROR (3722): CURRENTS_API_KEY is not set. Add your Currents API key to the environment (for example: export CURRENTS_API_KEY=<your-key>).)",
    "tool_count": 0,
    "digests": {}
   },
   {
    "type": "npm",
    "package": "@cyanheads/mcp-ts-core",
-   "version": "0.13.27",
+   "version": "0.13.29",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed",
    "tool_count": 0,
@@ -2160,14 +2164,14 @@
   {
    "type": "npm",
    "package": "@drawio/mcp",
-   "version": "1.15.2",
+   "version": "1.15.5",
    "connected": true,
    "error": null,
    "tool_count": 9,
    "digests": {
     "open_drawio_xml": {
-     "contract": "sha256:365375b31aeddca8cf4ccdbc81f95b3c1d8f1283c3ac538107ce151b490725f5",
-     "definition": "sha256:02aecadd2de01c89470109991e72bdb5a8bf0ecd64fbe818707cdb8c64a62833"
+     "contract": "sha256:0d3447b8fd81a657103afe0f32ff7ecb9604a8d6b295c690d21441434e418a42",
+     "definition": "sha256:44f80c7e05405de4a5bac48e4386a5941763ccae12b6098a565c4925c1a07a83"
     },
     "open_drawio_csv": {
      "contract": "sha256:d77a25d662f8fa43ce0c044d33e351bd6f79c26c5b82043948d0513923770c43",
@@ -2182,8 +2186,8 @@
      "definition": "sha256:4b02b54b7f13570febbe1d9f659034d95b6016ded371864ee4c418eb53d25239"
     },
     "create_drawio_file": {
-     "contract": "sha256:8a805b5c17f1369288f6c96c1dfcdb68d2b3b7921e3e2506909e9dcdf7a7bc04",
-     "definition": "sha256:0212811cfcf05c212f87d9b2606698c479d35eafcc93671481803d4ed9dcba05"
+     "contract": "sha256:ced53284b2b7b72904ebaba50c4ac52ba923787dcbcca7ba20d32355d34d329c",
+     "definition": "sha256:772c9c3820e425f6ee4a48892bdc047e8bf387890432b666f4dd23333c3ba988"
     },
     "list_pages": {
      "contract": "sha256:df164512d7e935bd4562e6e78ffeac20abf44c90ef033c2be5cb7f45696591dc",
@@ -2233,7 +2237,7 @@
   {
    "type": "npm",
    "package": "@esaio/esa-mcp-server",
-   "version": "0.15.3",
+   "version": "0.15.4",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5))",
    "tool_count": 0,
@@ -2265,7 +2269,7 @@
   {
    "type": "npm",
    "package": "@flisk-sh/flisk",
-   "version": "1.4.88",
+   "version": "1.4.102",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed",
    "tool_count": 0,
@@ -2344,7 +2348,7 @@
   {
    "type": "npm",
    "package": "@gaiventures/pilotfish-mcp",
-   "version": "0.1.166",
+   "version": "0.1.168",
    "connected": true,
    "error": null,
    "tool_count": 17,
@@ -2440,7 +2444,7 @@
   {
    "type": "npm",
    "package": "@gitwand/mcp",
-   "version": "3.15.2",
+   "version": "3.15.6",
    "connected": true,
    "error": null,
    "tool_count": 8,
@@ -2654,7 +2658,7 @@
   {
    "type": "npm",
    "package": "@hostinger/mcp",
-   "version": "12.4.8",
+   "version": "13.2.0",
    "connected": true,
    "error": null,
    "tool_count": 7,
@@ -2701,7 +2705,7 @@
   {
    "type": "npm",
    "package": "@hypequery/mcp",
-   "version": "0.18.0",
+   "version": "0.19.1",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: export const analytics = createDatasetClient({ ... });)",
    "tool_count": 0,
@@ -3012,7 +3016,7 @@
   {
    "type": "npm",
    "package": "@letoribo/mcp-graphql-enhanced",
-   "version": "5.5.0",
+   "version": "5.5.1",
    "connected": true,
    "error": null,
    "tool_count": 3,
@@ -3022,8 +3026,8 @@
      "definition": "sha256:ed818459640f50a8368ef5c8b0a40bf5755aa9b0762e38b0eafbe78637e5327d"
     },
     "subscribe-graphql": {
-     "contract": "sha256:6a95a46e2faefdc899df4b5fff0ab778ed1f1a05f8acc3fe125c4176a2b2328b",
-     "definition": "sha256:be5cb5e7270f5208ca66e250ce892020c96ccc600738225100147e493c0a82ed"
+     "contract": "sha256:e8402e5462de9b6581cdd817972b1b9af40280a59803135e5ce117eab46808ce",
+     "definition": "sha256:d24de7746540fd4156cf6b93cb1a17881f692ab559057aad73db2ddedd032d82"
     },
     "introspect-schema": {
      "contract": "sha256:fd3a8517fe782434236cc85ed093daabd881c25921e6481e416723a4a906ddb5",
@@ -3351,7 +3355,7 @@
   {
    "type": "npm",
    "package": "@mobilenext/mobile-mcp",
-   "version": "1.0.23",
+   "version": "1.0.24",
    "connected": true,
    "error": null,
    "tool_count": 37,
@@ -3465,8 +3469,8 @@
      "definition": "sha256:32894d7862d41b7966cd7a98760c722a67be442fe6f5232207f012772a809290"
     },
     "mobile_fold_device": {
-     "contract": "sha256:52f63de7a2151cba91b3e0cf269fbf652adf06e3eefeb8152539af4cb8707047",
-     "definition": "sha256:67cc86f8360e22559c92b2f22c8ef9913924c61f461c166cd657afbc6db670ab"
+     "contract": "sha256:6770c029a3b97abd5536e7f2c30edc158f3fa47cefbaaa9da3bcbf2fe4ab17db",
+     "definition": "sha256:fbe5cd15ca2bf50c94222b2ed0ff4cdeab513dd5e82a0165a8356da82447af4e"
     },
     "mobile_set_location": {
      "contract": "sha256:dcbee0cb4998a013562c3f2335ac45332d31be0d166393508f965f45c0f8aa05",
@@ -3509,7 +3513,7 @@
   {
    "type": "npm",
    "package": "@modelcontextprotocol/server-everything",
-   "version": "2.5.0",
+   "version": "2.5.1",
    "connected": true,
    "error": null,
    "tool_count": 16,
@@ -3612,7 +3616,7 @@
   {
    "type": "npm",
    "package": "@modelcontextprotocol/server-filesystem",
-   "version": "2.5.0",
+   "version": "2.6.0",
    "connected": true,
    "error": null,
    "tool_count": 18,
@@ -3623,7 +3627,7 @@
     },
     "read_text_file": {
      "contract": "sha256:ca7691d8a95f07bb606dc0da28c7cb43948542eb9567fa4ebacd452ecda38ff0",
-     "definition": "sha256:624e8abbfc4ca206c77fc988fee248926e4cfdd71dc29a7b24a4162855345a94"
+     "definition": "sha256:41721efd9b33b9f06877096d557021a22de05a889c0cf323c858e733c98b6972"
     },
     "read_media_file": {
      "contract": "sha256:e13bff690944cda973d8113c795d03c3419e54ae76d1da73aadc002efaf4dbfb",
@@ -3631,7 +3635,7 @@
     },
     "read_multiple_files": {
      "contract": "sha256:44097b0365a773343521c772580331b374280a023b4e308f5a6a52acae5da853",
-     "definition": "sha256:c7f1382cbb9e57879c9fd6334ca453f2d1df02099cc11b867cd138795bb6728a"
+     "definition": "sha256:737e152555e0440c18259bb8aece84b185d2b5dc6d0ef5dd6b4e21c980d94a21"
     },
     "write_file": {
      "contract": "sha256:87a1daef00696485ccea412d767ef2830635b000559d7110066d8ccdc9ea757a",
@@ -3642,8 +3646,8 @@
      "definition": "sha256:6ae8b2cb5e217ce203652526af5d478e49756a19d6abe12af8b8c95429c887eb"
     },
     "edit_file": {
-     "contract": "sha256:66cb9bec66be2dc568eb69b97610aeb24304949379d028c082fc5e498e95b7e6",
-     "definition": "sha256:a0c4132436e56dcf522614c43a11861755339ad4af5a64e29eb25d5e716375e3"
+     "contract": "sha256:859363efdd4efff78caf95a10edf8057742a763d049854fc9562593b0fc0d696",
+     "definition": "sha256:e35afad8dcd26f2883f5338367576be3656f3c38a450ef7ae5152ecdb62d3439"
     },
     "create_directory": {
      "contract": "sha256:0fb5788534acb6c934046933b89fe2432b5c47c7a645c19b2a55e9acf89adc1c",
@@ -3663,7 +3667,7 @@
     },
     "move_file": {
      "contract": "sha256:ad147cdc1ae7506aa7e5b034c6fe60915845a6d399964dacdb8a29daf5fdcd7b",
-     "definition": "sha256:15171f38a47aeee854deaa4388c295b100d931694d8ade83617a5d9ef689efcf"
+     "definition": "sha256:404b08384a28dad37030befc1b03e7f4b69a59eb1963c68e701ca4db708fe19d"
     },
     "copy_file": {
      "contract": "sha256:3701937d8a62be9eeea535fda19183d89af139483c045e2e5572622a897c9ce6",
@@ -4084,7 +4088,7 @@
   {
    "type": "npm",
    "package": "@muggleai/works",
-   "version": "5.38.0",
+   "version": "5.39.1",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed",
    "tool_count": 0,
@@ -4115,7 +4119,7 @@
   {
    "type": "npm",
    "package": "@muvon/octobrain",
-   "version": "0.15.4",
+   "version": "0.15.5",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: octobrain: fetch failed)",
    "tool_count": 0,
@@ -4178,14 +4182,14 @@
   {
    "type": "npm",
    "package": "@next-ai-drawio/mcp-server",
-   "version": "0.4.15",
+   "version": "0.4.17",
    "connected": true,
    "error": null,
    "tool_count": 16,
    "digests": {
     "get_drawing_guide": {
-     "contract": "sha256:eb7becbc9dc654a4610446f9ae4c630ab7d75b399eb03c816a391799a52608c1",
-     "definition": "sha256:8e7711bf2b35fc57deb1442af09b767664eeb14c36daf6a88b8cd20edc18551b"
+     "contract": "sha256:ec146e66cd08597103bc2cf27db5279f9c97bb63bdfdf622c2a77603ed5d0e9d",
+     "definition": "sha256:9246fa0b229a9c2936493963d07338fd8bc504f9e45de297e46c58614bac5505"
     },
     "get_shape_library": {
      "contract": "sha256:55988e90f96cc4424178c683cdc943e6a849a7df500b31e18e780aecb33f53a5",
@@ -4236,16 +4240,16 @@
      "definition": "sha256:3f979da157ebf64d5e5f3d5dd18225d16b3bd1707cf182fe425f7c0992838e58"
     },
     "rename_page": {
-     "contract": "sha256:316217bce44b4db4276bd720746e35fc21dc430792536fc32615fba88d3b2488",
-     "definition": "sha256:ab8680330fe6d658792be7d1778ca6c72e5a151ba285b155f9d8e6ae3e0379f1"
+     "contract": "sha256:8c9cc8e9671240879d3ac82e2cbca0a57a21eb899c5f874942865da862679075",
+     "definition": "sha256:e5db3e69b7fbb1f46e738bbc8ee8637e03815b8740f724bc676d249bbabb9d8d"
     },
     "delete_page": {
      "contract": "sha256:de77043cdbe2e4b4795239d8fb8330896a91ff7de2d890675e7745980bc9eef0",
      "definition": "sha256:8259449d919a214653ded1027e1d246cd21ab83609e4307472f0568aa4369514"
     },
     "restore_version": {
-     "contract": "sha256:76ba2d80069deb8fc6d24bc70258137ab63cce35f533768cf0cbedb2a2f5dd8f",
-     "definition": "sha256:73528798e84429563ada533e6b78a0ec60ab798b8d27a7c20f5048543accbc6d"
+     "contract": "sha256:324aa898942529b61dec1dd6ab7ab75910928e1a23b9de020ccac15ca9041651",
+     "definition": "sha256:6c67a2ac7d68d5493a0076d58077f2f8cf7da82b3f1c594378c30cd0857e8b9b"
     }
    }
   },
@@ -4367,520 +4371,11 @@
   {
    "type": "npm",
    "package": "@open-pencil/mcp",
-   "version": "0.18.0",
-   "connected": true,
-   "error": null,
-   "tool_count": 127,
-   "digests": {
-    "get_selection": {
-     "contract": "sha256:eef3586554590aac6c864d97939acbaca16476755dec62562d269f2a1fc3a7a4",
-     "definition": "sha256:539c179fd5eccb4b6a5e4cd6c6f5e4845ca21a44a9ba99e791737c3108b1f10d"
-    },
-    "get_node": {
-     "contract": "sha256:602cd16f96fd035fe278eb0f768e45b59011fe8190d7b9ea0858cc0fc4434781",
-     "definition": "sha256:4eea0701b74d7e30348df255e8886750e8024d7ff11fee6f07d89beb0bb11ad1"
-    },
-    "find_nodes": {
-     "contract": "sha256:4d45a8eeddc2c229eb2df641ee680d81343686e2eb24fac01e73eb7151933869",
-     "definition": "sha256:ad9be5df4ba5f95ae55858efeb4a4eaaced45ee690da8deef2236ef751ea08d9"
-    },
-    "get_jsx": {
-     "contract": "sha256:19bbdada4a3cbaabb5478f4945ddecc5435ddb62d827e635e198f9f8160cd9ef",
-     "definition": "sha256:358140204c2a48c3dcd50699763d96373ef70752db2ca7d3b672dcdb05aa5f33"
-    },
-    "render": {
-     "contract": "sha256:1b95e2b2d9cbb99f3b550544d23d2a1502c14d24fad7236d0326a9e5ed807b5c",
-     "definition": "sha256:dfa9a4cd88437447f11e33b9de4bd204e2f0a443558c22767e5d4af20ed650bf"
-    },
-    "update_node": {
-     "contract": "sha256:87b49bcb416d904c6b0908cba4169c115ce218076ec21540431c3da8fa17db1e",
-     "definition": "sha256:5f75366ef465fd0e8ad820bf48c8a067536e8b50eb9f7e52fea3ddb5eda2cfd1"
-    },
-    "set_layout": {
-     "contract": "sha256:78abc7754c7ddcb02021ca7d4937033feb7cc39606283121be83ad7ed4c27822",
-     "definition": "sha256:35c5b50dc37cfc5d2eebce49650e903ab97c97133132143fcbb8def3cbbe56ad"
-    },
-    "set_layout_child": {
-     "contract": "sha256:a516ea77c75db9e7249797582283900b1a51380b38a1b70deaa7ef2b565febff",
-     "definition": "sha256:7e1329633a8e6cd4c08e4221d336b009a2cb12d94bae490b8033a506531ac4e2"
-    },
-    "set_radius": {
-     "contract": "sha256:81be9cfaf35becece6285121ca4066cf1f81942a75c1020442618f34ae0243ee",
-     "definition": "sha256:f088a7b1b33383e27cdaf9da8706168b08d644e44ad7a1e616699f5727e59023"
-    },
-    "set_fill": {
-     "contract": "sha256:7d86bb0d896f7722ef40aba81d03cdce2cdecf75e7f296aaafa6b97e46ed8f57",
-     "definition": "sha256:1cb46fb3196f58ff97b3b7b0a67804f1857eb59d33b09e76f9434189d3f736cf"
-    },
-    "set_stroke": {
-     "contract": "sha256:0e9460657fda6fcd1c1a867317fac40fdbd0aef98a25473295bccc1f4882ff6d",
-     "definition": "sha256:0ff6ea217e3ca851e635a8b814b03453dbab0b1700b7176dc9300a3a7c060875"
-    },
-    "set_text": {
-     "contract": "sha256:87a8219da332bcf7ec10c836681f65cfb9ce785e37abc8e0006750719bb89207",
-     "definition": "sha256:23b0ecc8df16205fbff85c157ef146e8413878709e8b0d7c7d9d2b99ae795a4e"
-    },
-    "set_text_properties": {
-     "contract": "sha256:663769b515e1e75eeec278213f794cae7d4cf66eb38804e33d693d7066bb989a",
-     "definition": "sha256:6cee133c9e23b38d7f09fa8adac93ba49d9bdb99e424f86c7c82c60815432705"
-    },
-    "delete_nodes": {
-     "contract": "sha256:f7be38cf7da9ffd123585f62d25bc5513ad437b452e459e627132ca73caa6ea1",
-     "definition": "sha256:0bd384d881864a805ae97bae33bdfd36e266adfc182c32b0a081d8de1ed7983e"
-    },
-    "reparent_node": {
-     "contract": "sha256:3ca320d86a2ae6acfab79396a25447dfb1d5506b9d34b239f975da001f29ba0c",
-     "definition": "sha256:14ed01771d92aad6d200daf2b1d87ee47ed62235347efe1fc3c5c79e4348cec3"
-    },
-    "batch_update": {
-     "contract": "sha256:fddda2678e424ab8575c77e5979a0fa7c7581624d92c8bddbf92e7b1d847dad8",
-     "definition": "sha256:b5a9c21571bd5cb6ec161d11d8dbfb1a67bb530e909d761ed5475eaa9131fe0f"
-    },
-    "search_stock_photos": {
-     "contract": "sha256:a4fb9f856b85638b9f20196449c1813112bedf86a5255b9b6fae31efba278ff5",
-     "definition": "sha256:f0c27afebcadcff6451c6d17a0da1558fba0481bde7156ae9505fd1d334b2a2d"
-    },
-    "generate_image": {
-     "contract": "sha256:32397ab9d033e90150133573b6747f938b6f0a25407a057cef9f7aab98f2bdde",
-     "definition": "sha256:f4d7a78c59c937337f49d4f4d96c3a3cb853cfb29a4c433206ca90d0c62c5976"
-    },
-    "generate_vector": {
-     "contract": "sha256:de5de8e11c5284a50fa75e3b245b117e3e1e9ed06cb20c37d39f504b71166d2e",
-     "definition": "sha256:a0201b0b0b92923f12c8117c29ce780f44ead1917554b40ea4c3ca5a76521f2c"
-    },
-    "search_web": {
-     "contract": "sha256:8daa9c31ce7515d991834a6b5e3f0e202da3e00def8b039e8f28c4563125f067",
-     "definition": "sha256:ba6ed8a3d54efb11b9dc941fb35ebab3f8107345a60b3b140bf8e6867108cce7"
-    },
-    "describe": {
-     "contract": "sha256:378ddc4614f4c89d19b778890165365bf433764684aef87899b70c921c0d744f",
-     "definition": "sha256:f7f0df06e0f5424f58237ef858c3164cceccf4d5d16677d66d245504196fe8a0"
-    },
-    "diff_nodes": {
-     "contract": "sha256:6b61dfed980271f27832059ce7d56c8efe7025c516ddc53fd69eba0a9c2f53e9",
-     "definition": "sha256:b9b6d4252b54a0ba90cd4b4128153a2756d27fa576ffc5b2f0d0fc54b965768a"
-    },
-    "diff_pixels": {
-     "contract": "sha256:38ce5c1aa13b0f1a914716beb0db5db825f137aa36677396198e15277bdbdfd2",
-     "definition": "sha256:8f58e9345506bea729be924619bfcf77a1ba8b719612fda9a8b772d6b702108b"
-    },
-    "zoom_to_fit": {
-     "contract": "sha256:a04d290ed5c112b69a63a9587208619dc32ec51d64a594efe7120fa6ae82bac8",
-     "definition": "sha256:ecec944b558b9df4fece9ce7c6b757c46a31707b5c7c781bae2e3254f3009213"
-    },
-    "get_page_tree": {
-     "contract": "sha256:508ad23cc47629dd603a6438402f7d01105547594dc9b208858d3f9e354e6a25",
-     "definition": "sha256:7df0fe05c30cadec59a6bfc95063a01dca531861319e15b75edf7b4a637deb05"
-    },
-    "get_current_page": {
-     "contract": "sha256:7edfaf6d226e1b4bbc85a45cb313fd8172e40d27c65085d6ad99db201701fbe0",
-     "definition": "sha256:bc9ead7f8348367b5459e38b35e123ae5dc1cfba440ae8f4731aff6c859cfb5d"
-    },
-    "list_pages": {
-     "contract": "sha256:0cafe386c62cb16c6d21447e94f6421c42e6b1ab76103c21e035c0227d1b8c63",
-     "definition": "sha256:e18e43e5920115666d0a8dfa480b37272461942350040544654df6a7c8de607d"
-    },
-    "set_selection": {
-     "contract": "sha256:5634470ca78b9fe69ebbfb58f602a1613888a459ee1ae2d4ca299132810ed9bd",
-     "definition": "sha256:02332c0dddc51328df7415d1d1f99215ff4b3ad46d1e40a4af4819099346899a"
-    },
-    "query_nodes": {
-     "contract": "sha256:a378d436e0194082fb59254c178d89eb64177b928cbc555695f7985087885a77",
-     "definition": "sha256:0ccacee250d167989e772c0d23f927e4450d2bbeae228c92d2edb95bb4556f8d"
-    },
-    "list_components": {
-     "contract": "sha256:a32a5477919d96d267ea4726e789fda368837a2cb1963abcda9f1c7a756e8b8d",
-     "definition": "sha256:5a8076efe8b589691d6bf8ad7746b11e078464a48fe257a3fe88a70fc19181fb"
-    },
-    "list_libraries": {
-     "contract": "sha256:541ea92775936dbfdeed50ba5b4ae54358104488cab94d0ff05b66f306d5bc1a",
-     "definition": "sha256:7ea9bdb8e7ab5989dcef3dccbd599facf646aec50935223ef0bfb7a294763a2b"
-    },
-    "insert_library_component": {
-     "contract": "sha256:a16a6071b686efa14932e76d4a70ac29d725e67b4b82a44757a49340232af42b",
-     "definition": "sha256:eae69e58a43532463bac7231be6f3494e910e507c63d5dabe17d439d2136fe00"
-    },
-    "switch_page": {
-     "contract": "sha256:d1058a0a150719dc4b64520cf3a033ab86197bf5c8ec8a3c17934756313b5baf",
-     "definition": "sha256:842fc2f480d2c3cc67eb06becf450bf6cf7d3d9befe3eac0c72bd49364cdb7e5"
-    },
-    "get_bounds": {
-     "contract": "sha256:ae211f9217d6ad21938a849a63e173547304f9d287dc15c8022c59d260bb782d",
-     "definition": "sha256:9d1a294a676b572e8486c0b69784fecf62ec91fafc389aab7a3bb46c60142bee"
-    },
-    "list_comments": {
-     "contract": "sha256:976f3a982954b3bf311e13fba155f6e57741dffadad8d0d572a1dcddaa7544a7",
-     "definition": "sha256:5029516eec3f55a8b4fdebaded91c1863fdb119da34ad68a89ae0d429ba552ec"
-    },
-    "add_comment": {
-     "contract": "sha256:24451c4fb92fb3e5fbabd8147d3a390e2cd18c123fd33f1df0d01c9071947903",
-     "definition": "sha256:b16e0b608d9b1e2c17c10009d3349646e4b536eb7d2429103e4353ee87712343"
-    },
-    "reply_to_comment": {
-     "contract": "sha256:3c910223c0ba8b2be55398830f8f04a06d50ef71b383492afaa8e2188eccd88f",
-     "definition": "sha256:18d9e46d845f349125a79089cf99df06f086bc69d7cdd09dabcbdcb08aaa88a8"
-    },
-    "resolve_comment": {
-     "contract": "sha256:f0e6ce20326aa76a6f0d29564791341eea23ebd20aa69f7dc577ae9ada70e695",
-     "definition": "sha256:9d1b75a00cf32a7fb8b61803f04c93a86cf5507a8e56072afebf9e862b9e65c4"
-    },
-    "create_spec": {
-     "contract": "sha256:592ecb367a2aaa423b13ee29ab82d3e0f553f6ccdee4bd2b8b4efc4d93a394b3",
-     "definition": "sha256:8489d41174b8beaa71890706e392dda17b080803966ad5fff83adc3475b69a6e"
-    },
-    "get_spec": {
-     "contract": "sha256:89061d4f7799fde89ec8efdebbd5ce7a3cc9169771ff9f5fa6853384d52265fe",
-     "definition": "sha256:f7a1bf193dafe7a22ae9f5a9e71fdb64322bb9d3d83f56e2a94a3d913e8399b9"
-    },
-    "edit_spec": {
-     "contract": "sha256:813919779e1311b5fb4c38de6541ff422b1ed93cf8798225fab6061846ce7538",
-     "definition": "sha256:f03dc6322fed995cb06ae76ab92c0ef77dce7e94f1a255b070ba21e1024b5486"
-    },
-    "set_spec": {
-     "contract": "sha256:b1f94b9f64e0b7f0cd413fedb3f1db61292ad962ae116061bc87d90196fa276e",
-     "definition": "sha256:30c861c6ed12a669abd2f1b40790baed8074bfa510f1b6a0b9014eecf3584c50"
-    },
-    "list_statuses": {
-     "contract": "sha256:ec2d27304496a7178a1d75d7333709c687a4e643cf074c607543fb913b3ecd92",
-     "definition": "sha256:8de856b83f33f5d5f43275381db26c18cfa41e923b7cad19a062b2d5b9635562"
-    },
-    "set_status": {
-     "contract": "sha256:e403cac2d07031b6b3c6768f332fba482e88b881c7e05cae835323bf620d2a9e",
-     "definition": "sha256:31fc0cbefe9d344acde3bb615c7f25a43e7d054a1e4983df7f6c52152efba2d1"
-    },
-    "get_document_info": {
-     "contract": "sha256:4f7c86046388ab5b4612a53eceb803c7bc67e79d4ee21fd5b76d2282176f7cff",
-     "definition": "sha256:aa4932a1de8fc8a104f259ad63f75f54147e06feb64cdb04bfa4ccd637159ef3"
-    },
-    "get_font_status": {
-     "contract": "sha256:36776d90ee8ff9b673eaa76dcf5ac0bee71639d2d071002414de50b7d913cf7b",
-     "definition": "sha256:f8f9fc15cd62872767918da7683640623951be46d64e68ce65878e794e4d59a4"
-    },
-    "list_available_fonts": {
-     "contract": "sha256:35e10fae5e771c61b5fe3ec607b8fca8e63762d7964b7ae7ba0bcad8e5881e36",
-     "definition": "sha256:7c56b3acdba118fac4191c9960a4ad01b94287fce44181f0c7d65929e5ab65fc"
-    },
-    "create_shape": {
-     "contract": "sha256:c867ca03a0a6c73120446f5af29464a2f95e819f24d89cfd4ec8896fdbeebcee",
-     "definition": "sha256:0e6474810d8dc777042a660c4458cb128b89300c9934c3e4f5f4a3d2eb4aec7d"
-    },
-    "search_icons": {
-     "contract": "sha256:686cbcfb111f3322ec9fd7da3144cca0a219f19fd23cce7738f99f4462198fc1",
-     "definition": "sha256:1a2aa83059c07313f173dee96bbfc58e858a4d1eaa4404b15c4c0101543d03dc"
-    },
-    "insert_icon": {
-     "contract": "sha256:650e114360868119d96f3dd8d02956aa10b4323dcf670a2bd38e0cb90eae7066",
-     "definition": "sha256:47260d52e3e246e04b18782d3b1dca38978b2f0c1acf536f24bca194c6c551d0"
-    },
-    "get_icons": {
-     "contract": "sha256:9ae34fbb9926769b6111d5965d25fbc727fa837f6940e5f47da7e330323c68b1",
-     "definition": "sha256:24aabdcfa3ec10f616dafaf8dfbfe21c357ee10b69b72cf7550eceea3c301b56"
-    },
-    "combine_as_variants": {
-     "contract": "sha256:cf98c4ec5ce1902f041eaacb1bdee027465f882ccdf4f0895bcaa66617e1e7a6",
-     "definition": "sha256:1f641025f0db1145191389cf45acc276af8e3dfac570309b7eb62799dbada80b"
-    },
-    "create_instance": {
-     "contract": "sha256:1c2bde1d3ea892d02f95d64c297db2944cd97ebe9d0ee74f5886960dc08e5751",
-     "definition": "sha256:e9428a04112c6d79cc8738711479d4cd05970ad33d037be5ffdf822c90f5ae83"
-    },
-    "expose_instance_swap": {
-     "contract": "sha256:46bf696803f7b0c400b8a11f2dabdaaacad4b05436242b4f381474d875fd1fc3",
-     "definition": "sha256:8fe73eb2dca768c7d6be766c5dae43fc8b3063149416d7e2a39caeb076094156"
-    },
-    "create_slot": {
-     "contract": "sha256:0e036ff139ecef3b200d79aeffc72022e0a861a17122e318b06ac39b2726c4e8",
-     "definition": "sha256:1ef9fe34ba13b587b4f91241b06fcef2e8d124c2c21f4e15fdac7e6196c4dc26"
-    },
-    "get_behaviour": {
-     "contract": "sha256:45016a98d18e6b2f6e2ac6a846bceab89baadd5c5fbb82dcfac2095b8d8086ff",
-     "definition": "sha256:b3c2c157f9aa483b948378bace36035678d9ad2801f5d3fae72eea355debd7dc"
-    },
-    "set_behaviour": {
-     "contract": "sha256:a3343e4a5ac094f37c23d1ad3244873682c603c33c9e5a52f702e70e8dff59f7",
-     "definition": "sha256:dd01f64fb1827a8747b516ad89120c1b268cac5fbc60519708d1f92ae11da30b"
-    },
-    "set_listing_role": {
-     "contract": "sha256:5e3bc98e7e1f980183d19f9ced2d3ccc24df898d2661da6bbf62b2155b5cbecf",
-     "definition": "sha256:bd343ed724a97fc5c84b31ab0bd5985f9244f8fa3d4d55310f2e9f2becc247ab"
-    },
-    "create_page": {
-     "contract": "sha256:c7e13e4b3fed9563378c8e196c7de69ffeb1df5fb250d57f73c0125f3d328557",
-     "definition": "sha256:ce3df0829b20e0de0b602d2484bb0ddf43ea7e2cc19fc0f43e51a8e0611a265b"
-    },
-    "create_vector": {
-     "contract": "sha256:0c51a68a37d41f1038f232caddfd3f342ba09ead43616761d9e494b9f11923e8",
-     "definition": "sha256:df4f5c3a7be210bb786d4d8877f1dda96e3bbaf4dc83ee8f5cf068511fb1a94d"
-    },
-    "create_slice": {
-     "contract": "sha256:ec84ea9a5aee0e3aa181ad2546cb06a7140490ffe21092e819378591e068befe",
-     "definition": "sha256:191f7bd5d940b1ca9ee6eb7913c2a82e6ca017447319d630f6851dd6dbdc54f7"
-    },
-    "create_connector": {
-     "contract": "sha256:93ecada83f2709e708bfef7166583cbcac5a19b92b1dcc1b652e3c3d0dda3478",
-     "definition": "sha256:581bae8259f91b50ea20e4e4ef9fc61b48e58cefe70e8b2926795faeea687afe"
-    },
-    "import_svg": {
-     "contract": "sha256:486e6565ac748663c02d1d9d9ba0bbbabee7b88d2f8d9332ff2ae8f7e0f13cc2",
-     "definition": "sha256:074fa2a6a12755b026a5e01f833f3c6d8bdb8bd552f5e643de656e984009a06a"
-    },
-    "import_mermaid": {
-     "contract": "sha256:6595d4f6d33979b08a314c9b871abae1770f93d0ab961037255e0a77020eba05",
-     "definition": "sha256:e520aeb041bf3720aacdd882599fa29db226c689b74c3d306cbf583d8263168d"
-    },
-    "set_effects": {
-     "contract": "sha256:7558c6efa1b7bbd4e2701987ce3f7cf0b78a5dac7dff9886df157f618a5b90d3",
-     "definition": "sha256:95149616001e94d0a3fbfde5f397f04f5ebb33033ff6e815bd3083922fc8bed0"
-    },
-    "set_font": {
-     "contract": "sha256:ca87212c23f2d4b9a89f05ccdde81faa548d341f9ba600392303647784f6da7d",
-     "definition": "sha256:abdbf081c7b271ffece1e91e3e7bb8063c34aba6a7029b495179ab3445bd6a22"
-    },
-    "set_constraints": {
-     "contract": "sha256:8a7c4ff89f9e95314d3a61c9c7bc3b899ee31b2a0e14de0ddd3574172a484b9a",
-     "definition": "sha256:21042f18aadbe1834007f83aa1f126461616beaa3d203cfe568aef8e8f31c54e"
-    },
-    "set_size_limits": {
-     "contract": "sha256:7e3a4932c67caee128a372f2f4d525944bf7d1b0e67f408c9d1721b3ee6a5cbf",
-     "definition": "sha256:7b793d20be05b426be429c41fbff3b345f3573114e7816d5695b9a8b7128cdcb"
-    },
-    "set_text_range": {
-     "contract": "sha256:ad39a6cb30b0b886662c7fac6e881f56c705993f12bdd673b58b871c48ded326",
-     "definition": "sha256:a06e9f9e7a0b3f648fd1ddc8f1867946e8f81ab1e337a312032abf471adf62c7"
-    },
-    "set_blend_mode": {
-     "contract": "sha256:dc57e0c2e935e7ee4cb553754ec4b06a3139e6fda82dce2c6573dfde94a812f5",
-     "definition": "sha256:6e6656e471c8f72fa18f0995208a7ef6740cf47906fde5c639e221969a8e709c"
-    },
-    "set_image_fill": {
-     "contract": "sha256:38f77958484af8f052f94b33988d54c581c462e3d9bd3b9a9f612136a6a51bef",
-     "definition": "sha256:3ef4708d7fc67560226b1ba08411c1c1b28b27d3f00d6289740165b2479e2616"
-    },
-    "clone_nodes": {
-     "contract": "sha256:526fe4d91671437aa05542a0e739b096be6889f772048fcddc36ca955cf10098",
-     "definition": "sha256:a14150f9e8f6cdf24d149a2e39d29e3822b8c243f4356429bf32130f213c0dd0"
-    },
-    "group_nodes": {
-     "contract": "sha256:ba2368d925f752e8f7b99ddfaf52bff4c2105d1066495ba8f72d7f955193098a",
-     "definition": "sha256:29eda9282a63120e3ee17e94d41c36376f025025dca9bd1b21f19d6b32bd937a"
-    },
-    "ungroup_nodes": {
-     "contract": "sha256:6772b1a39528a309be315c6b399d31b230761d37a39c58747c0fcc77b88c1009",
-     "definition": "sha256:834c1ff27a175751ef0312471a60dcae2e5ec1e137dcd4dc864111c56bb8cb5f"
-    },
-    "flatten_nodes": {
-     "contract": "sha256:5e0725c295b85db4acf2f4a7d13222db29665bd5e8b048f1eacdccfdacc22e3d",
-     "definition": "sha256:3cb939e05d3255a4939753153c887b9559ab2a0748a1146080eecbf0cc2899d7"
-    },
-    "convert_to_components": {
-     "contract": "sha256:bc65dd43e11139cc5f9209497936c434920200dcf533e95c9726322c9ffdebcf",
-     "definition": "sha256:9b24bfb6a6b67e237ae77d4c1467c31de031d4c1bbac863d6dbca9c50601397f"
-    },
-    "get_ancestors": {
-     "contract": "sha256:ef2d8ba7cbb5b7235ef14dd0c6ce465c58df1d7999d6346f54bdd6284fd3303e",
-     "definition": "sha256:6674657069eb05927afad24362c2e060159d45dacc7b07f671072ed844d60678"
-    },
-    "get_bindings": {
-     "contract": "sha256:ccd63b0759cce23de964d8b9e467e2a1ee41c76504a01e036dc7ac4cfaab058d",
-     "definition": "sha256:47b965ed43e586b0cdb3bc419b3ccbc3390a0ff9e81f18139b5615b345eb2b21"
-    },
-    "replace_node": {
-     "contract": "sha256:67ff1989dd0a9c75d042432325683375d7fa350f8473068535c50b16bf3359e6",
-     "definition": "sha256:d460d1d9489e3b158d132fae530535340be53bbb2f7c4178905235e509435169"
-    },
-    "arrange": {
-     "contract": "sha256:d8586c484d2e876d87f79ca9a5799fe96bfe0ad1084a7bc557ed2144b8772070",
-     "definition": "sha256:d6965d0172547189fe23608f06964dae8c31da10abd209dce03e62e0af2ccd5b"
-    },
-    "list_variables": {
-     "contract": "sha256:01f09695d34216252aa73e95273b0c0f1dc6353246af43fccb1dcb7adadc0847",
-     "definition": "sha256:d2e082181214aea01b8e7af2823d1021b4a3af346385687b5b1b1c19e4d68405"
-    },
-    "list_collections": {
-     "contract": "sha256:5b22769b9980f63dbaf38b6bed31224b48d2a63623ab7e4a59830cdddfd6e210",
-     "definition": "sha256:07ace6d178f7b5f6c9096a2af96f1d1aaac87f4bff0e347cb0b703818cb5be7c"
-    },
-    "get_variable": {
-     "contract": "sha256:cd326005efb11a847d1b28300c609349042808c782c318d04d0404bad0fb1c9c",
-     "definition": "sha256:4ab40482b65863f4f1f65e366b9e113740ef97fd9993d3dd17fe7791e49c4046"
-    },
-    "create_variable": {
-     "contract": "sha256:6cd731d5b44504749b2ab92e83a479ceb8b4c3fed6e0efd02d708441daa3378a",
-     "definition": "sha256:d84f1ae16d26e3dd0e248e6fb00302e7c8adfc6f45986d9f7b5e4ca557d9e03f"
-    },
-    "set_variable": {
-     "contract": "sha256:39aec348501e40c8fa81a94df655d57bda3372444b5d0003a0d2e8b56824c8cb",
-     "definition": "sha256:c3234e17e430e7560cdec24e080e6940e7fad4cd9fa84985a0799d5dfa0c219d"
-    },
-    "delete_variable": {
-     "contract": "sha256:4b04350cca3e7e7df755de97c4dc0632a1286e567024afeafa58bb5d19445685",
-     "definition": "sha256:14da1f300b80a1aa543e6fc594d7dfba46d65027567b3ab9b377981cd0a4f58e"
-    },
-    "bind_variable": {
-     "contract": "sha256:20fe32cdb3668a6252e593918bed5e3b8ce33ed1a80b29c9b240578f27455fba",
-     "definition": "sha256:9280943fc1a6bb5470bda058209b748aaec3661d176d947a85a385a7df3b545e"
-    },
-    "set_variable_mode": {
-     "contract": "sha256:452e8e4353696722de07a3d619480a1b999cd7b0537b1abb3f9ddefd81cb5e0c",
-     "definition": "sha256:cb0d07be55b8d8fd7264a4340a7cb936bb6b9e2c399077636bbf52deb699b05b"
-    },
-    "get_variable_modes": {
-     "contract": "sha256:6d4f776f17a73daf53dfff9da29763c5a925259e78deb720027ca7304d30b689",
-     "definition": "sha256:d14fec26ffbab52a1b3b3f226422c007aa465166e0d52239cdfed549344e090c"
-    },
-    "get_collection": {
-     "contract": "sha256:9e25fbb5a9a9d54b7bfb3ee0250619533f286ab9dad0be1e2f7eea9c05129c49",
-     "definition": "sha256:76031388d59ebd8a3620fbb873baf8d1f73439c38767389bce661f78c103a03e"
-    },
-    "create_collection": {
-     "contract": "sha256:754ce8c24fd13e66c56b09736ecc0457abb30362ca420ca7ebb36f9ccb66f0b5",
-     "definition": "sha256:6980f854cf77cdb1584e8d0bb73ef6ca5b53aa34d3ef6e024ebb222566a417a2"
-    },
-    "delete_collection": {
-     "contract": "sha256:3ee63ad6a2a2910462041967419bcfb226f85a63eeb8e46ee42ce02ef48333f8",
-     "definition": "sha256:3bd6a76df1564c1c0cbb2d2d99442b1ff72adf65a34257be6be6b633186e09ca"
-    },
-    "boolean": {
-     "contract": "sha256:607a2c1eba035627155f13a17c66f4ba8d9c60498b4b4fc1cec5208600a8e424",
-     "definition": "sha256:45e8fb36d8480074697e6ee230d1bb050d6f5de5f0db9806bf2d7edb0150baf6"
-    },
-    "get_path": {
-     "contract": "sha256:ae5425b49609d09e8d66b3f51ad67347c22ec75a4d496c231866e9337e27f9a1",
-     "definition": "sha256:2cbf247588f2e2bf76e0e9f725f0662ac93c34ba96b9ed4dfe14c291366da954"
-    },
-    "set_path": {
-     "contract": "sha256:e324d9246cf57a6680530ad3db30dfef40d8eeaad96857e5f7a4bc2f8077422f",
-     "definition": "sha256:e553d97ad3b26b391a6ed090eaf42657f7808465128772563724dd5743fa0768"
-    },
-    "transform_path": {
-     "contract": "sha256:e48bf1375a4a4b60370945de628589a0f26f4727bf71a72f7f859b8e692260ed",
-     "definition": "sha256:9bc10d48ca1814089ce30c73cd065ba66d9537a4866e517ce128f0490fd60a65"
-    },
-    "get_viewport": {
-     "contract": "sha256:c9c13f4aac4ac1c4123cc0c6233663e65f0bad03b69ad4a4830d7a0232b7b80a",
-     "definition": "sha256:eb35960614028f0c8f9cdabe0164cfbbd27a1ba193193152f160f73d6bb46ad7"
-    },
-    "set_viewport": {
-     "contract": "sha256:ea89e7b05565aa8c7081c298481e6e4f2a4f61e6e365d652d6f2e8cfae33c855",
-     "definition": "sha256:fa9aca167aeb842134cdec1ca1caf05f3a4f37b53a9af1fb1a68b936497f0d63"
-    },
-    "export_svg": {
-     "contract": "sha256:5fabacfbcd81adb51bb4afc0f359da538ed9e937daf770d0b912af1e2284b49e",
-     "definition": "sha256:3a3665d1b4be0f10809584807cf7310c1b6f302ab8c0d3c2630b826c8b6ffe06"
-    },
-    "export_pdf": {
-     "contract": "sha256:e0624fa3ab220db6da3b44c766206bf54963d39081297522c27eeb3959e0eb95",
-     "definition": "sha256:8066d98449f5c903c26eedb13c267fbfef44316a41cdb5c045da909e5b8e8c5b"
-    },
-    "export_image": {
-     "contract": "sha256:624f8b477d64b88c0224aa769a9ee4141bca4d09fbf7c7c5e9a1dca9d6765bba",
-     "definition": "sha256:e0d8b59d287d10006bad59527c57dd71c9d692470ce4a034e6b1829fbd2705d0"
-    },
-    "analyze_colors": {
-     "contract": "sha256:4a3be009beeed4785cfeba9e6051d023b959dfc629698f3edf0c9752e63139c2",
-     "definition": "sha256:ded43710b423df68c6d1d7546d74c114321ed21ead9c8f42a9508dc7850fb1dc"
-    },
-    "analyze_typography": {
-     "contract": "sha256:5b503ce23049f9ab2e505eb18e5a6d3fb3d19e0f41d49587026a79953a5b3bd2",
-     "definition": "sha256:5165bf7d237b51b4fa9f74aecdf92a76d904d0989d071994889c19e33c9756eb"
-    },
-    "lint": {
-     "contract": "sha256:326d465cd7aa99be556525ebf6a8bf363b3896c5db7e69112a57287a3b13eaa4",
-     "definition": "sha256:d48de09ee861cb09269edb06bd6c47931ccdafb2e43d258795ebf53a5e055845"
-    },
-    "lint_fix": {
-     "contract": "sha256:9f2d31a2b02aef911df5581d4b35ec9db6574ccd5441904ed90ed17ef73a818f",
-     "definition": "sha256:07c21afabf792246ee0d33221157f41e6998ec5500d7521f94e515dbcc123847"
-    },
-    "analyze_spacing": {
-     "contract": "sha256:0bf39812fe9d798e9516d9d41e945b388bcca2c9642c902dabf34352f7b58b44",
-     "definition": "sha256:d2be8d862ab3b2afa6e199018843cdd50b32cc70a444493541e670ce37589ad7"
-    },
-    "analyze_clusters": {
-     "contract": "sha256:382bd2d754a19fef5d7200ca3f4bc1f9c4bb5d391613324816d145f6a2c52877",
-     "definition": "sha256:58ad126ca384693196dd1b18fdee493283a2cbc45487417c2166b068a3f966c4"
-    },
-    "analyze_overlaps": {
-     "contract": "sha256:3b336971512d59791357c6dc83c015e9cc861eff6dd3a8ee3263475d88fe96cc",
-     "definition": "sha256:aceab338ed5c2deec709531b252b1ff278d3af281650effefd9e4585d6ff3730"
-    },
-    "preview_patch": {
-     "contract": "sha256:159a7a1ec37eef12ae80f89cf9fc15434d339c6f7a8d9e973ffe7b294b093713",
-     "definition": "sha256:009bab931b7f3c7e562ca19938ef16f7effa81375dd6cba23d630b10d9382110"
-    },
-    "apply_patch": {
-     "contract": "sha256:2ee8c566ff4b4b5a361a7f5952722b14c8bdf7f58a6d00f8d4825e9a6a925152",
-     "definition": "sha256:2b9bd64e008da59e6cf6e2153e1853a25fb7cb94d848440418a9866b6f654b75"
-    },
-    "export_design_tokens": {
-     "contract": "sha256:0649d205af6a6bfcc5bcd9005e9166a75972ed4f8723dc78b149fca47fef7663",
-     "definition": "sha256:7f5ccee18eba7ad3056547270db687fedc86ba97238214300d8bbc709d9bd93d"
-    },
-    "import_design_tokens": {
-     "contract": "sha256:d183fee2a35e857689cf8a391c2299a0e6626a2cbf81a2031d586f65acc15e94",
-     "definition": "sha256:81e4382e44c1cbdd9d19df93c8235cda2766cef4da5d02db374a9185f7bc636a"
-    },
-    "export_component_map": {
-     "contract": "sha256:a4213b3c88757b3a7f1e9fa7cfe89c621d10525711b10a8a7d9e430fbb09e5b4",
-     "definition": "sha256:7bf124d1e53f9fb6f5fe67d3b7ee778a54b31e60186f48b64fadb0ca020db537"
-    },
-    "export_code": {
-     "contract": "sha256:1d6b99f6798accbba708a27ce28f649c71043555753bd99dbd7c6b93fb066ed1",
-     "definition": "sha256:f21177f2ea71e03f0cafb7a0bed5c987899c7cf6a057b82b86d42f13954fc01f"
-    },
-    "list_documents": {
-     "contract": "sha256:91cbe249f0aaa2108e1b48177af07c881dbb2d1afd142b72321e7da4eab2955b",
-     "definition": "sha256:9991107cb35e8392b3586dcbddeb3a0bf13002d8176f623e2e73370a14650554"
-    },
-    "save_document": {
-     "contract": "sha256:88d55b097a83f989a2964da3c5f93f409121b026ae055a457a2b47f46079a1d7",
-     "definition": "sha256:d9b7b2a83a90cedfa89afb881f306a5be5894ebc3746486bbc6b9424c1268c4f"
-    },
-    "open_document": {
-     "contract": "sha256:1565d5eeee9960a0ac68e5b7a177e3ea13bdf0b5fc1af3e6095805cd7da46e53",
-     "definition": "sha256:604a11e9719a6b3e2c08a69c8bbafa42870f0e4eaead6f54f9ae4d7b72821c41"
-    },
-    "list_recent_documents": {
-     "contract": "sha256:95d81938a02354d37737df0f38d998aeb01943247add6011cdf7bc5821f88cdb",
-     "definition": "sha256:3cf6a7b045c83375e7c0f50d8bfcb9b2c5a73bde3d7af1bab4369086d7013b50"
-    },
-    "create_document": {
-     "contract": "sha256:8c577e8f74d8d3ac3d61c2b32e3baeae0aab1ced4bffdda93e8eed5101e37efc",
-     "definition": "sha256:22d5704e62540bac61b6fa0c69bca74bf472759539e89f01d38e3b4427fdb116"
-    },
-    "close_document": {
-     "contract": "sha256:79eda73610a6bd54fa2ff64c7a2e2689d10dfd245dd692999121651b6217387b",
-     "definition": "sha256:c896f121d33e416b71fa802c5d00ba2a0c1e1a03e7fe1a9a11fdd5485241fb71"
-    },
-    "activate_document": {
-     "contract": "sha256:1a72b0558308ebda540c828cf3fa1d73ae0f25a93c635f9b536e22958dca1ef8",
-     "definition": "sha256:3fb5691514e8040a8cba438b5ac9c7cd3f577b60ca4106e159ce8e987ee4758d"
-    },
-    "undo": {
-     "contract": "sha256:7d21f54eed23a42d948e9afc87cac8ab21422d389c7cb3378441deb4810b2673",
-     "definition": "sha256:e37a2624f6dbdccd68df422d4c64b464e45e310e19d63d9c41ee09d1adb72ac2"
-    },
-    "redo": {
-     "contract": "sha256:c4fcc73ca26bd9954d521fda1e63bfd21d173b8c8f2fe925320dd64cb4bf776d",
-     "definition": "sha256:4ec8285714b2c30754da47977811c61efc778aed33a5408f30818715a65d2efd"
-    },
-    "get_settings": {
-     "contract": "sha256:f883b345df0397c2d6cd15e6a34f9059f6f0770ef6e5e39ec01f980aa60964b1",
-     "definition": "sha256:126f9cf426748cdc88f987ff3f36f87e2ce4c7b2e8d82325399b0b0327557a7d"
-    },
-    "update_settings": {
-     "contract": "sha256:26f44d0ecb578647edb574dfa9ee841f8bf49890d7a2e22549ff26a08e997b3a",
-     "definition": "sha256:153e33214b16fc1812788ef2bd8d0e3d059315eadf749b54e13debf1b196d2c0"
-    },
-    "get_authoring_reference": {
-     "contract": "sha256:712c5e9f63a6ba1441f141b15bc5d3a32e7dc4318f167eaa478e4cbed7baaacb",
-     "definition": "sha256:f43cbc0e1a78f443874a1ce710d65ae918d0dec829451a60de785f7cebf1526e"
-    },
-    "get_codegen_prompt": {
-     "contract": "sha256:a78fc3a525b4443e32fa367132e6db16bea22690240894d231b4c3c2b9462398",
-     "definition": "sha256:f9276e208bd264b8dd9e3995e2f715a9b8b2401ae0554fc11fdef70e94f4848c"
-    }
-   }
+   "version": "0.19.0",
+   "connected": false,
+   "error": "Enumeration failed: MCPError: OpenPencil app is not connected. STOP and tell the user: \"The OpenPencil desktop app is not running or no document is open. Please start the app and open a document, then try again.\" Do NOT attempt to start the app yourself or retry automatically.",
+   "tool_count": 0,
+   "digests": {}
   },
   {
    "type": "npm",
@@ -4950,7 +4445,7 @@
   {
    "type": "npm",
    "package": "@paperclipai/mcp-server",
-   "version": "2026.1214.0",
+   "version": "2026.1221.0",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5))",
    "tool_count": 0,
@@ -5948,7 +5443,7 @@
   {
    "type": "npm",
    "package": "@sap-ux/fiori-mcp-server",
-   "version": "1.18.17",
+   "version": "1.18.20",
    "connected": true,
    "error": null,
    "tool_count": 9,
@@ -6003,7 +5498,7 @@
   {
    "type": "npm",
    "package": "@scavio/mcp-server",
-   "version": "0.142.0",
+   "version": "0.147.1",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: SCAVIO_API_KEY is required for stdio transport)",
    "tool_count": 0,
@@ -6012,7 +5507,7 @@
   {
    "type": "npm",
    "package": "@seanhogg/builderforce-memory-mcp",
-   "version": "2026.10.112",
+   "version": "2026.10.116",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: Node.js v24.24.0)",
    "tool_count": 0,
@@ -6441,7 +5936,7 @@
   {
    "type": "npm",
    "package": "@softeria/ms-365-mcp-server",
-   "version": "0.207.1",
+   "version": "0.208.4",
    "connected": true,
    "error": null,
    "tool_count": 203,
@@ -6803,9 +6298,9 @@
      ]
     },
     "list-calendar-view-delta": {
-     "contract": "sha256:c7e514dfa7db5556ddacca3bc088b6df2aa5c2672432c27129749333ddcb7ada",
-     "definition": "sha256:1246d45ab16520629600cb45f7807bef40ea22edcca5a5a42c130634f7be7ced",
-     "undated": "sha256:260b4c801b636b13924ab09322778e32e60e9a0b48d862a78e4874fba6cff314",
+     "contract": "sha256:a7c9e7bf1dbc0ca522bb594bf7ca806647bdd9f734848042f160d76fdc8aef43",
+     "definition": "sha256:7966b059c4d1f4c09befcc55b617d4dcbe65c68eb258dcf7a76f0d54e6fccd35",
+     "undated": "sha256:0efd55f0da97032aa4f319061896a6462bb5097185e3f434ec51c5f022a15c39",
      "dates": [
       "2019-11-08",
       "2019-11-08"
@@ -6996,9 +6491,9 @@
      ]
     },
     "list-calendar-events-delta": {
-     "contract": "sha256:fa025fdb7efb5fd4ac478ead20905c705c5e44f3a78b84125a54ae12d9837af5",
-     "definition": "sha256:f8b29f63a9d455d15bd77244faa9c1ef3c7ed6e73dc30ecd61e56a70ad360c9e",
-     "undated": "sha256:4bfe2ebcc2d4c2ddb7fed3bad727389222e2375c062276529ca7b14a98e60365",
+     "contract": "sha256:53ed11a5622c3e5a001b2964ecb4e3b7b93e41a2b96d0302ff6486bb5055b900",
+     "definition": "sha256:fa5b0ae140b7ba4d18beb19dc98ebb6e8bad591189b82219bcbefbcd90d81550",
+     "undated": "sha256:9119cdae79c014483b44402af9bdef2442a3a7db45391ae476f0ae68fc42dc8b",
      "dates": [
       "2019-11-08"
      ]
@@ -7108,8 +6603,8 @@
      ]
     },
     "list-mail-folder-messages-delta": {
-     "contract": "sha256:0f3bac5d0256a496197c3314ab16f4c232c638a8aab57db8f1b8f59e3345213f",
-     "definition": "sha256:d3a508aa4de46af58c2651a3f6e65661521fe8d21a9bd32352a2b07f68a4465c"
+     "contract": "sha256:d05b117d071c5efd95fe54df7bc2af31cc51578dfb336ec8d9423d85d473f192",
+     "definition": "sha256:a1c646dbddc92a227865423e10af4ac22891e670832a5f4dccd89199876ed497"
     },
     "list-mail-messages": {
      "contract": "sha256:36620757fc883da40e78303eb41360a2db7fe2f0bdcf4f9caefafadd2114b6db",
@@ -7521,8 +7016,8 @@
      "definition": "sha256:c2cb50b28090053ea8971da3a669bd40663a87667402c4185f53a120f330c965"
     },
     "list-todo-task-lists-delta": {
-     "contract": "sha256:4821473876caef77fa0305d9d9ce5caef508f93f9372a7d2a1d56db17b3b072b",
-     "definition": "sha256:c44d5d3262b9804a8f6895d68369d3a3adba07a654ce2e120968877515a7f08a"
+     "contract": "sha256:87273e268c0fb80561417ffec3247ea33b63f0dbf907c17b6f767cd1e8201c17",
+     "definition": "sha256:9ee4444227a9ed06eed5ecc777261f99df5eb835145becbf1869a21a896b58c3"
     },
     "create-planner-bucket": {
      "contract": "sha256:c02bbb73251f7b8f3fdc1c344c5c2b1c2574a4abbe3a53ace8da2b31a1de5fda",
@@ -7683,8 +7178,8 @@
     },
     "read-mail-text": {
      "contract": "sha256:cc5b6413734ef8017d025550e88d7afef030276c3417537795bd52beb47b7970",
-     "definition": "sha256:2631b28f3fa82322f2c0395d18efb0271ec40ecda027cb9555e2d2d4da978485",
-     "undated": "sha256:d099250a47ae209a1322fb91cb15f74ffa38458bf2233e071021acc6afae6e8a",
+     "definition": "sha256:abd9a4ba5f27a72edd4f8d978a46b5342c0dc2bc0e399bbfbe87bd534e77b430",
+     "undated": "sha256:a67ac87dafe0d6369ec30429de1bfff170ba6dd46ac1a6f17f722ac8ca67dab6",
      "dates": [
       "2026-10-01"
      ]
@@ -7816,14 +7311,14 @@
   {
    "type": "npm",
    "package": "@statelyai/mcp",
-   "version": "0.42.2",
+   "version": "0.48.0",
    "connected": true,
    "error": null,
-   "tool_count": 25,
+   "tool_count": 33,
    "digests": {
     "list_machines": {
-     "contract": "sha256:c7bcd6bec8826898e5d5efb1213ec192938bbebc8645fc04f79f8eac0ec1afc7",
-     "definition": "sha256:1b4d76f1ebde2a9aa68ba6ee377fe52431b62398862de42f0660ca90c973c354"
+     "contract": "sha256:e70f39722723fae68078e0849742b6dc421adf7a2a41c6d3ef2f669919a9eebe",
+     "definition": "sha256:174674244dfdfaafd84ed5b0ed62815d62f17b3766505f4b5d2e0ee37b5c1a60"
     },
     "get_machine": {
      "contract": "sha256:1cb5798fd5625ba8cfeeab6ac64fb12d65fbf184fe909c0fec0cefb34f0fb888",
@@ -7866,8 +7361,8 @@
      "definition": "sha256:aa6309f03ed1e42487b1ac8d9dc0a3b3eac2e531214ff7b131cce45883cd734b"
     },
     "generate_graph_paths": {
-     "contract": "sha256:6eabd9fc706967601620f9f58a6ddcf2a34b3cf300a824aa573fb5b2ab946468",
-     "definition": "sha256:d880a6ecf030d5277a0bdfe4398fd1c7310a4a186bbb9b0d2d334c4bc7d3a807"
+     "contract": "sha256:4516f4505e624294afe7f5ed54fd2cd6114077ebd63661d669910f7f577fe649",
+     "definition": "sha256:d5b5fdddd63c1fb4cb404f7ee75acade3a80b1173c9f9b3ca3530c7e549f70f4"
     },
     "simulate_machine": {
      "contract": "sha256:1c6771b35b33900e3ed55275048740812867e45c0f4be7eae113628ba9f0d887",
@@ -7881,13 +7376,21 @@
      "contract": "sha256:22f43555796639cbfcb924279f718a14a422c395ac9a2953e1b222c451ac4801",
      "definition": "sha256:0d8b8f3dde5f2723fdbf3893521cb02d118e60a0dcf6e120edb149b23efae89f"
     },
+    "list_editor_actions": {
+     "contract": "sha256:7723e99f844c151fe26743f68d3f89f06e403fb6c56a210158c58b47bb49adff",
+     "definition": "sha256:3c8f6f185babee10f576f30723ade04e13a9e2bc4876b3e0ba330a25c2216789"
+    },
+    "run_editor_actions": {
+     "contract": "sha256:fb92a92f23f10ddcc7684fb6fcafeb1054df9d1414fb29cbd7c994b61fef725a",
+     "definition": "sha256:c446af7a2515d22a309c9ea58ebfc1a156203b18524c7bfaf2fb2aa4b2e7b43e"
+    },
     "export_machine_image": {
      "contract": "sha256:61f502f52327502f934149abc380ef531160670a5fc52f3c35675355648d6c26",
      "definition": "sha256:89bd1cdd1b8c1b7fca0643d465e48b63f20b46b2c38ce7e173fa4eee23e1302e"
     },
     "visualize_machine": {
-     "contract": "sha256:73e09fd147a4084184414720067a5ce50e7745dfd4925c80e75703a16ab6f7aa",
-     "definition": "sha256:d44e7b739a2c61165b86899ad549248bde75c8469d27bd2fc7db61e22f329736"
+     "contract": "sha256:1e7ef33a322250f8fa78ff12b328614bfc9c271754ab81ec7d6f2154c0da9923",
+     "definition": "sha256:6e3ac00472ec1532b77da93c6310ce0db4fbe74d6a2c87b85153b16cc1767745"
     },
     "visualize_sequence": {
      "contract": "sha256:7614939b527a813dc4b50c5a32c09ba0ab311528fc18dc8a0d96b35b0bd36a10",
@@ -7902,8 +7405,8 @@
      "definition": "sha256:aecb17decf9ae195c8c6eb711a3fda698a229c02c10c913a093a54a98d674d34"
     },
     "visualize_stately_machine": {
-     "contract": "sha256:1bc9c355e09573bd1b090cfe9d42158018c9da4f69d3ca8740295d1c13fc8c81",
-     "definition": "sha256:170d29ad3fe990ee789038f4da05adf25d6df4d8cf622fbd37ea8a849e1292b6"
+     "contract": "sha256:bfcf7774ab9675f83d487e2bd26452a053ec54415aa7929d3e2f7904f2f4c01a",
+     "definition": "sha256:78afeac6231fb9d6d560d1faa64be31f6b8cc811ae020f413c6239fcc8a7aab0"
     },
     "list_stately_projects": {
      "contract": "sha256:e6df44cdb5b2c241166f01a604969e00a09afc2c312bdea9835b369d12b6844a",
@@ -7920,13 +7423,37 @@
     "get_stately_machine": {
      "contract": "sha256:d86a1a177c58406d19b045b5400fcb27f78eaa9a66eb0c11b2c58f9d983329c4",
      "definition": "sha256:d1cd7a4dbaf88d9410c60f2ef98d8711d18453855932ec4a61e3951b21dc1b86"
+    },
+    "create_stately_project": {
+     "contract": "sha256:e35cddf56bff8ed864c29496c30edd867aca44b58f766015d52f5db10ad1478a",
+     "definition": "sha256:61936b35128131f072fbbd01188873f590011dc5accbc3669de82141a2e9b33b"
+    },
+    "update_stately_project": {
+     "contract": "sha256:131ebf2ecf362248fe0e93c20a7a5f6b8e2d232d96c8b4cf402c860a06e1813a",
+     "definition": "sha256:2bf4f891a13e776d1b896b9b5ecae40fdd4bcf953d80e06e821d9ff7f0b7ab22"
+    },
+    "delete_stately_project": {
+     "contract": "sha256:7f1a38028d9e68f17d8610f7fc2c08c2aa534cae503e142490a025febbe7f3b1",
+     "definition": "sha256:722773bc4eccda93c9782a27e3a3bb10707b0852bbaf586efb1cf143bf121c0d"
+    },
+    "update_stately_machine": {
+     "contract": "sha256:bc8ac998aab2e444620de33dce09f508716ba11f3e9bf1af0dfe6457e6604741",
+     "definition": "sha256:1c5b06d2ae87ee07122588822ad4645350d905d0f744469732f3deef802bf753"
+    },
+    "duplicate_stately_machine": {
+     "contract": "sha256:f426666357964df5874ebe1f93dff38aa9f03c27e61b10d02fdd9a1eec8bea84",
+     "definition": "sha256:647cf5d9350dc3cb9f323832941ac080c77d1392eccdd51d45a03547dc443bba"
+    },
+    "delete_stately_machine": {
+     "contract": "sha256:17681e07d1e3e546e1a442594e0a98ea3354201632cd52cc0d5df73ba0d61227",
+     "definition": "sha256:686a5313f209eee80992a70280de30b911ead138542fac555f849c2c2b5bd4af"
     }
    }
   },
   {
    "type": "npm",
    "package": "@supabase/mcp-server-supabase",
-   "version": "0.22.0",
+   "version": "0.23.0",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: Please provide a personal access token (PAT) with the --access-token flag or set the SUPABASE_ACCESS_TOKEN environment variable)",
    "tool_count": 0,
@@ -7944,7 +7471,7 @@
   {
    "type": "npm",
    "package": "@swmansion/argent",
-   "version": "0.39.0",
+   "version": "0.40.0",
    "connected": false,
    "error": null,
    "tool_count": 0,
@@ -7953,7 +7480,7 @@
   {
    "type": "npm",
    "package": "@sylphx/anymd",
-   "version": "8.5.19",
+   "version": "8.6.0",
    "connected": true,
    "error": null,
    "tool_count": 4,
@@ -7967,8 +7494,8 @@
      "definition": "sha256:3e965c79c48a757588056fe1e508c4d6830d555e7bf4cd7a6037140e9df29dce"
     },
     "read": {
-     "contract": "sha256:c9d2adad9d8720bdbd6db9ba96d5172447166defa865aec0f394c6195640383f",
-     "definition": "sha256:39359b61a8d0e15ba2980e6ebce71e446f75d0c93eb497a0ea90939acb7abf5a"
+     "contract": "sha256:db6a636a1bc723cc832885c13b1ebca90158622045f80f7d483b950fb78d3751",
+     "definition": "sha256:fba6a5617b259f18f07c1f7c39637b9f353bbbc1a40d7a551169f78eddbd9b4d"
     },
     "search": {
      "contract": "sha256:44db409d19f86b62b2f08c6f54194bbabea65b433a48cfe8434ca7581029c004",
@@ -7979,7 +7506,7 @@
   {
    "type": "npm",
    "package": "@sync.so/mcp-server",
-   "version": "0.3.47",
+   "version": "0.3.48",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: Fatal error: TypeError: fetch failed)",
    "tool_count": 0,
@@ -8295,7 +7822,7 @@
   {
    "type": "npm",
    "package": "@tradecanvas/mcp",
-   "version": "3.17.1",
+   "version": "3.18.0",
    "connected": true,
    "error": null,
    "tool_count": 12,
@@ -8412,7 +7939,7 @@
   {
    "type": "npm",
    "package": "@upstash/context7-mcp",
-   "version": "4.9.15",
+   "version": "4.9.20",
    "connected": true,
    "error": null,
    "tool_count": 2,
@@ -8448,89 +7975,89 @@
   {
    "type": "npm",
    "package": "@wdio/mcp",
-   "version": "4.3.0",
+   "version": "4.4.1",
    "connected": true,
    "error": null,
    "tool_count": 18,
    "digests": {
     "start_session": {
-     "contract": "sha256:90923ccd7480e704d1d4bc174cac05183e87dff74001f462c3c53322eeec286a",
-     "definition": "sha256:2bca513768285cadc79e9352e0369bfad23d19fd64b8864ae7d64e1c89cc503b"
+     "contract": "sha256:cc888a073c7843d51d435bfe10ebffa4bce65cab8a3527fb55623fdff9416b44",
+     "definition": "sha256:a79cb2c61984d4c848a552b0a27d62136716235279f08b42d76a989684b9f436"
     },
     "close_session": {
-     "contract": "sha256:94e150f28f61ee44f9f4b7accb89d97f232b2c2519b7eb3a3379e872873aa9bc",
-     "definition": "sha256:63bc5252ee2e26156203aac9bc1bbf8d889a8dae9a377e708dfcee1968f691ae"
+     "contract": "sha256:4c71f5fabf21bc912db25c8304ab4d93df56f1139d61664ac2c895e88d76201c",
+     "definition": "sha256:63993931dc79d544544c6f2c4be0e2d1da0ac0e8b821f9e8e2efe951de5a5979"
     },
     "navigate": {
-     "contract": "sha256:c655634400389b3cf32f37eec9ac31bffe69b07125c28b9692d279f10d1db1d8",
-     "definition": "sha256:65f46fb055f6d6f4c77a70dce36dcf05c9fb39f1b66b44efdd9a2001143eb451"
+     "contract": "sha256:4256f1faec8246456f7b1f85295cef1e3104e267af7dc2ec34abf205a5e27859",
+     "definition": "sha256:8c647138c300a792e2245a53a4ad71d23efc305c4e8e3ff278e42d5fb52879b5"
     },
     "switch_tab": {
-     "contract": "sha256:9dbe77ad0956d48c688e3e0ba6b33e1fc79a06561a0deec59efc9f922e241b78",
-     "definition": "sha256:25108cde6e1bc6fd16c76aef5f36eb0ad0b899be23f1ba485014cd13206c6ec5"
+     "contract": "sha256:814c10dba447425fb18b9eb429dfc28ce462599f8bdbaedc42a1728ab7151c13",
+     "definition": "sha256:55b1afbf9bfe1e69e5aced7681d70f5c0f436f31d548ba463f041a8499ea66bf"
     },
     "switch_frame": {
-     "contract": "sha256:50f77de1c290c91bc04b9b9a8a793e0f546397bbd9dc20d3657916c90719568b",
-     "definition": "sha256:fd446d01c83c1c6f5933c4a2e0bfac0287e21e2148807ae0acd5cfcb63d0fcd3"
+     "contract": "sha256:2399bec8fd89ea1309e4c8651b867376e0cae117e56c506692d702b580f246eb",
+     "definition": "sha256:cfa1acb305a1e813fe9f2f3a202b06d779462b07bd973618d4aef0eb8747a90f"
     },
     "scroll": {
-     "contract": "sha256:53ab85da013178f1f68e2e634c51c259c67c52388af286bebb58a2b28de57b57",
-     "definition": "sha256:6ea43901425885f74236888f21facef07d85f10ae14a0e5f3a77247ee92ef200"
+     "contract": "sha256:7fe839858ba8d15331640fecf0de44ce3ba3bd9226dc30f92c5643ffa7190ec7",
+     "definition": "sha256:42df659f2293219bd1511ac516c9fab6a09e69978c5e63476006ede80517812e"
     },
     "click_element": {
-     "contract": "sha256:181b65427306d5d24c2b9c6f0336a1e9e7b4fb423ef112d3e35892d461e63a8a",
-     "definition": "sha256:92eb68af208ae1bf7ca819b5ef15fbd26a5497cb8e4485fadf39380aadd7e742"
+     "contract": "sha256:1c8c6cea37640c224a46ec4c7ce72df96732ff9b8120780037630a8ec9345286",
+     "definition": "sha256:91da257a2cbd63c15e9fbcdea44ec522a9afc139b16bf1cb2382ca93c58dcf84"
     },
     "set_value": {
-     "contract": "sha256:a283fce5ad4b69cf784fb514faf25c2a959c52a0083829c1c64c1d61ab465d73",
-     "definition": "sha256:6064cda24ae413dc4773aa41f1381038309b13076914cbc2b80b4fc6de74d11f"
+     "contract": "sha256:f1361ad660417e956f4b8572de4504407d8fb884c36f7be00dc18b74ac27a977",
+     "definition": "sha256:79c9ad71d0be9e470c0a65d24ae593cac3468822bf239c6dfcccc48b8f772b6e"
     },
     "select_option": {
-     "contract": "sha256:b90aa7395d29ace3e7450bff3f249cb4fcbd568689866822e031ac3ef3c8c08b",
-     "definition": "sha256:cb22668ce4b668d00552b89afdc51055e9fc6bfbca5f89cb24d3fd5130e99219"
+     "contract": "sha256:cb4fff59c9e35afd5abf70d402558fe65eb8eb5432636487552fae2a3c56b344",
+     "definition": "sha256:93bc7657c891314a8622facb7233211778a2d27212cf939dc1bb538206b2877d"
     },
     "press_key": {
-     "contract": "sha256:82183be263e57b06f38bb8f3107a16ea942d4b3ff12b51a54b581e5332367189",
-     "definition": "sha256:04e3317a1a885b8b71df7bbe9ab9921b3c2d6219a717e9f8592feaa8e7e3b4f1"
+     "contract": "sha256:a160b2b597545ffe673b0b9c56bf2e2ed117cf64fcdaa5d90b04e3c6139c6c2e",
+     "definition": "sha256:fdb966cf1cf1b3a186dbd2bf12197b36caa6c7e067e2c17c2c7c28c8adb8615c"
     },
     "perform_actions": {
-     "contract": "sha256:af9c356eaaf470236ccedaecb8381c07793d87346968da010d93e977111d64c1",
-     "definition": "sha256:cfef3588212437cfbe7cd2b54156bbde13e026bdc2c53022a6f23ce3fbc5da89"
+     "contract": "sha256:26aef5113495e4c15008f7b49c8ea0ca38d7032ea75e092fed04df8408207852",
+     "definition": "sha256:2d5de9ec9a1df5c0f5aa5c65983f564ad8b1b0a75be0efd8b9338bbfd582ea66"
     },
     "snapshot": {
-     "contract": "sha256:dc6baa7cc9c8a21b073c8bcf2507519f300a588f83075a148032138952172ff0",
-     "definition": "sha256:b0b7974f9a2aea14f2b40c10fc54969205de2a548fce95db5e0b3da61424b212"
+     "contract": "sha256:e3540ebd76ce3279868564fc81d13fd6467bd1a6f2bcbc50991756297c0af240",
+     "definition": "sha256:29851ecec5bd815bb346da4986336b1a5d1aae571d98643a04f0dd9d9e152443"
     },
     "execute_script": {
-     "contract": "sha256:7cee5043816043bfb0b87a44b852e2c84c315b6bfa1974ace61a83d5319beff8",
-     "definition": "sha256:8c5ebc0282fce4d6ce41e9bd814c4c0ac51f69b0f5e25a6769d5dce3f8660452"
+     "contract": "sha256:c0f5e60e742d5342f3607a536fd921181dbf18cc761bd4f88f2c7f048b97c497",
+     "definition": "sha256:244c9d0bae783a27be886292efc46026d9746836f5c4e6a06471787b51ded4b9"
     },
     "query_docs": {
-     "contract": "sha256:3b79ed99fa9f63222666dcbd70e7c24672211ae6567f375bcedac524e89ad2a4",
-     "definition": "sha256:3df41f7a9ccfe2c61ff74db921e3498710c791e329b78f10aca7d528d48d36d0"
+     "contract": "sha256:9f359d7704830bd4b81d41292314628b27b06ab88a45af49af2f1dfdfa8a15f0",
+     "definition": "sha256:db75690ae04ee712173c6e79c0cadee859cd54d655f9d80268cf412dc340eae1"
     },
     "get_screenshot": {
-     "contract": "sha256:efc1177c877c05a5fd28af4ec22e2f8f52fc37beabd7cc7a4f7531722edcfc6d",
-     "definition": "sha256:5a2299e0694c01f7025bf4d973e5f9458e21f13e86ff1c543796bab116093a56"
+     "contract": "sha256:86de416021575e6f934032865ff988f9ee7f2c6d7adbdf7b505a63b3f84b03cb",
+     "definition": "sha256:eb67d9627d5c84dadf5ea992058268bbde5eb2340dd3e0cc62096bd6aa14db97"
     },
     "get_tabs": {
-     "contract": "sha256:03b52dc9672f38085279027e4b9ccdfe9d915d0070f28a0b9fae5c3d4c74f1b3",
-     "definition": "sha256:93ccfe3dda925087f93809729fadcba7bab48d76cbace28f9b2e4b266827d9a2"
+     "contract": "sha256:27c42d859e239564c42b416b7598dedf7526ccbaf915ae9390a35dc548cb4400",
+     "definition": "sha256:cc01d3e67a2e14f045f46c0f2f1e0eaeb7a459b57c85e064f2835b0de4e72b7b"
     },
     "save_code": {
-     "contract": "sha256:54cad26fffc9244d64303ca8fd66ca0812040747e2efe4c496802aa5dc5f88d5",
-     "definition": "sha256:753f55a8e99d6c7a84804ae3ab4539b88f343fb4f767b4d3ae02ae93a9b274cf"
+     "contract": "sha256:5c538ada8ffa1407225f585a895c01e9ba0a470b004d1c885d8ed19ff71ecce9",
+     "definition": "sha256:53e84303581d7c481f7f0a8b0ab2fc20e0c9488511a76e9ddcf07ea31ab5f39d"
     },
     "enable_tools": {
-     "contract": "sha256:7640fcb640a10a2297634548aed721532601d76c9eaac99f33785f4fd0cf60c1",
-     "definition": "sha256:4818d33a74f2788bf5c265ef0f2f1c9b23b0fd3f9cf8da9197ffefd34d1a0d87"
+     "contract": "sha256:29b03592b3493f9275fde8ba0039e827d56df103b87b0e9f40cb0f8b4651f8f7",
+     "definition": "sha256:74098b10bbbb39e7f366813f7d4a4233924a2abfd055e9fbb6919fcb18321e41"
     }
    }
   },
   {
    "type": "npm",
    "package": "@whisper-security/whisper-mcp",
-   "version": "0.294.0",
+   "version": "0.303.1",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: If you are behind a proxy, set HTTPS_PROXY and try again.)",
    "tool_count": 0,
@@ -8584,7 +8111,7 @@
   {
    "type": "npm",
    "package": "@yawlabs/ctxlint",
-   "version": "0.31.2",
+   "version": "0.31.4",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: Error: /home/runner/work/credenzo/credenzo is not an existing directory. Check the path argument.)",
    "tool_count": 0,
@@ -8593,7 +8120,7 @@
   {
    "type": "npm",
    "package": "@yuvlero/mark",
-   "version": "0.9.3",
+   "version": "0.9.5",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed",
    "tool_count": 0,
@@ -8611,9 +8138,9 @@
   {
    "type": "npm",
    "package": "@zereight/mcp-gitlab",
-   "version": "3.4.2",
+   "version": "3.5.4",
    "connected": false,
-   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: \u001b[32mINFO\u001b[39m [19:20:09.810] (8209): \u001b[36mEither set GITLAB_PERSONAL_ACCESS_TOKEN (or --token, or GITLAB_PERSONAL_ACCESS_TOKEN_FILE), GITLAB_JOB_TOKEN, or GITLAB_AUTH_COOKIE_PATH, or enable OAuth with GITLAB_USE_OAUTH=true. Setup guide: https://zereight.github.io/gitlab-mcp/getting-started/\u001b[39m)",
+   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: \u001b[32mINFO\u001b[39m [20:17:59.768] (8351): \u001b[36mEither set GITLAB_PERSONAL_ACCESS_TOKEN (or --token, or GITLAB_PERSONAL_ACCESS_TOKEN_FILE), GITLAB_JOB_TOKEN, or GITLAB_AUTH_COOKIE_PATH, or enable OAuth with GITLAB_USE_OAUTH=true. Setup guide: https://zereight.github.io/gitlab-mcp/getting-started/\u001b[39m)",
    "tool_count": 0,
    "digests": {}
   },
@@ -8629,7 +8156,7 @@
   {
    "type": "npm",
    "package": "agent-device",
-   "version": "0.22.8",
+   "version": "0.22.21",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed",
    "tool_count": 0,
@@ -9004,14 +8531,14 @@
   {
    "type": "npm",
    "package": "aiterm-mcp",
-   "version": "0.70.183",
+   "version": "0.70.193",
    "connected": true,
    "error": null,
    "tool_count": 28,
    "digests": {
     "diagnostics": {
-     "contract": "sha256:50d8b424a123645b157249a527888c41ccea1b2dfcf94752a604ec606a07a9bf",
-     "definition": "sha256:9bdd972a06b23fa94cad30407390d295d07f1b18563257120f7b95ae60f71334"
+     "contract": "sha256:206692e6773c16e928dcb9dee2ab93d2d58e32c8f9f2991812fd8ce8745b907f",
+     "definition": "sha256:1e0507c05fb6042ecb9897718b91416e1a28b0f61c861edaa3e250a8f96f79c1"
     },
     "ensure_forward": {
      "contract": "sha256:e3d59560dda63ec3867f091d0a31395e7f7835a4f3fa46151e035be61adf92aa",
@@ -9026,107 +8553,107 @@
      "definition": "sha256:6d98c2abb7bb8eec6060415d4040a051a7fbcc1f4ac77b3f6e78010a15cce5c3"
     },
     "image_put": {
-     "contract": "sha256:9b65b3a6fb0a0d2dd759c16d76f9ae5965935b4371808678b31c1d6f395d8572",
-     "definition": "sha256:b797a5617fb2f9721c7e01624b8e3e5068b9097090e7d27c7e48b88d8efc43bc"
+     "contract": "sha256:3ee560428e6dbb9d6ae4396a693fed25f713cc7bea549aa5bcff5dc57af74031",
+     "definition": "sha256:4b409a94863891df105d0bf9221048d1db0c9b461857a52b320388d0d04956f4"
     },
     "image_read": {
-     "contract": "sha256:85a08a385496eff8035815dc7bda0a885f09608c99c69f1a20b45466ea7802af",
-     "definition": "sha256:3f20128960c6033b8cc5b74aa75c9aeec5d7ac59a6552274c2f56a15ec3ede1e"
+     "contract": "sha256:088bf36ae2eac976706b11851fb7540e6ea678c625856077dcad6858ce4d6e65",
+     "definition": "sha256:374107a603a70c7460490194ae2f837c4cd15145a041d32981d7a244e8b6c387"
     },
     "pty_open": {
-     "contract": "sha256:c44369c1816f9df1ab064d638e220f14089fc613570b35de8fff2285908ec83f",
-     "definition": "sha256:82c674be43c6213d20e951716c486d8b34a7e24a62f0e14ed5c4154d3042dc60"
+     "contract": "sha256:cfe4a9c597e9f270894afc9154e653037d30113fae4a6244756f57cbef735bf8",
+     "definition": "sha256:a269646e702a3cbe7a1ffa01ab04cee0bf492ecf71d33f1a6a91830aef810e83"
     },
     "pty_send": {
-     "contract": "sha256:64bb99bf003b12fdec828145765717131abc6a3dd9cd3d401171191e2dcc9c37",
-     "definition": "sha256:05dbab7dff4b1c1e5dd913ccca5133414ed6b28dff8d94ad5a7e3dc27dbed98c"
+     "contract": "sha256:ea089188077e0dd57617bcefa9ca29c0c0a0cd483c93ab0ff70f30f478de1e3d",
+     "definition": "sha256:22ec131d1e98e98d786b34eb192a2adfc4611f365a9d4f5b021a95821d94eba6"
     },
     "pty_read": {
-     "contract": "sha256:67677d7e3e9371b948f343dc6ce677adf4b8cfd0e4999dff24037136ae326530",
-     "definition": "sha256:8026fbbdbf8e077f23b0c2834aa24b8d6ba004aec1a36665ae63a2403380b161"
+     "contract": "sha256:fd073ff17b4ebbc9773a8768be678c6b8f93a4a42a76882f7357b1affc3ccb93",
+     "definition": "sha256:50eac180ac954a353ca2a846fe1f6f93beffbb4b23fd6144bae0bf7d86b0b538"
     },
     "pty_key": {
-     "contract": "sha256:65b7a11100e223a548af7fb730e48ce2fd851bab8a6c8cf6637ccc56ea3e914c",
-     "definition": "sha256:09adbc136f7cfa6cec06ee5946aa7ce9548e135dad7e5cc25d0bbae42bba9e74"
+     "contract": "sha256:01ac40b8d9256122772e76a8c2c6d19233a1f2be7e15457f0ddb830bec9b0d0a",
+     "definition": "sha256:81d0d72d913434f76ac7f5f4c04e6b5bf3526108ea38b823968b168d76236c20"
     },
     "pty_close": {
-     "contract": "sha256:11ee1652b5ea7420ac9b62b51503e63ff2942f857089efb488598155ff5a9190",
-     "definition": "sha256:93c221a832115221e0e6d572f60c2bb5d09a44aff97615eb0630e902b032af40"
+     "contract": "sha256:513bfa0354c888430b7505ee832b9544dc86152aed1c4eaee1b0498779e2348d",
+     "definition": "sha256:9656322c8e8409e95b047c940d9b82105935b485f3dbe16d1f46f98598ddde98"
     },
     "pty_list": {
-     "contract": "sha256:c5499fef60e277ef5d8f07cfc3781e5125c016cdaccfb6d32e993553bbfbff7b",
-     "definition": "sha256:2a12783509aed1e90c3b50b3a55b68c50e7ed9931d006831e2e6d3113c1287a8"
+     "contract": "sha256:9c67858bc58cb1ca72139ec297cf36722c4acd93e0fa12a84ab2526834ef54d9",
+     "definition": "sha256:ae51d1d11df750afacc436ad7e3de5333ecb103ba805721006d8ea5916cfbb52"
     },
     "pty_observe": {
-     "contract": "sha256:16e47e02c44fa90768bbdbbd8254a7d0dab595e3d3f54c92060367605bc881f3",
-     "definition": "sha256:fae99f55720f581387fef483789d63c32aad97fb6639d33b41ab38895ca9dea5"
+     "contract": "sha256:09c3bb05673d29d5fbb881a794c4c2c703c86a1377a9d148a11a9e9eb4dfd491",
+     "definition": "sha256:cbc68ffd661c4b7bc44d557eb20e51313dc1fd1fdff089cee3f0b781565e6895"
     },
     "agent_approval": {
      "contract": "sha256:6e91bac97be8ccd45fe3c83f761f52594ac54ef845a806401af56afc62a51bfd",
-     "definition": "sha256:48a7f7d7f33effff4c4f209e91520ef6086fa11bbca47945690d4b24a5d3fa56"
+     "definition": "sha256:dbf2cda92a1dfcd2e7c75cebdc4d3010f9462979a1b6aacf7fe7106d370152e4"
     },
     "claude_turn": {
-     "contract": "sha256:f2bee9e66c7011022ec8eacd418df24a47d54df10292e7f52e201faca8c6c0ab",
-     "definition": "sha256:225ef6f7875ccf84174d635dafb05d14b9f3b5f1ea45e97530fd0a08a9a24a6d"
+     "contract": "sha256:e12b92b30f44418f61f65f3c5790e638592022dac3e10f9d293eb3d4f6d49162",
+     "definition": "sha256:f597f65c1b5b6cb46f4e995130fe697dab1af9ab38511e73541780deedb7c827"
     },
     "claude_approval": {
-     "contract": "sha256:7a42282c10578803829c828c67f22610c75f9467fd33e9763eab69b1f1579a41",
-     "definition": "sha256:3edd09356330340805a10c1b5ecbcdfca5bf9b5de59c2ba75a9b73f9f8595910"
+     "contract": "sha256:f6bc8d4f93841efa03f31512423d555b0022145208f3d524f324dd3f8e4b497c",
+     "definition": "sha256:4745bbf4a37e48ef56be22f27c7d1b49b269e7ae65763e5a2058f63e9047bf58"
     },
     "agent_wait": {
-     "contract": "sha256:2b8d04f60e29e7edd4014315a106fac5ff91cc755e7ed730785c7f002472a721",
-     "definition": "sha256:41da8688868085bf7035d34757dfe52472366f64a93644f43e1ef71e52993b60"
+     "contract": "sha256:c339a89a9a8c15dc99b2b6b0b5f76fca22d81f349ccf928b30fea0c45c094ebe",
+     "definition": "sha256:e1108e491b5b59b15c8275b88e2875289fb9c3399b3ace820108e22ee99a0e04"
     },
     "stream_read": {
-     "contract": "sha256:0e76728a5b14e42ce675cb8ea9c0e8306af72e49a5d8943264b7773206097290",
-     "definition": "sha256:c0447dbe87425a4ed44d3f3fefe506df120912a5507aa21e6e901bc831896253"
+     "contract": "sha256:288b06c2f270a8fa5e7ee16421eaa50fad804ec2f46366f695638a292b9f212b",
+     "definition": "sha256:96eba9e254ea6a215ec7b6f9e5f4413b801f2376578e3964424a40d440b4d483"
     },
     "stream_send": {
-     "contract": "sha256:b4b54e5293deae09adb3c5d6ec175bd88e2d394aec608e809b3df51c3c4ebdc5",
-     "definition": "sha256:9b553032c612202a151292386ed19026d3c93a8dd5b10b7ab06f866ef7e6f036"
+     "contract": "sha256:75f4a79e641756d7f13088a852e8915ffbf199a6dbc1446e588cc43a8f125643",
+     "definition": "sha256:6221c8e5c408fbd419be559136d61c47864257922c1799e4be289a5aa63ef02a"
     },
     "agent_auth": {
-     "contract": "sha256:2f504ff2cc5d7c060b422b49f7fe5947b56fe21333a48b55be13eaea554a0eca",
-     "definition": "sha256:bdccb571d85c4665aed02efdbf6b7f9a059df3aef986b39a0e28fb8c44b58653"
+     "contract": "sha256:1c3d4b9aeabe682c6a9f5fcd6d5a2889f74ce6501970276123844b01a09afaca",
+     "definition": "sha256:3d2ab52ec31fc5c8c8340f26c14b9fda720464d6f7989944de0ec66571f6d729"
     },
     "agent_goal": {
      "contract": "sha256:432d49fbcb9dc9ee38ccad102377cddcb048812fe8a864d714591da56bbc750c",
      "definition": "sha256:32964443c8349808e92808c54ac094cc3d1ce4d432caf1e99139efdb4de7833f"
     },
     "agent_configure": {
-     "contract": "sha256:0b487ad4e04ab194db4b3f4fbd3279142825594baaef62fc34f56b60df627c6b",
-     "definition": "sha256:0734abf2df8e8268c06cc24a0c2c078ca3b22f60fe6739d251ea6fb74492c80d"
+     "contract": "sha256:897eeabcab176af908c329195bcf6fdfc3d280e735b4627bc1428066cc89b8e7",
+     "definition": "sha256:ad2502df2c9ef7a727d02734eeb1bf94f61ed0b27b6bb7c88fa1ef00877907d1"
     },
     "agent_models": {
-     "contract": "sha256:dbb96591597b65e25da666e6ca09dc1c98c286d099455ed2ead48ca5f2e305f5",
-     "definition": "sha256:1fee1589c8b8dc381f20845b9913b31c2f6884f94b17300588a5b6ed1a2dbecd"
+     "contract": "sha256:079f1ff5f1acef3e8824c217a1e0a459ab5b9a9f10a6939be59ffe2a290c21b7",
+     "definition": "sha256:c194af6e8c4e54ad5426164a5802bb2199b8b9209ad0523af8f43d3e1603833c"
     },
     "agent_launch": {
-     "contract": "sha256:b71333815a08eb8a2c9ce0455b189c6d75d06ecd536f8ca62b70799e03caaa6a",
-     "definition": "sha256:84aa30fc2b3cd5faed6b242d5ec9112c956e2f35d5224c137957e67665b63820"
+     "contract": "sha256:1544a6df85b38a3717f5c6677bb95186e8fbe6cea2a870d8c84095e29b11ff22",
+     "definition": "sha256:594f6e816034de8a147b61091dfc8acfafe9f654f846e4f059d2bbe376a5aab5"
     },
     "claude_agent": {
-     "contract": "sha256:933185a239c1d0541d3c431e103adf46f71ea219c4fd93fb1c577397f6d3d9ac",
-     "definition": "sha256:b6f8dc8da3d081f92c0ced20936ff0a04754e126aea71d05595b537853903445"
+     "contract": "sha256:60befbe0278d25364b5f4e0f9edd7c1e43fed812d727cdf7573ebb5e1fbb6b06",
+     "definition": "sha256:2c387047b7aa13a3bfbe5e08059d0ff08eb6f2fc183e24129b658c4038c598ba"
     },
     "codex_agent": {
-     "contract": "sha256:253ae998486fe0a6dba16c65185f1a952286b7f6cb7fa14d04528d86b02c7426",
-     "definition": "sha256:2eebb5f3a264c4eade9946707f098f1fcd5da1fb6518add3fabacd7f5fe7b32f"
+     "contract": "sha256:1abfae7b68db1887e96e3de1a3df97b49981eaede6431e0ca3698e9b5b52f88a",
+     "definition": "sha256:ed6936034680491d8c5179bdf204ab1d989b0398fd712a94a4daee368d5a4a2d"
     },
     "grok_agent": {
-     "contract": "sha256:64af5c460d60492121af279842a53af30e122ef9706b7d9eddfa52c2b4d6f240",
-     "definition": "sha256:4074d69b193b0eecf8f81c57ce9054ac327d130685e791be2bdafe1fdd09aa9e"
+     "contract": "sha256:bd856a1bc46c48820eb374915bc6b452aee855d31c90660a902789373ee69110",
+     "definition": "sha256:c0db3e12cb1355530b3dbd982a283873a374793b5b55f3d96391f73ee672ba22"
     },
     "agent_stop": {
      "contract": "sha256:8925bb0f4f576998a60dbcee646889521897cccf2bed92782f578bedf4fb1b79",
-     "definition": "sha256:30054c42dc1ec00fa45751d57cecdbfd486cedb5a231593b925302706d3ebe73"
+     "definition": "sha256:20665d4883b642bd4026c9f557340719d309cce118489854003cfa25ffd05544"
     }
    }
   },
   {
    "type": "npm",
    "package": "alterlab-mcp-server",
-   "version": "1.13.42",
+   "version": "1.13.44",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: Get your API key at: https://alterlab.io/dashboard/api-keys)",
    "tool_count": 0,
@@ -9135,7 +8662,7 @@
   {
    "type": "npm",
    "package": "api-anything",
-   "version": "0.8.0",
+   "version": "0.12.0",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed",
    "tool_count": 0,
@@ -9144,7 +8671,7 @@
   {
    "type": "npm",
    "package": "appium-mcp",
-   "version": "3.3.12",
+   "version": "3.22.13",
    "connected": true,
    "error": null,
    "tool_count": 32,
@@ -9154,8 +8681,8 @@
      "definition": "sha256:2419aa7ffa73d2ce37d5d8083eda32915be15476deeabe372db445b7fbc8f5dc"
     },
     "appium_session_management": {
-     "contract": "sha256:50243eb312f8b2cf097276a98a5cb688fafe0f270526a27f164cdfbcbd646f74",
-     "definition": "sha256:84219feb2b57141d1d3b5163862851dd94783b0243102ff3066502ac36c253e7"
+     "contract": "sha256:f009a435b727978993adbe9e9814dc701ae5f861fa4bd4a41a62ef20ec3becea",
+     "definition": "sha256:476e17f311f4437b9b4af7ff19deff6a6a216e1602bb9662f4cd1f71cd452f1d"
     },
     "appium_mobile_device_control": {
      "contract": "sha256:3cd365a1bfbe2cd48eaff0eb6d328385ddc759fe0108aecd827129227689f8c0",
@@ -9186,8 +8713,8 @@
      "definition": "sha256:8bb748136437768aa3437bb58e7e0896ccbaa19702297875e3a8c55c0dbbf438"
     },
     "appium_gesture": {
-     "contract": "sha256:bb9ea47ec7db9b89d80bad0664dfbffcffff1c0b7beb074d53ee053c250b47df",
-     "definition": "sha256:2bf62ebdd5f081f1021359e511ed491caf674c2a0062a0b03b5b1fe60e2c0149"
+     "contract": "sha256:b912b796923c5a82378816ac662e1dc0f18a8a3354bf533b204b4775271dccc0",
+     "definition": "sha256:049365a8c776be4468c3b0e0f99032f61ca3ffe5c06a7c8309ce0ac2ed3bbdf0"
     },
     "appium_drag_and_drop": {
      "contract": "sha256:2bb77489b0bb683fe989a34fec1b0eaa0c1e1adb6a617f198811aebb778b761a",
@@ -9198,12 +8725,12 @@
      "definition": "sha256:10fce2dcc149f54486d9893a53bd0a4cff7dc127150fba2918edcf3e6b8b8abc"
     },
     "appium_find_element": {
-     "contract": "sha256:09bfdb2531b6f692e64a27a7a9c414810f183db7fabc3408f3aafb16377c0a50",
-     "definition": "sha256:4a7e45ecf8c36f7ecf32640f34056f54692d2556f36971aafd5c860da06e0fa1"
+     "contract": "sha256:cc2801d02b7d98b4a97fa9d1f2c06941af39cac3cf33cf77d930fbdd763f29b7",
+     "definition": "sha256:d3858b39ff7c5fdb1978a7c3a2fcc71c6e502b976af61ee6b279d818550bb19f"
     },
     "appium_find_elements": {
-     "contract": "sha256:a910fb223d7566e07952da2522bfe6cc30205f1fd444e95a6cabc72432a23fc8",
-     "definition": "sha256:73c41806457e0c90d2fe3ffff35a3b1af52ae9173fa178b84a0bbf47a7242299"
+     "contract": "sha256:5a348d9c592037d25568dd6d89620a297dd4cc9f9aae31e54498a0d609963b57",
+     "definition": "sha256:7c2ba952953e8aae61a374124f4049ed5f20d140d2a87b3f7215d5d834d75123"
     },
     "appium_mobile_press_key": {
      "contract": "sha256:e52c82b3921f766bf1a6addf6f217d9f31be2332e925a72b639e15ed3625b785",
@@ -9234,8 +8761,8 @@
      "definition": "sha256:0ad5efad282e31fb12b64ff1c1f731af2ddb47f2453a7d2ce0555b745545b59c"
     },
     "appium_get_page_source": {
-     "contract": "sha256:f3d70a767824d2ce1f51424d9e86f166615cf39381b837729e7bf20815f2c979",
-     "definition": "sha256:08cd43e2632559b82626a15e28d5dfff6ae43633aac2117421b6f0c203ce056c"
+     "contract": "sha256:01cca1426ac621f7486d2f77be1028de681cd705ab71ba0e7e61a69496edc04d",
+     "definition": "sha256:79afc2ebbea41f5837270e1a98654336340575595ebd99a3aeaea318c8c50102"
     },
     "appium_orientation": {
      "contract": "sha256:98655e477feb013d8044284d1168f99d40ab1c289dc26ca02080eb0677ff97b3",
@@ -9258,8 +8785,8 @@
      "definition": "sha256:6f9218883efda6cefb906f2ef8610711bb3523967230d30d550973e83c301715"
     },
     "appium_app_lifecycle": {
-     "contract": "sha256:1369fe5b41fadc1fd2fe1097423e07ea9bd046ebf815bbb73dbf8a2cdb78e119",
-     "definition": "sha256:a239c805187a9add753fbb13f7a74467a7b568a83943bb4b8857963e162e7d72"
+     "contract": "sha256:c987654b4ed48cf123cb2496863e9485fa54f4632acdd44a464caec650ce3291",
+     "definition": "sha256:3550af769f53d7a7b6137bd926df907be7b46509203183294ccac2cc5c3c16ea"
     },
     "appium_mobile_permissions": {
      "contract": "sha256:80aa8c86ea35b900f28daade0873f5959fe06cb7e6ed573e7cc90079c0914b8c",
@@ -9356,7 +8883,7 @@
   {
    "type": "npm",
    "package": "atris",
-   "version": "3.102.5",
+   "version": "3.103.1",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed",
    "tool_count": 0,
@@ -9374,9 +8901,9 @@
   {
    "type": "npm",
    "package": "bitpull",
-   "version": "1.72.0",
+   "version": "1.80.1",
    "connected": false,
-   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: Error: Not logged in on this computer. Run \"bitpull login --device\" and approve the code on the website (or open the BitPull app and log in there).)",
+   "error": "Enumeration failed: ConnectionClosedError: Connection closed",
    "tool_count": 0,
    "digests": {}
   },
@@ -9392,7 +8919,7 @@
   {
    "type": "npm",
    "package": "brilliant-directories-mcp",
-   "version": "6.59.804",
+   "version": "6.59.823",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: Run with --help for usage.)",
    "tool_count": 0,
@@ -9633,7 +9160,7 @@
   {
    "type": "npm",
    "package": "claude-flow",
-   "version": "3.88.0",
+   "version": "3.88.1",
    "connected": true,
    "error": null,
    "tool_count": 400,
@@ -11252,7 +10779,7 @@
   {
    "type": "npm",
    "package": "codeburn",
-   "version": "0.9.29",
+   "version": "0.10.1",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed",
    "tool_count": 0,
@@ -11261,7 +10788,7 @@
   {
    "type": "npm",
    "package": "color-space",
-   "version": "3.6.0",
+   "version": "3.6.1",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed",
    "tool_count": 0,
@@ -11270,7 +10797,7 @@
   {
    "type": "npm",
    "package": "comfyui-mcp",
-   "version": "1.0.1",
+   "version": "1.3.1",
    "connected": true,
    "error": null,
    "tool_count": 41,
@@ -11281,11 +10808,11 @@
     },
     "enqueue_workflow": {
      "contract": "sha256:e5f783e95a7774dedb080ebce6c7cef9bc1fa6a6444c3e3af6e009d2c71fb0bc",
-     "definition": "sha256:d11eb48394296106d6458948d99467f7144e2bab3eee070909784a78a21ca7ed"
+     "definition": "sha256:c2ef87ee8fb83ecfaa283130d76f24812e9a7da2d146ffe176aeb94c28642d8e"
     },
     "get_system_stats": {
      "contract": "sha256:02a4f4c198561bf49ef45d1f233a8713271c993188ba753c3d52304a4a826138",
-     "definition": "sha256:6326da955f9a7c67e94ca3b0c30ac3b4a24db06fac901b09f840a76f241d0d60"
+     "definition": "sha256:708ea093edf7b7637b96484ddd4a599fdf2eb58b0981eb577f587ebb447ca147"
     },
     "visualize_workflow": {
      "contract": "sha256:ed2c2b115910efbfabe9f67985ab69180a8ce2b3619ac5d4c7e5f08b8a224917",
@@ -11305,19 +10832,19 @@
     },
     "download_model": {
      "contract": "sha256:adb32bc082ac93babc83b78607c4d4d6729b360b3eeaa1b76a95efa6951b49c3",
-     "definition": "sha256:c7a7da7646eb2a2accea13ef3191c91fd46bc51a7f4ff6ddeeccf0845b6cede8"
+     "definition": "sha256:4aecbe036d40d69c475436363d11376e9eb62c8bc18c02027ff18033dceede65"
     },
     "list_local_models": {
      "contract": "sha256:c66befc8398ee5464720cf1741e6de3317d3e2331e7e0368188c762f4ade96c0",
      "definition": "sha256:47a575b8855f7bf40147cbd0ce8259996629764b9a6cdc1f8f5aeb56e3d0a462"
     },
     "get_history": {
-     "contract": "sha256:601615cde88d1da67e4b25249fe583e322b71117ab6a07dfeea0207e2b0061f9",
-     "definition": "sha256:a11cdb3c839740683fa5af15031c5dc0fbde966946307d16a1fc10efccf28ed4"
+     "contract": "sha256:9f80c7d43bf0bc731edeefb7b61c0dded0f16e345a2b99b6b3b5bd6dc50c9701",
+     "definition": "sha256:d80dee519154475aa349731831deb2304ade9d1ea6ce0187e2a36c915fa1d704"
     },
     "runpod": {
      "contract": "sha256:75f7fe913e29633894a069e96e35c5fe0a3bdb5e410a155e40bd26cd7537fe6e",
-     "definition": "sha256:097bc1924daddb676f1c1976f1215a29cb127af30fc2dcd743de3faa597552fd"
+     "definition": "sha256:0a9c783d509859a58b66b1136063e20c6818b1856a235e05d43dcefac2a76497"
     },
     "runpod_watch": {
      "contract": "sha256:20c2f41f3db1160c1c91184c680c84b5a76aeda25f706b31b1a5d5771e5a7979",
@@ -11336,8 +10863,8 @@
      "definition": "sha256:1b16acc0e011b65bf59f3a0d73395bb44038eab1a696018329522cb6a7822d24"
     },
     "get_image": {
-     "contract": "sha256:defc434a405d1891d931484ec541dfd60adc0fdf256547921c6aafec8cbac7ad",
-     "definition": "sha256:6c0cebce4cc997e583f3d3a451bfca2068c190d5d3ec0aa04049f2f5f21741dc"
+     "contract": "sha256:ad36ba2b8d8664013dbf8d5369aa32b8b5f99ddda049c556763a08348407e0ac",
+     "definition": "sha256:1b807e9f8c530b87c9736ba410043a328fbedddd5c264b419fb0e399bdb2e312"
     },
     "upload_image": {
      "contract": "sha256:161a007177781afa35a8cc8f3b112da0c223386c449411f95254e1aa0c2bf6d3",
@@ -11353,7 +10880,7 @@
     },
     "generate_image": {
      "contract": "sha256:3b63978dd41608913eadde940b88a04a3f07aa0d469274ad410832384258e7e5",
-     "definition": "sha256:ec9a3e458ff82e8154e5b67ee9e5b638067bcb5849e87339bb2ce8d8d676ed64"
+     "definition": "sha256:7a1c4e5bdc0027703ab796156300321fcbfe1322c6e71ea1f36f149e82a2b5b4"
     },
     "node_snapshot": {
      "contract": "sha256:15eb39438cc40426768aa3de4bdb3370f056d30705fdac50ad5012f377503211",
@@ -11372,8 +10899,8 @@
      "definition": "sha256:3807a2f6d7d261e1c6aa0afea39955e0209bf53aa9eb72f513be14cc2c3c9ee7"
     },
     "install_comfyui": {
-     "contract": "sha256:579cb0b580037ead064faa13cb1f09a7ea787d0c79a51c459cad1cb75e1b34b5",
-     "definition": "sha256:374902b7b2d45ae0c276df668f142fb4c41e6e745e07343e3d6c79cca736a1bc"
+     "contract": "sha256:912859bcbb8fa780acd714341e9a8d9cf5756b1d71740e52b4f08c4fb5b3a76c",
+     "definition": "sha256:08416d9e45f00f1eb5c050b75892c8c1e225335da52e283214c3d76a80369b1f"
     },
     "model_metadata": {
      "contract": "sha256:1c4d2be9c2e489c6c15ab67d237aeb5455b5ed760e02068c7fe4f87f2bfccde8",
@@ -11413,7 +10940,7 @@
     },
     "train_doctor": {
      "contract": "sha256:f54d247af840a78fdd4898e7519c41892df708a8dc6e1da8590d678ecc64ee99",
-     "definition": "sha256:7a26a96dfd5d0b0c48425a624e53450487bfc0a3854fb5ca7f8747deda31b908"
+     "definition": "sha256:dd684f764adcdbc4ec98f31437308a9d716247c261b8da092d5aac408cf17191"
     },
     "apps": {
      "contract": "sha256:a4bf6942f66cfe3dfc7f735780b16a010cd9eecb035e961437782836b8f11b6d",
@@ -11794,7 +11321,7 @@
   {
    "type": "npm",
    "package": "creem",
-   "version": "2.5.0",
+   "version": "2.7.0",
    "connected": true,
    "error": null,
    "tool_count": 97,
@@ -11824,8 +11351,8 @@
      "definition": "sha256:64ea7be0eff37ffabb6bb36a0e1c53268fe44424f741131b92b27aec7da4b867"
     },
     "customers-list": {
-     "contract": "sha256:a99e3e743630c6891fd6291a28bf4df321512df42c7a761580b35ead6d1dc276",
-     "definition": "sha256:65c9fc11a30e42f7856ac4852cb2089b911ed251301305102d6fb59a918e7880"
+     "contract": "sha256:dc5b7bea2e54d5a5e017eb840513c5f614dfd4ae3a6053ba402a22fc366b45c3",
+     "definition": "sha256:13b319a0bf4093eda5f9321e2e90042ed6e606ebb0c0ef638dcd0fe482f09e25"
     },
     "customers-get-orders": {
      "contract": "sha256:2146e92797c999a7b715128f3eb904cbe9826a5c2f8ab5c190d5d2cde08d9088",
@@ -11892,8 +11419,8 @@
      "definition": "sha256:9ffbec72f9ab29373292703f5c0fef0530bc204f7b771b9eb20891ffdd4ce755"
     },
     "checkouts-create": {
-     "contract": "sha256:7cfe93af20d240e1677eb173aad573f84d61b28f0c1da4e5c5806756a2d0b426",
-     "definition": "sha256:f52618851cc8a7d1195619698cb290967bd2292b0dd484ab039c48adfd34fea5"
+     "contract": "sha256:763493a4b01d5255f2ffb37fdaec3a16b44eb3d2b441b8686865173f577477dd",
+     "definition": "sha256:18a0b58f2c4b68c174855057f88698a2cc8cf27c5384a17ec5506ff034a1eaff"
     },
     "licenses-activate": {
      "contract": "sha256:b6d299870b8e45048d92e956e58f0c169cef174c0343ec2e8983ed1fe05dad3e",
@@ -12243,7 +11770,7 @@
   {
    "type": "npm",
    "package": "duduclaw",
-   "version": "1.88.0",
+   "version": "1.89.0",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: -V, --version                  Print version)",
    "tool_count": 0,
@@ -12270,7 +11797,7 @@
   {
    "type": "npm",
    "package": "emailmd",
-   "version": "0.13.3",
+   "version": "0.13.4",
    "connected": false,
    "error": "Connection timed out after 60s",
    "tool_count": 0,
@@ -12279,7 +11806,7 @@
   {
    "type": "npm",
    "package": "endform",
-   "version": "0.91.0",
+   "version": "0.91.1",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: -V, --version  Print version)",
    "tool_count": 0,
@@ -12306,7 +11833,7 @@
   {
    "type": "npm",
    "package": "fallow",
-   "version": "3.59.1",
+   "version": "4.1.0",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: hint: Pass --root with an existing, readable project directory.)",
    "tool_count": 0,
@@ -12315,9 +11842,9 @@
   {
    "type": "npm",
    "package": "ffmpeg-skill",
-   "version": "4.40.43",
+   "version": "5.5.2",
    "connected": false,
-   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: Windows: winget install Gyan.FFmpeg)",
+   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: verify       waveform)",
    "tool_count": 0,
    "digests": {}
   },
@@ -12342,10 +11869,10 @@
   {
    "type": "npm",
    "package": "firecrawl-mcp",
-   "version": "3.46.0",
+   "version": "3.47.0",
    "connected": true,
    "error": null,
-   "tool_count": 28,
+   "tool_count": 26,
    "digests": {
     "firecrawl_scrape": {
      "contract": "sha256:e6027c1c80adb146ffd8ad87e1caecafe15af63e86d4b2abe31a198bbe371b2d",
@@ -12374,14 +11901,6 @@
     "firecrawl_check_crawl_status": {
      "contract": "sha256:5cd51896ecb25dbd6d0913b1bc245ded38f6a5ebf211d3a728861536852e6360",
      "definition": "sha256:09f0c78c5aded1bd6a698f0f15d28f74ace4bdd53858d53ed05715def8c81e0a"
-    },
-    "firecrawl_agent": {
-     "contract": "sha256:868b68619733ff7c0e61135a7ff10bf46f061269fcd31a8d7eae3b8dcbf0783e",
-     "definition": "sha256:3303eb78d13a2046e8c1ae6662526cc6b1a189a340b6bee5af0ddabaae18bda6"
-    },
-    "firecrawl_agent_status": {
-     "contract": "sha256:ca829938e476842e4632c12cd294c5972d9f1e8411b9a68faf59833edc609d63",
-     "definition": "sha256:740b07de711b10cf32f07e70a97b3356e9281b3d680642398f53a7e6a9557756"
     },
     "firecrawl_interact": {
      "contract": "sha256:e640bc6a42eca4c0b121515bca64b3033c1c959e989678412bd586ff5cd25a4b",
@@ -12464,20 +11983,149 @@
   {
    "type": "npm",
    "package": "freee-mcp",
-   "version": "0.41.1",
+   "version": "0.43.0",
    "connected": false,
-   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: {\"level\":\"fatal\",\"time\":1797880867863,\"service\":\"freee-mcp\",\"version\":\"0.41.1\",\"transport_mode\":\"stdio\",\"trace_sampled\":false,\"err\":{\"name\":\"Error\",\"message\":\"\u8a8d\u8a3c\u60c5\u5831\u304c\u8a2d\u5b9a\u3055\u308c\u3066\u3044\u307e\u305b\u3093\u3002\\n`freee-mcp configure` \u3092\u5b9f\u884c\u3057\u3066\u30bb\u30c3\u30c8\u30a2\u30c3\u30d7\u3057\u3066\u304f\u3060\u3055\u3044\u3002\",\"stack\":\"Error: \u8a8d\u8a3c\u60c5\u5831\u304c\u8a2d\u5b9a\u3055\u308c\u3066\u3044\u307e\u305b\u3093\u3002\\n`freee-mcp configure` \u3092\u5b9f\u884c\u3057\u3066\u30bb\u30c3\u30c8\u30a2\u30c3\u30d7\u3057\u3066\u304f\u3060\u3055\u3044\u3002\\n    at ...)",
+   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: {\"level\":\"fatal\",\"time\":1798489174074,\"service\":\"freee-mcp\",\"version\":\"0.43.0\",\"transport_mode\":\"stdio\",\"trace_sampled\":false,\"err\":{\"name\":\"Error\",\"message\":\"\u8a8d\u8a3c\u60c5\u5831\u304c\u8a2d\u5b9a\u3055\u308c\u3066\u3044\u307e\u305b\u3093\u3002\\n`freee-mcp configure` \u3092\u5b9f\u884c\u3057\u3066\u30bb\u30c3\u30c8\u30a2\u30c3\u30d7\u3057\u3066\u304f\u3060\u3055\u3044\u3002\",\"stack\":\"Error: \u8a8d\u8a3c\u60c5\u5831\u304c\u8a2d\u5b9a\u3055\u308c\u3066\u3044\u307e\u305b\u3093\u3002\\n`freee-mcp configure` \u3092\u5b9f\u884c\u3057\u3066\u30bb\u30c3\u30c8\u30a2\u30c3\u30d7\u3057\u3066\u304f\u3060\u3055\u3044\u3002\\n    at ...)",
    "tool_count": 0,
    "digests": {}
   },
   {
    "type": "npm",
    "package": "gdharness",
-   "version": "1.4.55",
-   "connected": false,
-   "error": "Enumeration failed: MCPError: Unsupported protocol version: 2025-11-25 (server stderr: [2026-12-21T19:21:08.633Z] [GodotBridge:INFO] WebSocket bridge stopped)",
-   "tool_count": 0,
-   "digests": {}
+   "version": "1.4.70",
+   "connected": true,
+   "error": null,
+   "tool_count": 32,
+   "digests": {
+    "project_info": {
+     "contract": "sha256:7b33f78fce9b5ec01d7a6636b18ca22f146da90b9c1beb386d4ea1f4d63d0cae",
+     "definition": "sha256:6c3db8b0249281aabd21abaa5a1794e459c867f01c6bbd45bbf6d493aba5f90e"
+    },
+    "project_settings": {
+     "contract": "sha256:4debde042e1029656c0b92e338aba8c31fcef32a6dbd2fdeba9037a1f742f3a2",
+     "definition": "sha256:e782a6579bf3313032291fe708db1d410287fdf2c8450a9d322bbcd3b05571af"
+    },
+    "project_search": {
+     "contract": "sha256:f327b08968185bc6d87bd4dd2a15536622b885875e22e79ee642280202ef8a15",
+     "definition": "sha256:a887b3fabba1863e488b3ace99ddc9b1f6eea6e0fd5fb554658673141da7f41d"
+    },
+    "project_dependencies": {
+     "contract": "sha256:af1363f44aa920cfc6bc62be2b8474c87c57296f386c36beae207646831630c8",
+     "definition": "sha256:2aee948ee7b41437dacd61dbae75f6360bc9fa07da3dd90d32832a587c866123"
+    },
+    "project_import": {
+     "contract": "sha256:4eba61819faa667061b0c2c8175b9b4b65a72c188c328fb6686b7c91424082b0",
+     "definition": "sha256:222dfdd1d55bea61206c620a36d172bcc5e6d72394c47a7ce1837d6a2511675c"
+    },
+    "project_export": {
+     "contract": "sha256:d88db5dd19e85b1aae33fb2b55d374d4128ac3060f40712aa3f05b8920e0ee0e",
+     "definition": "sha256:5fb7700b076bff1243f97ce8634521455aaa38217eaf84d84f3f3ed61a5e50fd"
+    },
+    "project_test": {
+     "contract": "sha256:9709a302121268e4152436d04d0751426d3a408b89f7fe3cff1099df0d2f1b99",
+     "definition": "sha256:b89aa81d2280d8fb3c86f9f8c249702d77c51bcd4a2e1afdd6e0c7f34d5a5319"
+    },
+    "scene_create": {
+     "contract": "sha256:b1a0519c1b865ddc187c1f25baf7122e5192508960df845912d6644114880066",
+     "definition": "sha256:d00ac5a0165e708e259a7a64f8a7123bc9d1165031d947cdd4e4f080c5b79f31"
+    },
+    "scene_tree": {
+     "contract": "sha256:7a0cafaf892cb7c20d80034b02bf20664ab692e19dfe45fe501780e6af9713e9",
+     "definition": "sha256:2ffcda50433ece7169ff9d8b4040ca405841bb13583a3a4dd72eb38ea93f2c04"
+    },
+    "scene_node": {
+     "contract": "sha256:c83195b3875a5274444fc64d250dccadf010c30b94bdba1724cb61baa25d7791",
+     "definition": "sha256:f51bd9aab446bc073391cdf6a34dd206ec74826bff88f90a8ca7c21712165ff2"
+    },
+    "scene_signal": {
+     "contract": "sha256:b829c9255fcdf02d3c5f25d41de2a5ac24f5aab847cb42c3e1a38877441b71c5",
+     "definition": "sha256:0eeab9a15792686fec8c997c0ad8b2129bdeaf74ce856476e6e9c610e9e4a94d"
+    },
+    "scene_animation": {
+     "contract": "sha256:3e6ccc420788d631bd3bc90d3ed3a69d12504ab89f7361fd68cfd5e16e20e74d",
+     "definition": "sha256:11057cf6b4dc870b0cbd42ccd3585b2a636236c6bdeb23f3bab44a22b7a11dff"
+    },
+    "script_edit": {
+     "contract": "sha256:36bc4cb7090d8b1ace74312addf3148c05a91a432db683afb4c72372788f21d5",
+     "definition": "sha256:54fc697540c8073a754809d3ad178ea388d62af6da23249d811cb6ecc06ecd9a"
+    },
+    "script_info": {
+     "contract": "sha256:77c76ec58d356ba34e6eb11a56ed9040010b70fa64bcd703b72a2de3da3db54d",
+     "definition": "sha256:34a4d70ae808b6eff5f6f77829a742ae05387b605ddd386096474d2cb997e745"
+    },
+    "script_diagnostics": {
+     "contract": "sha256:e14b7354b2166801b21d9a56cf7877b71031661f71e18434aa3fbf4587035d49",
+     "definition": "sha256:8a4f1b2ee9acf4f0d0989e31aba38a5acfca599dfe312693e7a05ff601c16f98"
+    },
+    "resource_edit": {
+     "contract": "sha256:14a4087f09ce7e6e180c8e62f2257a57544821031b7a13bf414c9517d9d4f811",
+     "definition": "sha256:97a15e0af57be634a0ee7fb616d4e556c10cbdfb64d95f381f9b917fc437ac68"
+    },
+    "editor_launch": {
+     "contract": "sha256:7eac8a4a6ff795867529434a97ec2f60e20e25848d4b772563026bddcdb8f4b8",
+     "definition": "sha256:451e57bfe226ff924e24b9f636d7e351da189bee1976f14a6af1dd3699630ed4"
+    },
+    "editor_run": {
+     "contract": "sha256:579d3178e4b47b7a97577bff06c6d1675dc74d90b23c456441f06db1a5a6d98a",
+     "definition": "sha256:c914252ed23df058e5fa6beead861c6c9ce8d168c7a1547021a7433361140270"
+    },
+    "editor_output": {
+     "contract": "sha256:e5fa8494b1d7df515767071092b0bd537c7635af42e1ca56b51d9d9e9a6903d0",
+     "definition": "sha256:b93e72476ee3ca1e9c4454890579f8aedcad18e25f5c8aa1a88697c422e42f52"
+    },
+    "editor_status": {
+     "contract": "sha256:aef15bae33b090e80828bb2c72f61d3c1661afe9a7c9ca5ee246868c8df4c2d5",
+     "definition": "sha256:7861e48b1a39f56923abf878ff305dac69a1968511f94fdb895a0f9877479038"
+    },
+    "editor_rescan": {
+     "contract": "sha256:a074c5254318da9b23333fcadc05ae10e82040a32b211862e06b027c075d1557",
+     "definition": "sha256:147fa8e9d15aed5a74e9a5ee713db1ff6ba366f59a01ff0fe6ee93f446036043"
+    },
+    "editor_capture": {
+     "contract": "sha256:32bb9e212cd3dc507c1670bfa7220e3d072003ee5b614fdb4b84eec274ec22bd",
+     "definition": "sha256:044f5f98d0f4988380b8db2ff098e01a53a043eadb99d1101b604323892cc0ee"
+    },
+    "editor_classes": {
+     "contract": "sha256:98f1a5fc601f41d04881af742d5befb04af83b1393f0ee9b6315b32d56f20ce8",
+     "definition": "sha256:53b8c769ed283575c1fb7cd517550edb7e9befd2d4269bbc03bac51bfffab3ea"
+    },
+    "runtime_inspect": {
+     "contract": "sha256:db2c5578544c5e02bce5c32233d7ddbea80c72c351558b8198bdfa4cdc4ba876",
+     "definition": "sha256:f1849409be174496e841ed7310535cb619f4d67baef86fd74da7aa827156d11f"
+    },
+    "runtime_invoke": {
+     "contract": "sha256:8a43ea0b747c180175570870eb88e05111b9d03c5069473ddf13703db131491e",
+     "definition": "sha256:d6f13eae1ec4e3f0ec7b1ea38979357071b2204c9bf196b8cf68d949592dd19c"
+    },
+    "runtime_capture": {
+     "contract": "sha256:0458f16ee618648f5e9bc84c8e6aa5f79b0cb236099d791619ce532733f85b03",
+     "definition": "sha256:2b41a8cd1378cfc07ecd49b436cad872fceef4e732e72d0a2429c86fbd6c67f8"
+    },
+    "runtime_input": {
+     "contract": "sha256:ceb86a99449d5e54aa11720f1aaba12868815316cd1e65eea71dfa44ed80a141",
+     "definition": "sha256:a83ebbf80327a2f625681322479bb498ae7fdff0f7d70dd9bb25b5697eb5d1f4"
+    },
+    "runtime_wait": {
+     "contract": "sha256:4b8d9184aea61a17b537e76843b8960da64101764836b415931f38ac0b04e72f",
+     "definition": "sha256:2cdf79c3d839033b315cc90cfa832d057d980e6f59114320bf50b113c13cadf7"
+    },
+    "debug_breakpoint": {
+     "contract": "sha256:bd289a4ffe747c183134e6320481fd2b269b493b923166a21f24dd80cfd85b71",
+     "definition": "sha256:50f84cb0328ef10fdb8a63dd813f684de513e5ba8f9581ab0ff57f1604623eb6"
+    },
+    "debug_control": {
+     "contract": "sha256:72f9bbfbf5d297c7418d85d20d8579601af8347d5e8802aed0020e6d5f7f956d",
+     "definition": "sha256:919bae7a911890b1047cfc70479a345ab9c12d893efbe1e02332b5906a2cc67d"
+    },
+    "debug_state": {
+     "contract": "sha256:d38f1674a22f6cc3870ec40fccd0beee0bb4aeb1549c04b347c9a43e67e58d05",
+     "definition": "sha256:24ced9d23ff41faf29ca1a23000dea4b12b65a3a8b79f484e84d584125033a8a"
+    },
+    "debug_objects": {
+     "contract": "sha256:d61f58bf17fe81732f987840eb2e8ad1e74628514d4ba5a9eeffc5f81d704e7b",
+     "definition": "sha256:211181db2688aa848b1664c7689405a2d78227c236fd07550be2c34e350dede5"
+    }
+   }
   },
   {
    "type": "npm",
@@ -12790,14 +12438,14 @@
   {
    "type": "npm",
    "package": "kordoc",
-   "version": "4.26.2",
+   "version": "4.26.29",
    "connected": true,
    "error": null,
    "tool_count": 23,
    "digests": {
     "parse_document": {
-     "contract": "sha256:d4360803e1ce7d3aab3111d76a98550658aaa1b6534b49ccfa7bac58bbd2c3e5",
-     "definition": "sha256:54c365a9d1a2eba742062e500c1856282022bd7e4d075c85d4c6aae68a58ffe2"
+     "contract": "sha256:bcd01981ab584d5a5454a1119db00f9db43d26dbeaa6c48fc6abdf4f84bdb807",
+     "definition": "sha256:de7a7706963e7afd903a43bb373191a8aea0df8d144a34af536f926933323933"
     },
     "detect_format": {
      "contract": "sha256:8c2547c7afe9d3c6e3d0830b41c90707084698f141d5ad6e2b31b14dd4a7bcef",
@@ -12808,8 +12456,8 @@
      "definition": "sha256:36b9b5905b53a794c2644772f2af201f2ddee25a084f85ca060ddf88b4dffba2"
     },
     "parse_pages": {
-     "contract": "sha256:8bb6def528ad26944107946a62bf3c92deb2cccc1a5dbdb8c58f413ba2d3629b",
-     "definition": "sha256:c93ddc2c8ea809dc73277af8b9b2e473db3cdc815f8bc69f196fc1e5c6d37879"
+     "contract": "sha256:c1f6656c72020b9d6385c6e462b6fb0da2712b9ac6ea805c7564d66950b3cc94",
+     "definition": "sha256:ad3fa2a8b41c1c9adbd956b02829417730e0c72305f4e3be2d87714a54712028"
     },
     "parse_table": {
      "contract": "sha256:dd11fa709729f2ebf54376b79a1e7bc8b724ce7965368c30c6cae970840408d6",
@@ -12817,19 +12465,19 @@
     },
     "compare_documents": {
      "contract": "sha256:b5ab55570f8efca2e6fdccf3fcddc4c77d6b021f9c3b21695f3202811eb25d91",
-     "definition": "sha256:aa28731b302e038dc983201bae32a720850c4dc6f19cf538cc8f961c4ee78145"
+     "definition": "sha256:7b6aeafe5245d7e0c5c560fa471ff6748fad1a3e6fa434c8aa287c06493fd669"
     },
     "parse_chunks": {
-     "contract": "sha256:837735a675b55e35e3f3baabda0d8264bf4eccd2766691627dec4a850a42bc59",
-     "definition": "sha256:b716f3dd350603f900a8092a5b6cbec9b80d474f16432a81842b4172f45c6cf8"
+     "contract": "sha256:2761b64ba9ec7d95d7d6da5a937167edd0455db14bee741ac6fe2bcada0dc129",
+     "definition": "sha256:a3f277f94e535d762488d1e9e387e78c53f550938431c660030aa5c03125dfad"
     },
     "parse_form": {
      "contract": "sha256:31c04253065b60c4b558632955db5feb10a9c5e081524fd9fe27a3ee2566106d",
-     "definition": "sha256:2c5037a13cf725ba35baedb6b9a979a978b0aa96862b7afd65efb313c4466abd"
+     "definition": "sha256:8971c9dfe723698ca9ee246f4eb223d45692265c85c1d7456f0202911e1c6da9"
     },
     "fill_form": {
-     "contract": "sha256:eb5e5ada8ad4b6d4637a22a74ebad4033a9fa3f5bc6df57e30b28f2a780058b7",
-     "definition": "sha256:c8dfae42204c52f024f54f4ea07dfbd5f204ad9626484730a521d69398e85968"
+     "contract": "sha256:7ae8e9b3785c524778e42c509c35835fc0585961d9e245febcd843d5a5899f69",
+     "definition": "sha256:240e013253a1b68f6d981b6f652c816f4c45146ea37a7a4eb21c73f658326ef3"
     },
     "place_seal": {
      "contract": "sha256:4924fd27d938ea36a798cb32217d54c299eb25a8a9829d00551373a9223b5a49",
@@ -12841,7 +12489,7 @@
     },
     "patch_document": {
      "contract": "sha256:a2449c00ca6c061d515c9e862fb117ffa07de4e51e3af2b2846378351d817fda",
-     "definition": "sha256:2cca8bfa533f01518c5e49b75ef35e4d67278b55e9a01200e9254cb21ed36745"
+     "definition": "sha256:64ffc4f601ea928e1535ad5d51b94d2a23c812334622e47ccbe8908361be7280"
     },
     "redact_document": {
      "contract": "sha256:eed2f92ae23d68523ae80c2d1e79b01607fc28b6acbe326dd72241d0d9ab7e1d",
@@ -12919,7 +12567,7 @@
   {
    "type": "npm",
    "package": "loki-mode",
-   "version": "12.0.0",
+   "version": "13.103.1",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: loki: the dashboard (the Control Plane) needs bun (https://bun.sh).)",
    "tool_count": 0,
@@ -13031,7 +12679,7 @@
   {
    "type": "npm",
    "package": "mcp-gsheets",
-   "version": "1.11.2",
+   "version": "1.11.3",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: - GOOGLE_PRIVATE_KEY and GOOGLE_CLIENT_EMAIL for direct private key authentication)",
    "tool_count": 0,
@@ -13122,7 +12770,7 @@
   {
    "type": "npm",
    "package": "mcp-searxng",
-   "version": "2.14.0",
+   "version": "2.15.0",
    "connected": true,
    "error": null,
    "tool_count": 5,
@@ -13575,7 +13223,7 @@
   {
    "type": "npm",
    "package": "n8n-mcp",
-   "version": "2.108.0",
+   "version": "2.109.0",
    "connected": true,
    "error": null,
    "tool_count": 7,
@@ -13639,7 +13287,7 @@
   {
    "type": "npm",
    "package": "notion-mcp-server",
-   "version": "3.6.4",
+   "version": "3.6.5",
    "connected": true,
    "error": null,
    "tool_count": 3,
@@ -13670,7 +13318,7 @@
   {
    "type": "npm",
    "package": "obsidian-mcp-server",
-   "version": "3.10.1",
+   "version": "3.11.0",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: Node.js v24.24.0)",
    "tool_count": 0,
@@ -15993,10 +15641,10 @@
   {
    "type": "npm",
    "package": "reddit-mcp-buddy",
-   "version": "1.4.2",
+   "version": "1.5.0",
    "connected": true,
    "error": null,
-   "tool_count": 6,
+   "tool_count": 7,
    "digests": {
     "browse_subreddit": {
      "contract": "sha256:81855431d0977f9c941ce7bb51885ed31d0561fc429d9654480d1a1b1b758655",
@@ -16009,6 +15657,10 @@
     "get_post_details": {
      "contract": "sha256:d9ce8a523aa3f8fceee01a321f7b14e00ff92c5f276591b0e575af0d2d3d6256",
      "definition": "sha256:9ceeeec35314e3081394eac2409fcae37ab70c2f189ba6901e02e674279fd4e3"
+    },
+    "get_post_images": {
+     "contract": "sha256:e219a75096e1db3bf0ae07268084e016e1bb1a1396e79cac362aab2000c5fbfa",
+     "definition": "sha256:3a1fbe59cebdb183720d7861c5f9b977fc1d82fcdc87f9578fb506171365427a"
     },
     "user_analysis": {
      "contract": "sha256:4207f4c286e2bda42bc4f436791f0093a4f3c345183a4e575e3d15a830250e62",
@@ -16045,7 +15697,7 @@
   {
    "type": "npm",
    "package": "ruflo",
-   "version": "3.88.0",
+   "version": "3.88.1",
    "connected": true,
    "error": null,
    "tool_count": 400,
@@ -17655,7 +17307,7 @@
   {
    "type": "npm",
    "package": "run402-mcp",
-   "version": "4.173.0",
+   "version": "4.176.0",
    "connected": true,
    "error": null,
    "tool_count": 8,
@@ -19079,7 +18731,7 @@
   {
    "type": "npm",
    "package": "shinjuku-shield",
-   "version": "0.3.370",
+   "version": "0.3.382",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed",
    "tool_count": 0,
@@ -19115,7 +18767,7 @@
   {
    "type": "npm",
    "package": "ssh-mcp",
-   "version": "2.34.0",
+   "version": "2.35.0",
    "connected": true,
    "error": null,
    "tool_count": 16,
@@ -19130,7 +18782,7 @@
     },
     "open-session": {
      "contract": "sha256:f47906b1e97f215bf2c31817ed519c95efd004d9b1d37d2ced806bc2b4c170aa",
-     "definition": "sha256:d23cfd07871f6d61f12e37cba3265a8c34b9701428acea83d2d47255a493d7c4"
+     "definition": "sha256:2ac497577f6f1de0b468e9454be8839861175ff9651ef293cd268f88fc2edcfc"
     },
     "close-session": {
      "contract": "sha256:80b0afc4edbeaae8b384de00516bd9e9e3175cde7601285b528d91c5cd997f1d",
@@ -19146,7 +18798,7 @@
     },
     "run-command": {
      "contract": "sha256:e36bb3c599dba8f18ec22640e45dd1f09fb9dfbb4ccd79c12e3f4e0e9587ae8b",
-     "definition": "sha256:9e1a8618dd51d685f1f67d3a4d195bf8821d67607d1a971b80897082032842c5"
+     "definition": "sha256:39279d77097fb9ff8f7f24f4bdcc494333b37d573d29698b336c6d66f3c942bd"
     },
     "destructive-command": {
      "contract": "sha256:fca763b9314ba6b2f285fc517def0f1a40e2efae52cf3016450b410f730d5999",
@@ -19603,7 +19255,7 @@
   {
    "type": "npm",
    "package": "tokensafe",
-   "version": "5.21.2",
+   "version": "5.26.5",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: TokenSafe: failed to launch Python CLI: spawn /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 EACCES)",
    "tool_count": 0,
@@ -19612,14 +19264,14 @@
   {
    "type": "npm",
    "package": "vugola-mcp",
-   "version": "1.4.2",
+   "version": "1.4.3",
    "connected": true,
    "error": null,
    "tool_count": 8,
    "digests": {
     "clip_video": {
-     "contract": "sha256:60110a61ce8da3016e9ca40e1479978d418ee46fdf5ab43c285373229ffca151",
-     "definition": "sha256:69843792d4e9a1114d0a62a5ed399f9cdf41c7b6551395921d485c89a82d7a4b"
+     "contract": "sha256:c815c52d7539cb81bfde04f3d282af0d0c2c05c4a7df3b8dcffeb0f631af43d7",
+     "definition": "sha256:0ead5fe475f45d89d97b74f0aa5228e031c2178a697032bf1248802b71af3dd1"
     },
     "get_clip_status": {
      "contract": "sha256:2d894a2b2cce8f9528671cc9b603c0d11eb61fcb5176ec5b347065e9d68b39d9",
@@ -19646,8 +19298,8 @@
      "definition": "sha256:f73a53a38c39b7fd992b62a012c47bddbb19047426d89f61207ef3d79659fa93"
     },
     "caption_video": {
-     "contract": "sha256:6708f7c0c8badeb30451969df03adb2e92df68404c9ac5c7402b7d253255beca",
-     "definition": "sha256:bfda2221e053b9cd00fc89b0b8d02ec87e3be339d8e6af0acd07daeaf0ccd196"
+     "contract": "sha256:15e73838f4dfdc6445b5d88ca255fce631a60fdd1ad2a11f1c6d39c52c819be1",
+     "definition": "sha256:9da9e4c3ece0b9ebc2e6ddba0ace3909851771be2c88f5b481961b411213015f"
     }
    }
   },
@@ -19871,7 +19523,7 @@
   {
    "type": "npm",
    "package": "yahoo-finance2",
-   "version": "4.0.6",
+   "version": "4.1.0",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: Available modules: autoc, chart, dailyGainers, dailyLosers, fundamentalsTimeSeries, historical, insights, options, quote, quoteSummary, recommendationsBySymbol, screener, search, trendingSymbols, quoteCombine)",
    "tool_count": 0,
@@ -20024,7 +19676,7 @@
   {
    "type": "pypi",
    "package": "arxiv-mcp-server",
-   "version": "0.8.2",
+   "version": "0.8.3",
    "connected": true,
    "error": null,
    "tool_count": 19,
@@ -20110,9 +19762,9 @@
   {
    "type": "pypi",
    "package": "arxyne",
-   "version": "0.21.0",
+   "version": "0.21.2",
    "connected": false,
-   "error": "Enumeration failed: ConnectionClosedError: Connection closed",
+   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: No command specified. Run: arxyne --help)",
    "tool_count": 0,
    "digests": {}
   },
@@ -20128,7 +19780,7 @@
   {
    "type": "pypi",
    "package": "awslabs-aws-api-mcp-server",
-   "version": "1.6.2",
+   "version": "1.6.3",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: RuntimeError: Error retrieving the service reference document: HTTPSConnectionPool(host='servicereference.us-east-1.amazonaws.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='servicereference.us-east-1.amazonaws.com', port=443): Failed to resolv...)",
    "tool_count": 0,
@@ -20255,21 +19907,21 @@
   {
    "type": "pypi",
    "package": "awslabs-billing-cost-management-mcp-server",
-   "version": "0.0.49",
+   "version": "0.0.50",
    "connected": true,
    "error": null,
    "tool_count": 50,
    "digests": {
     "cost-explorer": {
      "contract": "sha256:f8ca9aee7e85c361ea88666f66b0593ef687f54c6e28eeb260d73499c439e137",
-     "definition": "sha256:089611f028d64dcd229bbd93dabb9e8cc0d2169d7a52480614e41a3735a01b4e",
+     "definition": "sha256:583f7434cbb899679a80bf54c5a584165f85afdbb4f6d8ee2121a24d216e1489",
      "undated": "sha256:64b815a80aa1b588e006ecdefe39b3b9df0e836411d59e14d7618378bf45bdcd",
      "dates": [
       "2026-09-01",
       "2026-11-01",
       "2026-12-01",
-      "2026-12-14",
       "2026-12-21",
+      "2026-12-28",
       "2026-11-01",
       "2026-12-01",
       "2026-11-01",
@@ -20294,7 +19946,7 @@
     },
     "cost-optimization": {
      "contract": "sha256:39f8848c0677c623dce74f7190eb3ff04b025beac3d439d03859e14c3daf588c",
-     "definition": "sha256:aa69eb4cf2a946dcfdd6b058585a3155cf0750cc11b2e9d48097a4b96f4d3402"
+     "definition": "sha256:f2fd3502e2eaf5e5d3f7f967e1e20db3f9bf723eb104efe0b298d52b2f83b5a3"
     },
     "storage-lens": {
      "contract": "sha256:415dfce56ef2afb1284c53fc1550f8624d00a6edcb79bb549502bc0b60d2a879",
@@ -20466,7 +20118,7 @@
     },
     "list-source-views-for-billing-view": {
      "contract": "sha256:c0b8536c4840585c9bab9e7fa84a2a1b221a025295d41b52e0728d5173a7afda",
-     "definition": "sha256:2fe2d5479fe7a0796a91d1a558ae2a9219a5beac28a8efdb0e11e3eb23f170cc"
+     "definition": "sha256:06293eeb5d17b5e6c3a02b39694df9ac4bdc8714d55953af9c99690e98708dbe"
     },
     "get-resource-policy": {
      "contract": "sha256:1e6644801e691693f5e6e6d95acec6a01d1ef0fad7a8e0bdb6bb924f8b8b4b91",
@@ -20746,16 +20398,16 @@
   {
    "type": "pypi",
    "package": "bernstein",
-   "version": "4.1.2",
+   "version": "4.1.3",
    "connected": false,
-   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: \u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f)",
+   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: Fix: Check bernstein.yaml syntax; see 'bernstein help-all' for format)",
    "tool_count": 0,
    "digests": {}
   },
   {
    "type": "pypi",
    "package": "bricksentry-mcp",
-   "version": "0.1.50",
+   "version": "0.1.57",
    "connected": true,
    "error": null,
    "tool_count": 6,
@@ -20816,9 +20468,9 @@
   {
    "type": "pypi",
    "package": "comparador-luz-gas",
-   "version": "0.2.6",
+   "version": "0.3.0",
    "connected": false,
-   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: comparador-luz-gas: error: hace falta --cp (o --factura/--qr, que ya lo traen))",
+   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: {\"ok\": false, \"error\": \"ArgumentoInvalido\", \"message\": \"hace falta cp (o una factura o qr, que ya lo traen)\"})",
    "tool_count": 0,
    "digests": {}
   },
@@ -20872,18 +20524,18 @@
   {
    "type": "pypi",
    "package": "duckduckgo-mcp-server",
-   "version": "0.7.0",
+   "version": "0.8.0",
    "connected": true,
    "error": null,
    "tool_count": 3,
    "digests": {
     "search": {
-     "contract": "sha256:57b81f824c5805ada2879957fa686c59977dc77afa6b4a749bdf2a5fe25d0fb9",
-     "definition": "sha256:a9615e1c655dbfe1b1f17a33eb904059c37300b27ed906eecc4850fe1368922d"
+     "contract": "sha256:493d45386bda3e3b44031e0598b7ea7c47432ba72be6ca595d6e61d2c6299b82",
+     "definition": "sha256:6de9a5db6f6b271c859a2c17c9057320dda640cbf8e342e74ec4fd9347cbef28"
     },
     "fetch_content": {
      "contract": "sha256:6dc2137af0045b2331d98253a701654dc3894be3e6e5ef0832eb7c60802236b0",
-     "definition": "sha256:657536506408e700ba70d3f21ffd433ef0ef47c8bf4b374bdca798cf514b2edb"
+     "definition": "sha256:119437cb62f0176e29a70c6a1c6f0d8b353648e4ad899cd831f75c295445a276"
     },
     "expand_link": {
      "contract": "sha256:b33e2ce9091ae14d1f50e992bd9e28285ee6181dd80b8920fe192c5b3dedd9be",
@@ -20894,7 +20546,7 @@
   {
    "type": "pypi",
    "package": "ecfr-mcp",
-   "version": "1.1.31",
+   "version": "1.1.32",
    "connected": true,
    "error": null,
    "tool_count": 13,
@@ -20960,7 +20612,7 @@
   {
    "type": "pypi",
    "package": "edgartools",
-   "version": "6.7.0",
+   "version": "6.8.0",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed",
    "tool_count": 0,
@@ -21196,7 +20848,7 @@
   {
    "type": "pypi",
    "package": "excel-mcp-server",
-   "version": "2.5.8",
+   "version": "2.6.3",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: excel-mcp-server: error: the following arguments are required: transport)",
    "tool_count": 0,
@@ -21205,7 +20857,7 @@
   {
    "type": "pypi",
    "package": "exomem",
-   "version": "0.255.2",
+   "version": "0.265.0",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: PermissionError: [Errno 13] Permission denied: '/home/runner/work/credenzo/credenzo/.env')",
    "tool_count": 0,
@@ -21214,7 +20866,7 @@
   {
    "type": "pypi",
    "package": "extra-desktop",
-   "version": "0.4.6",
+   "version": "0.4.7",
    "connected": false,
    "error": "install failed",
    "tool_count": 0,
@@ -21234,14 +20886,14 @@
    "package": "falcon-mcp",
    "version": "0.20.2",
    "connected": false,
-   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: 2026-12-21 19:23:10,119 - falcon_mcp.server - ERROR - Configuration error: Falcon API credentials not provided. Either pass client_id and client_secret parameters or set FALCON_CLIENT_ID and FALCON_CLIENT_SECRET environment variables.)",
+   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: 2026-12-28 20:22:31,761 - falcon_mcp.server - ERROR - Configuration error: Falcon API credentials not provided. Either pass client_id and client_secret parameters or set FALCON_CLIENT_ID and FALCON_CLIENT_SECRET environment variables.)",
    "tool_count": 0,
    "digests": {}
   },
   {
    "type": "pypi",
    "package": "freecad-mcp",
-   "version": "0.1.34",
+   "version": "0.1.35",
    "connected": true,
    "error": null,
    "tool_count": 23,
@@ -21268,7 +20920,7 @@
     },
     "execute_code_headless": {
      "contract": "sha256:1fed964aa693b93069082c8978755f1267193c54ca2932c084fb4a102903e805",
-     "definition": "sha256:157e7d0aaf3328e3d78a27a23dc278c0c942269cd5c2f00786716338d7fa7776"
+     "definition": "sha256:6772e34b7ebafd79bbbe4ecc64012b5ac575628843ed37523e6bc7f8a55222ff"
     },
     "get_task_status": {
      "contract": "sha256:73d38ec64a9c33400c9aa613c28cded12f88b02e99729c0e6066139c62335d6a",
@@ -21304,7 +20956,7 @@
     },
     "reload_document": {
      "contract": "sha256:c076f0348586ccb54cc68a824db5fffad406e9e3c4398043a836d4168a03359c",
-     "definition": "sha256:dda58877643a835a4ebe626ff0d0c6bf696b35a2875037442e890fe0e596d469"
+     "definition": "sha256:fb58d345011801c9adc95cf69d0831f92bc4c2da50ee5046a4c278e91c96aa0e"
     },
     "list_documents": {
      "contract": "sha256:e332e7cef765e09a45564ea0eb98c25f753e0bcdac2210709edb46f31d5bac8c",
@@ -21343,7 +20995,7 @@
   {
    "type": "pypi",
    "package": "ha-mcp",
-   "version": "9.5.0",
+   "version": "10.0.1",
    "connected": false,
    "error": "install failed",
    "tool_count": 0,
@@ -21361,7 +21013,7 @@
   {
    "type": "pypi",
    "package": "hol-guard",
-   "version": "3.62.0",
+   "version": "3.63.0",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed",
    "tool_count": 0,
@@ -21370,7 +21022,7 @@
   {
    "type": "pypi",
    "package": "jcodemunch-mcp",
-   "version": "1.108.560",
+   "version": "1.108.572",
    "connected": true,
    "error": null,
    "tool_count": 6,
@@ -21586,7 +21238,7 @@
   {
    "type": "pypi",
    "package": "llm-sandbox",
-   "version": "0.3.46",
+   "version": "0.3.47",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: ModuleNotFoundError: No module named 'mcp')",
    "tool_count": 0,
@@ -21618,9 +21270,9 @@
   {
    "type": "pypi",
    "package": "mcp-atlassian",
-   "version": "0.24.10",
+   "version": "0.25.2",
    "connected": false,
-   "error": null,
+   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: Error: Set JIRA_URL or CONFLUENCE_URL (or ATLASSIAN_CLOUD_ID for a scoped API token) and the corresponding credentials.)",
    "tool_count": 0,
    "digests": {}
   },
@@ -22175,7 +21827,7 @@
   {
    "type": "pypi",
    "package": "mcp-proxy-for-aws",
-   "version": "2.0.1",
+   "version": "2.0.3",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: mcp-proxy-for-aws: error: the following arguments are required: endpoint)",
    "tool_count": 0,
@@ -22227,7 +21879,7 @@
   {
    "type": "pypi",
    "package": "mcp-server-fetch",
-   "version": "2026.12.18",
+   "version": "2026.12.25",
    "connected": true,
    "error": null,
    "tool_count": 1,
@@ -22241,7 +21893,7 @@
   {
    "type": "pypi",
    "package": "mcp-server-git",
-   "version": "2026.12.18",
+   "version": "2026.12.25",
    "connected": true,
    "error": null,
    "tool_count": 15,
@@ -22318,7 +21970,7 @@
   {
    "type": "pypi",
    "package": "mcp-server-time",
-   "version": "2026.12.18",
+   "version": "2026.12.25",
    "connected": true,
    "error": null,
    "tool_count": 3,
@@ -22344,10 +21996,10 @@
   {
    "type": "pypi",
    "package": "mcpforunityserver",
-   "version": "10.3.0",
+   "version": "10.4.0",
    "connected": true,
    "error": null,
-   "tool_count": 48,
+   "tool_count": 49,
    "digests": {
     "batch_execute": {
      "contract": "sha256:eb0e5756d91d53d6377828f2a5f61e5fcca05fb3e8718059407bdede2526002c",
@@ -22386,8 +22038,8 @@
      "definition": "sha256:b3f914609c34cff284521dc5c3fddaa08dc26ef6f7b0bf71aa7b38b1cece47e5"
     },
     "generate_model": {
-     "contract": "sha256:912597a37aa3d7177219a8ab6dec38fcffb08add6ecbf9104553b09be6735c2d",
-     "definition": "sha256:12f6e86871c8c3fdab935433646a4eb253649e6c34deeceb2d94436ca75eee38"
+     "contract": "sha256:d6f55e9ba12ef6a742f19334621f952354f5de9317ff766c816e6bd8deb9a87f",
+     "definition": "sha256:90eeba91aa5e4230646fdeef7384d6b8f956f2e8961e06a6d390ff1fb17e6c2e"
     },
     "import_model": {
      "contract": "sha256:d76d10004c1e1e3bddd92e90474914eff8d61cf5bb965ebeeaad57621f157ffd",
@@ -22402,8 +22054,8 @@
      "definition": "sha256:5c703513d8a16bc15628e1021ff146f1cfce0ef382100e413af8df6d0b3e2023"
     },
     "manage_asset": {
-     "contract": "sha256:861c90d37bab14104b17aa70a54338ca878d3c6b40c04d52fa5510877baf924c",
-     "definition": "sha256:5a5bc20340fbf1f0a7954130b27d5f7fbbf3cd875c8fef708f8cb62ca0af8bf8"
+     "contract": "sha256:2a030b65b1ac7789752e0d1273fba3755f84e5467e435fd7b867ad4616d04c48",
+     "definition": "sha256:5739b43db4b35025ed5cbf3e673f66edf64e2b2f8327a4dda0f096350c7f3a72"
     },
     "manage_build": {
      "contract": "sha256:55a68182accd1d215ac63f1be84634fbfa7a8a173521a132e268651ed30bf132",
@@ -22443,7 +22095,7 @@
     },
     "manage_prefabs": {
      "contract": "sha256:4f16ef97ca76ab81e08874c810d66459932b8fb047ffbeac4ee76bd1bacd98ce",
-     "definition": "sha256:3df7c77067c5a0fe502fcaa53e9442f65f951cae36ab1beaf1c2f31efc67f49a"
+     "definition": "sha256:4d3422e7b2a71b992230a5ded078e1c6881d20b09eac381e1022ce766f4c7f87"
     },
     "manage_probuilder": {
      "contract": "sha256:59e31fa1de4478d7584aa9a3452ed97a994bee60fdb7464eb059417a9e2ff61d",
@@ -22496,6 +22148,10 @@
     "manage_shader": {
      "contract": "sha256:8c8b3977a1bf801be6393107ca2d12284668f0f309ba54cd7ac94deb390d7776",
      "definition": "sha256:5b264e242fb321921ccde0d72a1c3b36d3b95785e741cbf20a96c6e1fdde04d4"
+    },
+    "manage_sprite": {
+     "contract": "sha256:11026202d09313c1708bd55bddf7228796b988c8ee4d33eab2e6b564fecdb4f3",
+     "definition": "sha256:6fd416146f647de3c21558f9c4ed238e6a3be88eab1ec961ccf4b8150588426e"
     },
     "manage_texture": {
      "contract": "sha256:d4dbd54f553ba5b01c8ab305fb1cda78609491bcc58e9f97f9c1219e6fb5bd3d",
@@ -22660,7 +22316,7 @@
   {
    "type": "pypi",
    "package": "notebooklm-mcp-cli",
-   "version": "0.21.0",
+   "version": "0.21.5",
    "connected": true,
    "error": null,
    "tool_count": 55,
@@ -22678,8 +22334,8 @@
      "definition": "sha256:8dcec15f7d93445b975c156ab9eaff897272ebeed501a91b6781ff887047830a"
     },
     "batch": {
-     "contract": "sha256:7580cf01bb45b0afd3fb66581eaa1bc0c0c2ce1dff9e8918b58955cef434c3ea",
-     "definition": "sha256:87c2fc4553394bda216f497ec3b98500395945fc204b5dfb9abee034f6ff3535"
+     "contract": "sha256:673a0c192896f5e3627eadfc6b68c9a22102c4b446bbb427c4186d6e3f246190",
+     "definition": "sha256:573427a224abcb85fea54ac0759e0507dac9e6f8669c0c23d14a6a70da983963"
     },
     "notebook_query": {
      "contract": "sha256:51c93e6fca9c12479cba2eb7c36b644bb0a20bcc23e01f6a71db33e67dd5255a",
@@ -22786,8 +22442,8 @@
      "definition": "sha256:fa71b935d6528c20711c1b573b2036a6518a0e571717874aa5207503f4e25a3b"
     },
     "pipeline": {
-     "contract": "sha256:c090cb1322e2d13ec2387c00c6df9372a0b77b6452ce9ff540a0fd4e91ede040",
-     "definition": "sha256:2daa16b10336c5236a250f9dd5162c5fa5d36df598f60fdbc80b5a5ccd5cff10"
+     "contract": "sha256:371b270f950ba4760420a9514ee2a93e8e8875344626595104504228afc37527",
+     "definition": "sha256:74d060d79854aa0de349df5131f2ec9158d580b1e85a115f9a678a2464ff7b6a"
     },
     "profile": {
      "contract": "sha256:11bba241ae5fd2563586053944a9a1cfc27f7d330c5788e77a4a80bea920fa88",
@@ -22814,24 +22470,24 @@
      "definition": "sha256:e993bb849362bbeddb36a47921f0bcf1486002b909b0f00b777638b0899edbf5"
     },
     "notebook_share_public": {
-     "contract": "sha256:5e4c8c1a4cb3b9b6cbb487dd33555d13d9b9a7766b922a9c3fde573e7f268522",
-     "definition": "sha256:1a10d9ca94f3a4c4411a002df8b6c22d2069daf0de2b1186293fbca70991bae5"
+     "contract": "sha256:64c90020a56fae5838e50edd38f7504b9f7297a6c61c28486128dc17d4b65c4f",
+     "definition": "sha256:ee25c72169d803b6d1d4582b61f5d7ce2d0333426eee544ced6834d1a3b5aad2"
     },
     "notebook_share_invite": {
-     "contract": "sha256:05eb2d6982035cce172bd8dd95d6efe46e914c78e68ae0ab8614ce7c74fcb692",
-     "definition": "sha256:499f95634593532d41798d8863de2481031307ede37966e53f9797e59c2d8db7"
+     "contract": "sha256:667cac825d22519c1194a5741865ba5cfc36a2735bb71edebf3b046067a275c6",
+     "definition": "sha256:e526d503ef7a4d2ab1958fbfbd1d50bdee5ebd8d6fe2ec86fce11dc2c2e16efc"
     },
     "notebook_share_batch": {
      "contract": "sha256:fe80c0202963e234894657f296bf4ceaa98cda69e61b95802bb3ce31b22bffe2",
-     "definition": "sha256:3584ca2150cb5cfb2a7920beff50e1f47f15282d812f8fc08d0c582631caa59d"
+     "definition": "sha256:fdd375b5b17fb7c3daeff6fd73943dafe3c8105a65b3ca2bb57f0f774bb50eea"
     },
     "tag": {
      "contract": "sha256:457d31d07ec5df728e4d1dca608912516ef716021bfbc092092fd9fd4e401a29",
      "definition": "sha256:6ea2703b4bc9370d29f3491f584fdfdeb51aff613da1364214665246d1beeeac"
     },
     "source_add": {
-     "contract": "sha256:1aec5cc7f982bad517e81d24a90339822e6098be57b2fa269bdef1dc3410f0a5",
-     "definition": "sha256:0485d9171618f8e8747dc7fd81e8793d2d54fbba07624006fef300d0bd4b60fc"
+     "contract": "sha256:472e0ba022e4a89a79554781bb8ba98d0e6f1df978837bc48f4db69ecf2b7f37",
+     "definition": "sha256:a9de3750c06b3eaec6c57fc3969881224d7ac0f2dec512041d922e141d1a7fb7"
     },
     "source_list_drive": {
      "contract": "sha256:74398dd3b575249971af5dc3b2cd916911bcfe29ae5b05860998ac5c58a5e2b0",
@@ -22959,7 +22615,7 @@
   {
    "type": "pypi",
    "package": "ouroboros-ai",
-   "version": "0.65.9",
+   "version": "0.65.11",
    "connected": false,
    "error": "Enumeration failed: ConnectionClosedError: Connection closed",
    "tool_count": 0,
@@ -22977,18 +22633,18 @@
   {
    "type": "pypi",
    "package": "postgres-mcp",
-   "version": "0.3.0",
+   "version": "0.4.0",
    "connected": false,
-   "error": "install failed",
+   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: ValueError: Error: No database URL provided. Please specify via 'DATABASE_URI' environment variable or command-line argument.)",
    "tool_count": 0,
    "digests": {}
   },
   {
    "type": "pypi",
    "package": "praisonai",
-   "version": "4.9.12",
+   "version": "4.12.0",
    "connected": false,
-   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: (no running local endpoint such as Ollama was found; one would be used automatically))",
+   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: OSError: Starting path not found)",
    "tool_count": 0,
    "digests": {}
   },
@@ -22997,14 +22653,14 @@
    "package": "prometheus-mcp-server",
    "version": "1.6.2",
    "connected": false,
-   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: {\"event\": \"Environment setup failed, exiting\", \"level\": \"error\", \"timestamp\": \"2026-12-21T19:23:35.647527Z\"})",
+   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: {\"event\": \"Environment setup failed, exiting\", \"level\": \"error\", \"timestamp\": \"2026-12-28T20:23:10.464210Z\"})",
    "tool_count": 0,
    "digests": {}
   },
   {
    "type": "pypi",
    "package": "promptready-mcp",
-   "version": "0.5.1",
+   "version": "0.5.2",
    "connected": true,
    "error": null,
    "tool_count": 9,
@@ -23039,11 +22695,11 @@
     },
     "list_conversions": {
      "contract": "sha256:efe9bdef8c27dba814991f81953ea1b73bc795e432b966da2c1c907d72cad25a",
-     "definition": "sha256:5926a8b20b82dddc34c7b47456ccb20884b8b8cbf2dd0fdb66d2225c464b79ef"
+     "definition": "sha256:9b5338661398270226caf7a62a8784ff17ba188db0f9b580170dd46f2845ccda"
     },
     "wait_and_download": {
      "contract": "sha256:c10637d67324c8e748389c61f47bcc79432f98cb2e339a3c0a88180770e3ab7c",
-     "definition": "sha256:c94348f434144b1eae762db05432e97a60c1971f4cfddbfbd853cf1934d032d6"
+     "definition": "sha256:f8db383c60526e1ce70224e3ea33c69e0f999c06bdcc2d2c60b4c984e51659dd"
     }
    }
   },
@@ -23249,7 +22905,7 @@
   {
    "type": "pypi",
    "package": "seleniumbase",
-   "version": "4.60.4",
+   "version": "4.60.5",
    "connected": false,
    "error": "install failed",
    "tool_count": 0,
@@ -23276,9 +22932,9 @@
   {
    "type": "pypi",
    "package": "skilltotal",
-   "version": "1.55.0",
+   "version": "1.75.0",
    "connected": false,
-   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: skilltotal: error: the following arguments are required: command)",
+   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: All commands: skilltotal --help)",
    "tool_count": 0,
    "digests": {}
   },
@@ -23294,9 +22950,9 @@
   {
    "type": "pypi",
    "package": "sling",
-   "version": "1.6.10",
+   "version": "1.6.10.post1",
    "connected": false,
-   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: RuntimeError: Could not locate or download sling binary: Could not download sling binary for linux/amd64: <urlopen error [Errno -3] Temporary failure in name resolution>. Set SLING_BINARY to the sling binary path.)",
+   "error": "Enumeration failed: ConnectionClosedError: Connection closed (server stderr: Set SLING_BINARY to the sling binary path.)",
    "tool_count": 0,
    "digests": {}
   },
@@ -23608,7 +23264,7 @@
   {
    "type": "pypi",
    "package": "unifi-network-mcp",
-   "version": "0.60.3",
+   "version": "0.64.1",
    "connected": true,
    "error": null,
    "tool_count": 1,
@@ -23658,7 +23314,7 @@
   {
    "type": "pypi",
    "package": "workspace-mcp",
-   "version": "2.10.2",
+   "version": "2.11.2",
    "connected": true,
    "error": null,
    "tool_count": 118,
@@ -23668,20 +23324,20 @@
      "definition": "sha256:23805e0e34e53c98c0e71d626d4e7e33403a9a5a44f09c47373e485c0dcd3b17"
     },
     "search_gmail_messages": {
-     "contract": "sha256:d7a05d5bf47d94012079f0f604dbc7283674ea45ba3c19ca79324d260dabe448",
-     "definition": "sha256:9e2c348657258bc462f03fe5596c25d0b287d43252f48783db986858157c2f73"
+     "contract": "sha256:9ab9fe27b49b2bac18351b2a98e89e7c3879c1b8a83dffef9d1d87626b230536",
+     "definition": "sha256:77313e6a49b56f1121cc519f3a4ed6854c7817f39caa45bc8047fb14eeca16eb"
     },
     "get_gmail_message_content": {
-     "contract": "sha256:1228c1bdf0c6882a90790e06d115d3b1879fddb2f4885706da0a23bed144b119",
-     "definition": "sha256:a3bbe4ca5593b8203592f82d0f30693ac36fb74b80037a1cf90112d62ed9b7d5"
+     "contract": "sha256:0f3ea7787791d781e9721de41d4d5080e7ed137e1c7e39700b788d2f84cc6b4c",
+     "definition": "sha256:08c278ef248ebce5740e92eaea4a16c51a9b779f3890ca827974a419b0273b6d"
     },
     "get_gmail_messages_content_batch": {
      "contract": "sha256:88fa942c7e3029ba84c8687f5621c6c6b144e5fa5634eec19bc86e1204b85817",
      "definition": "sha256:b307a5e8b8d841583e5fc71f4573c46750a1f726f85d415cd7acd87263629b15"
     },
     "get_gmail_attachment_content": {
-     "contract": "sha256:32765cfaf9ca1ca6b3205fbf5defa434b77cfaa3983c784bfb652f9f450b068e",
-     "definition": "sha256:e46be6ccaaf468ee9ecdf9b8f86c2f288ab8cd9c7503576a23cecc4a9e89cf71"
+     "contract": "sha256:74bcc57f485573a9a0e09e9cf6c571af49d90f44b97789de63b22111a3a3610d",
+     "definition": "sha256:f8932a6689a9ff0f3eaf6c2165b84c89bdbb87430b4226f81236038db5febfc8"
     },
     "send_gmail_message": {
      "contract": "sha256:5595fd47c942295d5bc756e2792a788ec7f720e1230a5f73279cd4bb3476842a",
@@ -23692,12 +23348,12 @@
      "definition": "sha256:57aa77298a6a6e64c07e1032a143fe1027bf2413a41a52c40d38a52fc8dde440"
     },
     "get_gmail_thread_content": {
-     "contract": "sha256:244bb797b997de5e5ee7539ffd942a469eaca331be05852eec58f56e709c46ac",
-     "definition": "sha256:c020d600323741c6accb98e3ff3fe995fb10c7ce3170061583c6ef51faf9fba1"
+     "contract": "sha256:40f99ce3230bd5b974e10580bb4f8bdff0bb2ac219448c0e824279f28ffac5dd",
+     "definition": "sha256:d3e36832665b907b93cbae22b2c89008460c79db134461a493ccc990524d784d"
     },
     "get_gmail_threads_content_batch": {
      "contract": "sha256:955afc45403b5c29367d94f3e63a1b4e696d4bd327f32516fdf5c07a5b5d8830",
-     "definition": "sha256:75ba4327188b46cf20a2c6eb722a74a7e5ec29d5f0ceea31748273dc42b7aa70"
+     "definition": "sha256:15926f4f0dbe997b73f329d148286a796c9e915ccac809000151db1fa5ca36ff"
     },
     "list_gmail_labels": {
      "contract": "sha256:465f4e4debc4caf1d5e83f87bd66ac4890d8d2ef80a14587bea6359b5779c628",
@@ -23796,17 +23452,17 @@
      "definition": "sha256:e923b009267860b41a41a170e4346f6aefe30e0a67c7d096e02fcd68522ebb0c"
     },
     "get_events": {
-     "contract": "sha256:f8885ffcb513897b5779fd476f16aba888e6215222c45f028f742d193fa041cd",
-     "definition": "sha256:73b7e967d6300cf42d57c907f839d10f53b41b87fefefee882b48725e2e77c39",
-     "undated": "sha256:0718cc6ed444e5100bc171a0d32af04c76af205ea6b8a43be7279b2c51c800f1",
+     "contract": "sha256:fa74cf212d13646e57ceaf14a745cb7ca2e63b4ee72510d12fcd939f85bbc8b0",
+     "definition": "sha256:2daad1c5e5f9bbcf9f3f0b03207c54d373d8eda1a08c15f649fc3d2c216ba301",
+     "undated": "sha256:40f9ce97e7d1b3d4c2bb5a274dd22a8ad0c209807697a8115c95a7244655e6d3",
      "dates": [
       "2024-05-12",
       "2024-05-12"
      ]
     },
     "manage_event": {
-     "contract": "sha256:5815b71f9d985da62bd3fbc9606bc8398f8cba427ba4e04c67e0a0a1cec904a5",
-     "definition": "sha256:e6ee82f6463f047d4d99ae5c07a4478c939cd643423956008a21d923e32a55cb"
+     "contract": "sha256:fda80ba9937a6260d00872d5c301c0829844d2a482d855a5d0ca305b577f0b71",
+     "definition": "sha256:19ac19e89d7622f8bd6cc7d4af868ddc9c49d305858aa5ea42a112728aafe89b"
     },
     "manage_out_of_office": {
      "contract": "sha256:c9e60ef5770a7d54148a3bf3adfd82bba830409b262240fa0cbf877a19e81c29",
@@ -23884,8 +23540,8 @@
      "definition": "sha256:2dbe57b96a5143b8fdb4329abb40aa527a530986c59d63b1ce22caba73dd763f"
     },
     "inspect_doc_structure": {
-     "contract": "sha256:8a6b701eaf156459668bd56e16732194f369a6d815fa04b1a6341c030bd78a78",
-     "definition": "sha256:ae229cb53efae3bf28336e61c3ba56e0f5ce7fc4fe94b47a1c9f3fb1f2951268"
+     "contract": "sha256:b3600cf6c5efc7152ae6f0b5be6e0acdd00e840d95d70fb727e2a44cc51b9e8c",
+     "definition": "sha256:5868538a8b70d347ed5ec6c985928e7e09a875279f373e0a2105ddf41ad93b27"
     },
     "create_table_with_data": {
      "contract": "sha256:ded72d6f1032ac0fb4a0c7d47667108ed29674859fc213c526df50a0598c6ac2",
@@ -23932,8 +23588,8 @@
      "definition": "sha256:ff49fba1498ad777d9ec676eb6b9c182f182166f3dab2add97ebfcab1542fa7c"
     },
     "modify_sheet_values": {
-     "contract": "sha256:e39a335a3dc8bc801baa9291f8bf65142403ffc2c6a8ae3b9ae1e1432238ef07",
-     "definition": "sha256:9dd09148a3341dbe5b9bd39e1acee6febee37fe1c767f247ae8da0e2160d2384"
+     "contract": "sha256:ccd6f9c1f08d1dd479a433c1e7f2fef85775d45d4bbed8de1dcdec9879422291",
+     "definition": "sha256:ae09b2418aae03944d739aeccf048fc592ca0cbea4c52d04886508f9e930cdbb"
     },
     "format_sheet_range": {
      "contract": "sha256:97ace4e32ba9f2782aae6808d61a979c08c865f744fb6037dc4c947002bbb7ad",
@@ -23988,9 +23644,9 @@
      "definition": "sha256:eec150fd0efa426c6bafe9b83da568e69055b8d7dac3881e83b14328f46ab703"
     },
     "get_messages": {
-     "contract": "sha256:8519690792488b69ca7f317d7c6fdaf42749b417df70eec29c882a488b18faa9",
-     "definition": "sha256:75519b6b184e89b5c309f10d43e051c7d2e1a01f530fe72855aa636157028dde",
-     "undated": "sha256:accd81b7401aafad1970c864e850e23ce96e8b4dbb64c4db0c1cee04c491449c",
+     "contract": "sha256:0415971c3dbcaa1d016aff089c51a0ceacd697dfd438aa6c0398e641a2a23995",
+     "definition": "sha256:9e49e3e0fa34ff7f8ea64f9bb09c586b2e65592388997c0fad9e3c5b0aa5ce09",
+     "undated": "sha256:71abea2c225c6829841c5761b09fec8f38a50cfd9ded851a64c2732ba86b67e4",
      "dates": [
       "2026-03-18",
       "2026-03-18",
@@ -23998,8 +23654,8 @@
      ]
     },
     "send_message": {
-     "contract": "sha256:6f7c24b3f02648bbb2a0933f90a7a2c54fd6915e66ab005d255a351ab4c6b912",
-     "definition": "sha256:977b1f1cd1462d85d42c21cc66336e079796c59037cae80f975b96e4b70a5c53"
+     "contract": "sha256:3e375d57e7673184de05e411da2be83380c7b30e044713a3211b95da6cff9ff7",
+     "definition": "sha256:20385e137fe8a219376b451505f08c04de88a5ff794c62d326ff105a150efcf2"
     },
     "search_messages": {
      "contract": "sha256:15d9d1b4f0b56965a8a2d6511235cd908770d74c30592eb0487e6fb0f194801a",
@@ -24100,16 +23756,16 @@
      "definition": "sha256:ea6a425e183b23ac0754ab3b350f313398fdc3e11e0cd04e565ccd7df9173599"
     },
     "get_contact": {
-     "contract": "sha256:0280496cb2a94886791be4a9546fc242945884d94ac1b30448213a42bb178723",
-     "definition": "sha256:cd32e6135234a5bd8b75ae88af08dbae2c27359f4a5134774c56e975d2e91381"
+     "contract": "sha256:43ca5dcf94ca601b91b6930ba4fc94f72f62862ed5634b37f6b1a0980ccaebb3",
+     "definition": "sha256:a89055e84c278389fd50f0c4a6dc80566c2a18c007040d1aa527b20d022074e6"
     },
     "search_contacts": {
      "contract": "sha256:e21f31bea70592ecb136cbab05e92183cbb3af58639dcdc01032bdd5d537224b",
      "definition": "sha256:f1f82f43122ef53003da5ec7d80e90ad9c6d751a6951313f2f20e2aee8bdd0c5"
     },
     "manage_contact": {
-     "contract": "sha256:491a00fc103e713e7efb0485caf1077f9af2aff74b39245d6e8c314fa1151a1f",
-     "definition": "sha256:59b687a8102654bf6ad0d9ccbf577d3a7cfdb98695985adbe6ee7782722f9761"
+     "contract": "sha256:fcb8121496289f5cb21566ee488099308cf7fdeb6d971672ef432a85cc3f785e",
+     "definition": "sha256:1c0724e97c0fdbcd3d6ebd8f8ff81a2c636bcaab1efcfaae17a62046de41d804"
     },
     "list_contact_groups": {
      "contract": "sha256:cf9e077d64a43099f72548eaec5177060bbc118884f16b269bde070f79398c8b",
