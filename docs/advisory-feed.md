@@ -31,6 +31,8 @@ credenzo feed verify ./feed --identity 'https://github.com/your-org/.*' \
 
 ## Where the published feed lives
 
+> **No longer refreshed.** Credenzo is in maintenance mode. The scheduled publish was turned off on 2026-12-29, and the last build expires on 2027-01-10. After that date `credenzo feed verify` refuses it, and `scan --advisory-feed` skips it. The text below describes how the feed worked.
+
 Credenzo publishes its own weekly feed to a dedicated `feed` branch in this
 repo, over a stable raw URL — no git checkout, no repository access, no
 authentication required:
